@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T02:23:07.138Z",
+  "builtAt": "2026-11-30T12:49:27.577Z",
   "cards": [
     {
       "id": "econ",
@@ -12,8 +12,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 326,
+      "poolSize": 331,
       "items": [
+        {
+          "title": "[외환] 원/달러 환율 13.1원 내린 1,324.8원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261130127800002",
+          "summary": "(",
+          "publishedAt": "2026-11-30T06:31:24.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130127800002_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
         {
           "title": "“애들 학원 하나씩 끊어야 해”…5% 육박 주담대 금리, 추가 인상 가능성도",
           "link": "https://www.mk.co.kr/news/economy/12221454",
@@ -25,39 +38,13 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.5
+          "score": 7.3
         },
         {
-          "title": "“한은 금리 인상, 이제 시작일 뿐?”…다시 빨라진 글로벌 ‘긴축 시계’",
-          "link": "https://www.mk.co.kr/news/world/12220621",
-          "summary": "세계 물가상승률 4.9%로 재상승 美 성장률 4.3%·근원 PCE 3.3% ECB, 지난달에도 금리인상 검토 日 경기 역성장에도 물가 잡기 무게 고유가에 AI 투자發 수요까지 가세..",
-          "publishedAt": "2026-11-27T22:52:49.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202611/28/rcv.YNA.20261126.PRU20261126074501009_R.jpg",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.4
-        },
-        {
-          "title": "환율, 물가가 먼저…한은 총재 통화정책에 ‘주가’는 후순위였다 [BOK WATCHER]",
-          "link": "https://www.mk.co.kr/news/economy/12220459",
-          "summary": "신현송 총재 취임 후 성적표‘환율 →물가 →주가’ 신현송 한국은행 총재가 통화정책을 펼 때 고려하는 순서로 관측되는 부분이다. 한국은행 금융통화위원회는 11월 26일 올해 마지막 ..",
-          "publishedAt": "2026-11-27T10:10:35.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202611/27/news-a.v1.20261126.e9969ec8c9954f81b5d1038daa74e7e9_R.png",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.2
-        },
-        {
-          "title": "“연체율도 낮은데” 주담대 금리 중소기업 대출보다 비싸다…금리 역전폭 ‘역대 최대’",
-          "link": "https://www.khan.co.kr/article/202611300731001/",
-          "summary": "서울 강남권 아파트 모습. 문재원 기자은행권 주택담보대출 금리가 연 5%에 육박하면서 중소기업 대출금리와의 역전 폭이 역대 최대 수준으로 벌어졌다.30일 한국은행 경제통계시스템(ECOS)에 따르면 지난 10월 예금은행의 주택담보대출 금리(신규취급액 기준)는 연 4.98%로 중소기업 대출금리(4.65%)를 0.33%포인트 웃돌았다.두 금리의 역전 폭은 관련…",
-          "publishedAt": "2026-11-29T22:31:00.000Z",
+          "title": "은행 예금으로 갈아타야 하나…저축은행 예금금리 평균 4% 육박",
+          "link": "https://www.khan.co.kr/article/202611301900001/",
+          "summary": "한 시민이 서울 시내 설치된 은행 ATM을 이용하고 있다. 연합뉴스시중은행들이 예금 금리를 잇달아 올리고 있다. 한국은행의 기준금리 인상을 반영하면서다. 은행권에는 이미 금리가 연 4%를 넘는 예금이 다수 출시되어 있다. 2금융권인 저축은행의 경우 예금 평균 금리가 연 4%에 육박한다.증시 변동성이 커진 가운데 은행들이 더 많은 자금을 유치하려고 수신 경쟁…",
+          "publishedAt": "2026-11-30T10:00:00.000Z",
           "image": "",
           "sourceName": "경향신문",
           "sourceId": "khan-economy",
@@ -67,17 +54,30 @@
           "score": 5.9
         },
         {
-          "title": "금리 인상, 서울 아파트값 하락 전환 트리거 될까",
-          "link": "https://www.khan.co.kr/article/202611300601001/",
-          "summary": "서울의 한 공인중개사 사무실에 아파트 매물 정보가 부착되어 있다. 권도현 기자한국은행의 기준금리 인상이 지난주 0.01%까지 떨어진 서울 아파트 시장의 상승률을 하락 전환할 수 있을지 관심을 끈다. 전문가들은 매물이 쌓이고 있는 서울 강남권과 한강벨트에 대출 이자 부담이 겹치면서 가격이 더 하락할 것으로 보고 있다. 다만 서울 외곽의 임대차 시장의 불안은…",
-          "publishedAt": "2026-11-29T21:01:00.000Z",
+          "title": "증시 강세에 환율 1,320원대 하락…원·엔 19년만 최저 경신",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870436",
+          "summary": "▲ 30일 서울 영등포구 여의도 한국거래소 모습.원·달러 환율이 30일 한 달 만에 최저 수준으로 내려갔습니다.원·엔 환율은 19년 …",
+          "publishedAt": "2026-11-30T07:26:00.000Z",
+          "image": "https://img.sbs.co.kr/newimg/news/20261130/202245579_1280.jpg",
+          "sourceName": "SBS",
+          "sourceId": "sbs-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 5.9
+        },
+        {
+          "title": "인천공항, K수출 첫 1조달러 ‘물류 공신’",
+          "link": "https://www.khan.co.kr/article/202611302049035/",
+          "summary": "반도체·뷰티 등 호황 뒷받침…전체 수출액 57%, 중량은 0.3% 차지한국 수출액이 올해 사상 처음으로 연간 1조달러를 돌파하면서 ‘수출 관문’ 인천공항에도 관심이 쏠리고 있다. 인천공항을 통한 수출액은 전체 수출액의 절반 이상이었다.인천국제공항공사는 지난 19일 반도체 호황 등에 힘입어 연간 수출액 1조달러 중 57%(5322억달러)에 이르는 물량이 인천…",
+          "publishedAt": "2026-11-30T11:49:03.000Z",
           "image": "",
           "sourceName": "경향신문",
           "sourceId": "khan-economy",
           "candidates": [
             "econ"
           ],
-          "score": 5.9
+          "score": 4.5
         }
       ]
     },
@@ -92,52 +92,13 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 180,
+      "poolSize": 176,
       "items": [
         {
-          "title": "신순숙(우빽카·72) 사마타·위빠사나 수행 - 중",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339298",
-          "summary": "색계선정은 호흡과 빛이 하나가 되어 본삼매에 드는 것을 목적으로 한다. 오랜 시간 호흡을 관찰해 왔기에 방법을 제대로 알고 난 뒤에는 호흡관찰 자체는 어렵지 않았다. 하지만 초선정에서 2선정으로 넘어가며 ‘바왕가’를 확인하는 과정에서 막혔다. 바왕가는 감각이나 사고의 인식작용이 일어나지 않는 사이에도 존재를 지속시켜주는 마음이 일어나는 지점을 가리킨다. 온…",
-          "publishedAt": "2026-11-27T11:16:07.000Z",
-          "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 6.2
-        },
-        {
-          "title": "호흡 알아차림에서 해탈까지 초기불교 해설",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339295",
-          "summary": "“호흡 수행은 단순히 마음을 편안하게 하고 고요하게 하는 데 그치지 않습니다. 선정을 바탕으로 지혜를 계발해 깨달음에 이르는 과정입니다.”제따와나선원장 일묵 스님이 초기경전의 가르침과 오랜 수행 경험을 바탕으로 호흡 수행의 원리와 실천법을 정리한 ‘부처님의 호흡 수행’을 펴냈다. 2020년 ‘사성제’에서 불교의 핵심 가르침을 정리한 데 이어, 이번 책에서는…",
-          "publishedAt": "2026-11-27T11:06:08.000Z",
-          "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 3.2
-        },
-        {
-          "title": "[법인 스님의 문자 반야] 66. 자실인의(慈室忍衣)",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506618",
-          "summary": "조계종 초대 포교원장을 지낸 석주(昔珠) 스님(1909~2004)을 떠올리면 한결같이 온화하고 자비로운 모습을 기억한다. 어린아이들과 천진하게 웃으며 장난을 주고받을 만큼 따뜻하고 다정한 분이었다. 그러나 공과 사를 가르는 원칙 앞에서는 단호했고, 거센 비난과 고난 앞에서도 쉽게 화를 내거나 흔들리지 않았다. 스님의 방에는 늘 ‘자실인의(慈室忍衣)’라는 편…",
-          "publishedAt": "2026-11-27T10:39:35.000Z",
-          "image": "",
-          "sourceName": "현대불교",
-          "sourceId": "hyunbul",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 3.2
-        },
-        {
-          "title": "불안에 시달리는 현대인 위한 길잡이",
-          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=444574",
-          "summary": "마음을 고요히 가라앉히는 ‘지(止, 사마타)’와 대상을 있는 그대로 꿰뚫어 보는 ‘관(觀, 위빠사나)’은 불교 수행의 시작과 끝을 관통하는 두 개의 기둥이다. 오늘날 명상이 세계적인 일상 문화이자 심리 치유의 도구로 자리 잡았지만, 정작 수행 현장에서는 여전히 해묵은 질문과 혼란이 반복되고 있다. 이런 가운데 이 둘의 관계에 대한 불교와 심리학 분야에서의…",
-          "publishedAt": "2026-11-27T09:03:00.000Z",
+          "title": "충북불교계, 민선 9기 도정 발전 기원법회 봉행",
+          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=444619",
+          "summary": "충북불교계가 민선 9기 충북도정의 원만한 발전과 도민의 안녕을 기원했다.충북불교총연합회(회장 정덕 스님)와 충청북도(도지사 신용한)는 11월26일 청주 리움컨벤션에서 ‘2026년 민선 9기 도정발전 기원법회’를 봉행했다.법회는 충북도립교향악단 현악 4중주 축하공연을 시작으로 삼귀의, 반야심경 봉독, 기원문 낭독, 연합회장 인사, 충북도지사 인사와 도정 현안…",
+          "publishedAt": "2026-11-30T17:05:42.000Z",
           "image": "",
           "sourceName": "불교신문",
           "sourceId": "ibulgyo",
@@ -145,6 +106,32 @@
             "buddhism"
           ],
           "score": 3.1
+        },
+        {
+          "title": "수덕사, 만공선사 열반 80주기 추모다례 봉행",
+          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=444623",
+          "summary": "한국 근현대 선불교의 중흥을 이끈 만공선사의 열반 80주기를 맞아 스님의 수행 정신과 유훈을 되새기는 자리가 마련됐다.덕숭총림 수덕사(주지 도신스님)는 11월28일 산내 암자인 정혜사에서 한국 선불교의 중흥조로 추앙받는 만공선사 열반 80주기 추모다례를 봉행했다.추모다례는 만공선사가 수행하며 후학을 지도했던 능인선원과 스님의 진영이 모셔진 금선대, 스님의…",
+          "publishedAt": "2026-11-30T17:04:32.000Z",
+          "image": "",
+          "sourceName": "불교신문",
+          "sourceId": "ibulgyo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3.1
+        },
+        {
+          "title": "통도사, 문광희 교수 ‘고깔 쓴 가야, 불교를 품다’ 출판 봉정식",
+          "link": "https://www.beopbo.com/news/articleView.html?idxno=339330",
+          "summary": "영축총림 통도사에서 복식학자 문광희 동의대 명예교수의 신간 ‘고깔 쓴 가야, 불교를 품다’ 출간을 기념하는 봉정식이 봉행됐다.통도사(주지 현덕 스님)는 11월 29일 경내 해장보각에서 ‘고깔 쓴 가야, 불교를 품다’ 출판기념 봉정식을 열었다. 이날 봉정식은 통도사 총무국장 겸 성보박물관장 진응 스님의 사회로 진행됐다. 삼귀의와 반야심경 봉독, 내빈 소개에…",
+          "publishedAt": "2026-11-30T11:54:45.000Z",
+          "image": "",
+          "sourceName": "법보신문",
+          "sourceId": "beopbo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3
         },
         {
           "title": "만공 선사 열반 80주기…덕숭산에 울린 선풍의 향훈",
@@ -157,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.7
+          "score": 2.5
         }
       ]
     },
@@ -172,7 +159,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 144,
+      "poolSize": 143,
       "items": [
         {
           "title": "A Priorism in Moral Epistemology",
@@ -185,7 +172,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 6.1
+          "score": 6
         },
         {
           "title": "Hume’s Moral Philosophy",
@@ -211,14 +198,14 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.8
+          "score": 4.6
         },
         {
-          "title": "A Game for Teaching Ancient Philosophy",
-          "link": "https://dailynous.com/2026/11/24/a-game-for-teaching-ancient-philosophy/",
-          "summary": "Javier Hidalgo, a philosopher at the University of Richmond, has developed a classroom simulation game to teach about different ancient philosophies called “Ancient Philosophy as […] The post A Game f…",
-          "publishedAt": "2026-11-24T17:23:59.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/11/ancient-philosophy-game-1024x706.png",
+          "title": "Albany Philosophy’s AI Policy",
+          "link": "https://dailynous.com/2026/11/30/albany-philosophys-ai-policy/",
+          "summary": "How’s the construction of your department’s AI policy going? We previously discussed the policy of the Department of Philosophy at the University of Edinburgh. Recently, […] The post Albany Philosophy…",
+          "publishedAt": "2026-11-30T12:00:00.000Z",
+          "image": "https://dailynous.com/wp-content/uploads/2026/11/paper-airplane-circuits-1024x670.jpg",
           "sourceName": "Daily Nous",
           "sourceId": "dailynous",
           "candidates": [
@@ -227,13 +214,13 @@
           "score": 4.5
         },
         {
-          "title": "How Much AI-Generated Text Is In Today’s Philosophy Journals? (guest post)",
-          "link": "https://dailynous.com/2026/11/18/how-much-ai-generated-text-is-in-todays-philosophy-journals/",
-          "summary": "“It seems that philosophers have started to make substantial use of AI in their papers, and it’s not uncommon for AI-generated text to make it […] The post How Much AI-Generated Text Is In Today’s Phi…",
-          "publishedAt": "2026-11-18T19:02:08.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/11/circuit-shirt-black-white-gold-1024x651.jpg",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
+          "title": "호서대 김하나 교수 연구팀, 대한재난간호학회 학술대회 최우수상 수상",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=212973",
+          "summary": "호서대학교 간호학과 김하나 교수 연구팀이 지난 28일 대한재난간호학회 동계학술대회에서 구두발표 부문 최우수상을 수상했다.연구팀은 ‘재난을 경험한 국내 간호사의 정신건강 연구 동향과 심리지원 중재 현황’을 주제로 국내 선행연구 182편을 종합적으로 분석해 재난 대응 간호사의 정신건강 문제를 살펴보고 심리적 회복을 위한 지원 방향을 제시했다.간호사는 감염병과…",
+          "publishedAt": "2026-11-30T11:25:08.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
           "candidates": [
             "philosophy"
           ],
@@ -252,72 +239,72 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 163,
+      "poolSize": 167,
       "items": [
         {
-          "title": "부산국제아트페어 내달 3일 개막…작가·관객 직접 교류",
-          "link": "https://www.yna.co.kr/view/AKR20261127061000051",
-          "summary": "(부산=연합뉴스) 이영재 기자 = 작가와 관객이 직접 만나 교류하는 예술작품 전시회 '부산국제아트페어'가 다음 달 초 개막한다.",
-          "publishedAt": "2026-11-27T23:01:01.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/11/27/AKR20261127061000051_01_i_P2.jpg",
+          "title": "한국 다큐의 스승이 바라본 세계의 편린들 혹은 슬픔의 조각들",
+          "link": "https://www.yna.co.kr/view/AKR20261130101500005",
+          "summary": "(서울=연합뉴스) 김준억 기자 = 한국 다큐멘터리의 스승이자 멘토로 불리는 김옥영(74) 작가가 40여년간 활동하면서 작품에 다 담지 못한 '세...",
+          "publishedAt": "2026-11-30T05:12:29.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2018/10/24/PYH2018102421600001300_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 6.4
+          "score": 5.8
         },
         {
-          "title": "'암살자(들)', 한국영화제작가협회 작품상…유해진은 남우주연상",
-          "link": "https://www.yna.co.kr/view/AKR20261130044200005",
-          "summary": "(서울=연합뉴스) 박원희 기자 = 허진호 감독의 영화 '암살자(들)'이 제13회 한국영화제작가협회상 작품상을 받는다고 30일 한국영화제작가협회가...",
-          "publishedAt": "2026-11-30T00:45:38.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130044200005_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
+          "title": "‘암살자(들)’, 한국영화제작가협회상 작품상",
+          "link": "https://www.khan.co.kr/article/202611302019045/",
+          "summary": "유해진·염혜란은 ‘남녀 주연상’허진호 감독의 영화 <암살자(들)>이 제13회 한국영화제작가협회상 작품상을 받는다. 한국영화제작가협회는 30일 <암살자(들)>이 “현대사의 결정적 사건을 탄탄한 극적 구성과 치밀한 전개로 깊은 인상을 남겼다”고 평했다.남우주연상은 <암살자(들)>에서 영부인 시해 사건의 전말에 의문을 갖는 경찰 ···",
+          "publishedAt": "2026-11-30T11:19:04.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
           "candidates": [
             "art"
           ],
           "score": 4.5
         },
         {
-          "title": "대전시, '빵+유성온천' 연계 겨울철 관광 홍보",
-          "link": "https://www.yna.co.kr/view/AKR20261130044300063",
-          "summary": "(대전=연합뉴스) 박주영 기자 = 대전시가 '빵의 도시'라는 브랜드를 살려 겨울철 체류형 관광객 유치를 위한 홍보 마케팅에 나섰다.",
-          "publishedAt": "2026-11-30T00:43:15.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130044300063_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
+          "title": "출판·영상업계 “강유정 문체장관 후보 지명 환영…현장 이해하는 전문가”",
+          "link": "https://www.khan.co.kr/article/202611301921001/",
+          "summary": "강유정 문화체육관광부 장관 후보자가 지난 26일 서울 종로구 국립현대미술관 서울관 사무동에 마련된 인사청문회 준비단 사무실로 출근하며 취재진 질문에 답하고 있다. 연합뉴스출판업계와 영상 콘텐츠 업계가 강유정 문화체육관광부 장관 후보자에 대한 지지 의사를 표명했다.한국출판인회의는 30일 “강유정 대통령비서실 수석대변인이 문체부 장관 후보자로 지명된 것을 환영…",
+          "publishedAt": "2026-11-30T10:21:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.5
+          "score": 4.4
         },
         {
-          "title": "서울 겨울밤 수놓는 미디어아트…12월부터 79점 전시",
-          "link": "https://www.yna.co.kr/view/AKR20261127137600004",
-          "summary": "(서울=연합뉴스) 유한주 기자 = 서울시는 다음 달 1일부터 도심 미디어아트 전시플랫폼 5곳에서 겨울 정기전시와 특별전시를 열고 작품 총 79점...",
-          "publishedAt": "2026-11-29T02:15:04.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/11/27/AKR20261127137600004_01_i_P2.jpg",
+          "title": "익산근대역사관 상설전시 새 단장…독립운동 조명",
+          "link": "https://www.yna.co.kr/view/AKR20261130134500055",
+          "summary": "(익산=연합뉴스) 김진방 기자 = 전북 익산근대역사관이 2019년 개관 이후 7년 만에 상설 전시를 새로 단장했다.",
+          "publishedAt": "2026-11-30T07:00:53.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130134500055_02_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4
+          "score": 4.4
         },
         {
-          "title": "부산시민공원서 '사진에 담긴 피란수도 부산 이야기' 전시",
-          "link": "https://www.yna.co.kr/view/AKR20261129007600051",
-          "summary": "(부산=연합뉴스) 오수희 기자 = 부산시민공원 역사관은 오는 12월 6일부터 20일까지 토요일과 일요일에 교육프로그램 '사진에 담긴 피란 수도 ...",
-          "publishedAt": "2026-11-28T22:15:53.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/11/29/AKR20261129007600051_01_i_P2.jpg",
+          "title": "진영·영인·모사본으로 깨닫는 불교…사업성과 전시 2건 개막",
+          "link": "https://www.yna.co.kr/view/AKR20261130133600005",
+          "summary": "(서울=연합뉴스) 임순현 기자 = 불교문화유산연구소와 국가유산청은 30일 오전 경기 양평 불교문화유산보존센터 일반전시실에서 전시 '고승 진영, ...",
+          "publishedAt": "2026-11-30T06:55:34.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130133600005_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 3.9
+          "score": 4.4
         }
       ]
     }
