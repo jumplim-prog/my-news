@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T09:41:13.223Z",
+  "builtAt": "2026-12-02T16:32:21.467Z",
   "cards": [
     {
       "id": "econ",
@@ -12,72 +12,72 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 329,
+      "poolSize": 335,
       "items": [
         {
-          "title": "대중무역 재개에 北물가 폭등…달러당 화폐가치 119% 급락",
-          "link": "https://www.mk.co.kr/news/economy/12223077",
-          "summary": "북한에서 북·중 무역 회복과 지방 발전 정책으로 외화 수요가 늘면서 북한 원화 가치가 급락하고 물가는 1년 새 63% 넘게 오른 것으로 분석됐다. 북한의 대중 수입액은 코로나19 ..",
-          "publishedAt": "2026-12-01T08:40:53.000Z",
-          "image": "",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.5
-        },
-        {
-          "title": "고금리·강달러에 금값 연중 최저치",
-          "link": "https://www.hankyung.com/article/2026120108621",
+          "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의 개장전 요것만]",
+          "link": "https://www.hankyung.com/article/202612025894i",
           "summary": "",
-          "publishedAt": "2026-12-01T06:53:49.000Z",
+          "publishedAt": "2026-12-02T15:16:10.000Z",
           "image": "",
           "sourceName": "한국경제",
           "sourceId": "hankyung-economy",
           "candidates": [
             "econ"
           ],
+          "score": 7.5
+        },
+        {
+          "title": "“20년 뒤 원금의 두 배 반 확정”…내 연금계좌에 국채 담아볼까 [신환종의 채권&자산배분]",
+          "link": "https://www.mk.co.kr/news/economy/12224450",
+          "summary": "국채·회사채로 고금리·고비용 시대 높은 이자 길게 받기한국은행이 11월 26일 기준금리를 3.25%로 올렸다. 2년 만의 최고치다. 올해 성장률 전망을 3.3%에서 3.9%로, 내..",
+          "publishedAt": "2026-12-02T12:06:23.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/02/news-p.v1.20261130.7a701251c87f4aff8627d44543112b11_R.jpg",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
+          "candidates": [
+            "econ"
+          ],
           "score": 7.4
         },
         {
-          "title": "원/달러 환율 소폭 상승…원/엔 또 19년만 최저치",
-          "link": "https://www.yna.co.kr/view/AKR20261201145600002",
-          "summary": "(서울=연합뉴스) 채새롬 기자 = 1일 원/달러 환율이 1,320원대에서 소폭 상승했다. 원/엔 환율은 19년 만에 최저 수준을 연일 경신했다.",
-          "publishedAt": "2026-12-01T06:47:43.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120116430001300_P2.jpg",
+          "title": "美국채·유가 상승에 국고채 금리 일제히↑…3년물 연 3.739%(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261202156651008",
+          "summary": "(서울=연합뉴스) 고은지 기자 = 간밤 미국 국채 금리와 국제유가가 큰 폭 오른 가운데 2일 코스피도 닷새 연속 상승세를 지속하면서 국고채 금리...",
+          "publishedAt": "2026-12-02T07:48:16.000Z",
+          "image": "https://img.yna.co.kr/photo/cms/2024/03/04/44/PCM20240304000144990_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.3
         },
         {
-          "title": "[외환] 원/달러 환율 1.3원 오른 1,326.1원(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261201142100002",
-          "summary": "(",
-          "publishedAt": "2026-12-01T06:35:24.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201142100002_01_i_P2.jpg",
+          "title": "엔화 약세 어디까지…원·엔 환율 19년 만에 최저",
+          "link": "https://www.mk.co.kr/news/economy/12224107",
+          "summary": "전날 이어 100엔당 820원대 FOMC 앞두고 달러 강세 영향원·엔 재정환율이 연일 하락하며 19년 만에 최저 수준을 경신했다. 2일 서울 외환시장에서 원·엔 재정환율은 오후 ..",
+          "publishedAt": "2026-12-02T07:39:30.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/02/news-p.v1.20261202.1596b3599af947eea0c4561f4332b7c8_R.jpg",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.3
+        },
+        {
+          "title": "달러 강세에도 원/달러 환율 보합권…원/엔 또 최저치",
+          "link": "https://www.yna.co.kr/view/AKR20261202145900002",
+          "summary": "(서울=연합뉴스) 채새롬 기자 = 2일 원/달러 환율이 글로벌 달러 강세에도 증시 반등과 외국인 순매수에 보합권에서 움직였다. 원/엔 환율은 1...",
+          "publishedAt": "2026-12-02T06:51:47.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120216410001300_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.4
-        },
-        {
-          "title": "한은 금리 인상을 “대담한 베팅”···블룸버그의 평가, 그 이유는?",
-          "link": "https://www.khan.co.kr/article/202612011341001/",
-          "summary": "신현송 한국은행 총재가 지난달 26일 서울 중구 한국은행에서 열린 금융통화위원회 통화정책방향 기자간담회에서 발언하고 있다. 연합뉴스미국 블룸버그 통신이 인공지능(AI) 거품 경고에도 불구하고 물가 안정을 우선해 기준금리를 올린 한국은행의 결정을 두고 “대담한 베팅(a bold wager)”이라고 평가했다.블룸버그 경제 담당 총괄 에디터를 지낸 대니얼 모스는…",
-          "publishedAt": "2026-12-01T04:41:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.4
+          "score": 7.3
         }
       ]
     },
@@ -92,8 +92,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 195,
+      "poolSize": 203,
       "items": [
+        {
+          "title": "동안거 직할교구 1차 포살법회…“불교중흥 힘 모아달라”",
+          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=444727",
+          "summary": "불기 2570년 병오년 동안거를 맞아 조계종 직할교구가 12월2일 조계사 대웅전에서 교구장인 총무원장 진우스님을 법사로 제1차 포살법회를 거행했다.이날 법회에 참석한 250여명의 비구·비구니 스님들은 종단 표준 을 독송하며 청정한 계율 정신을 되새겼다. 이어 총무원장 진우스님의 소참법문을 경청하며 수행자로서의 본분을 점검하고 정진 의지를 다졌다.총무원장 진…",
+          "publishedAt": "2026-12-02T17:19:14.000Z",
+          "image": "",
+          "sourceName": "불교신문",
+          "sourceId": "ibulgyo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3
+        },
         {
           "title": "충북불교계, 민선 9기 도정 발전 기원법회 봉행",
           "link": "http://www.ibulgyo.com/news/articleView.html?idxno=444619",
@@ -102,45 +115,6 @@
           "image": "",
           "sourceName": "불교신문",
           "sourceId": "ibulgyo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.7
-        },
-        {
-          "title": "수덕사, 만공선사 열반 80주기 추모다례 봉행",
-          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=444623",
-          "summary": "한국 근현대 선불교의 중흥을 이끈 만공선사의 열반 80주기를 맞아 스님의 수행 정신과 유훈을 되새기는 자리가 마련됐다.덕숭총림 수덕사(주지 도신스님)는 11월28일 산내 암자인 정혜사에서 한국 선불교의 중흥조로 추앙받는 만공선사 열반 80주기 추모다례를 봉행했다.추모다례는 만공선사가 수행하며 후학을 지도했던 능인선원과 스님의 진영이 모셔진 금선대, 스님의…",
-          "publishedAt": "2026-11-30T17:04:32.000Z",
-          "image": "",
-          "sourceName": "불교신문",
-          "sourceId": "ibulgyo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.7
-        },
-        {
-          "title": "통도사, 문광희 교수 ‘고깔 쓴 가야, 불교를 품다’ 출판 봉정식",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339330",
-          "summary": "영축총림 통도사에서 복식학자 문광희 동의대 명예교수의 신간 ‘고깔 쓴 가야, 불교를 품다’ 출간을 기념하는 봉정식이 봉행됐다.통도사(주지 현덕 스님)는 11월 29일 경내 해장보각에서 ‘고깔 쓴 가야, 불교를 품다’ 출판기념 봉정식을 열었다. 이날 봉정식은 통도사 총무국장 겸 성보박물관장 진응 스님의 사회로 진행됐다. 삼귀의와 반야심경 봉독, 내빈 소개에…",
-          "publishedAt": "2026-11-30T11:54:45.000Z",
-          "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.5
-        },
-        {
-          "title": "만공 선사 열반 80주기…덕숭산에 울린 선풍의 향훈",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506639",
-          "summary": "한국 근현대 선불교의 중흥을 이끌었던 만공 월면 선사의 열반 80주기를 맞아 덕숭산에 추모의 법석이 마련됐다. 경허 선사의 선맥을 계승해 수많은 수행자를 제접했던 만공 선사의 수행 가풍과 가르침을 되새기며 덕숭총림의 선풍 계승을 발원하는 자리였다.덕숭총림 수덕사(주지 도신 스님)는 11월 28일 산내 암자인 정혜사 능인선원과 금선대, 만공탑 등에서 만공 선…",
-          "publishedAt": "2026-11-29T10:45:01.000Z",
-          "image": "",
-          "sourceName": "현대불교",
-          "sourceId": "hyunbul",
           "candidates": [
             "buddhism"
           ],
@@ -159,33 +133,20 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 144,
+      "poolSize": 145,
       "items": [
         {
-          "title": "고전번역교육원, 동계 한문특강 개설…누구나 무료",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213006",
-          "summary": "한국고전번역원 부설 고전번역교육원이 한문 독해 능력 향상과 고전 연구 저변 확대를 위해 2026학년도 동계 한문특강을 온라인으로 운영한다. 고전번역에 관심 있는 연구자와 대학(원)생, 교육원 입학 준비생 등을 대상으로 진행되는 이번 특강은 경전과 고전 문헌을 직접 읽고 해석하는 능력을 기르는 데 초점을 맞췄다. 특강은 ▲논어집주 ▲맹자집주 ▲고문진보 등 3…",
-          "publishedAt": "2026-12-01T15:09:12.000Z",
+          "title": "국립목포대 전형연 교수, 한국기호학회 회장 선출",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213080",
+          "summary": "국립목포대 문화콘텐츠학과 전형연 교수가 지난 11월 14일 홍익대에서 열린 ‘2026 한국기호학회 추계학술대회·정기총회’에서 차기 한국기호학회 회장으로 선출됐다. 임기는 2027년 1월 1일부터 2028년 12월 31일까지 2년이다. 한국기호학회는 1994년 이어령 교수가 창립한 융복합 학술단체다. 언어학, 문학, 철학, 사회학, 미학, 예술, 미디어, 문…",
+          "publishedAt": "2026-12-02T15:51:38.000Z",
           "image": "",
           "sourceName": "교수신문",
           "sourceId": "kyosu",
           "candidates": [
             "philosophy"
           ],
-          "score": 7.6
-        },
-        {
-          "title": "꽃은 저절로 피지 않는다…니체가 말한 '넘어서는 삶'을 읽다",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213011",
-          "summary": "[신간_『꽃처럼 살자』 오철수 지음]",
-          "publishedAt": "2026-12-01T13:34:31.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 6.1
+          "score": 6
         },
         {
           "title": "A Priorism in Moral Epistemology",
@@ -214,13 +175,26 @@
           "score": 6
         },
         {
-          "title": "A Game for Teaching Ancient Philosophy",
-          "link": "https://dailynous.com/2026/11/24/a-game-for-teaching-ancient-philosophy/",
-          "summary": "Javier Hidalgo, a philosopher at the University of Richmond, has developed a classroom simulation game to teach about different ancient philosophies called “Ancient Philosophy as […] The post A Game f…",
-          "publishedAt": "2026-11-24T17:23:59.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/11/ancient-philosophy-game-1024x706.png",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
+          "title": "동의대 김규진 교수, 『배우의 자신감』 번역 출간…무대 공포증 극복법 소개",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213027",
+          "summary": "동의대 영화학과 김규진 교수가 알렉사 이스파스의 『배우의 자신감』을 번역해 출간했다. 이 책은 배우의 자신감을 가로막는 원인과 그 해결책을 심리학의 관점에서 다룬다. 김 교수는 앞서 『배우의 기억법』을 번역한 바 있다. 동의대에 따르면 저자는 배우들이 겪는 자신감 문제의 근원에 '부정 편향'이 있다고 진단한다. 책에서는 부정 편향의 원리와 함께 자신감을 지…",
+          "publishedAt": "2026-12-02T15:33:44.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "생생병원 조정기 병원장, ‘제1회 세계척추내시경학술대회’ 기조강연•좌장 참여",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213094",
+          "summary": "생생병원(대표원장 오종양•박범용) 조정기 병원장이 지난 11월 27일부터 28일까지 양일간 인천 송도컨벤시아에서 열린 ‘제1회 세계척추내시경학술대회(World Spinoscopy Congress 2026) 겸 제25회 대한최소침습척추학회(KOMISS) 정기학술대회’에 기조연자 및 좌장으로 참여했다.대한최소침습척추학회(회장 김현성)가 주도하고 세계 각국의 척…",
+          "publishedAt": "2026-12-02T14:45:31.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
           "candidates": [
             "philosophy"
           ],
@@ -239,40 +213,27 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 182,
+      "poolSize": 197,
       "items": [
         {
-          "title": "구미 아트페어 3일 개막…91개 부스서 2천여 작품 전시",
-          "link": "https://www.yna.co.kr/view/AKR20261201103800053",
-          "summary": "(구미=연합뉴스) 김현태 기자 = 경북 구미시는 구미코에서 오는 3일부터 나흘간 제8회 구미아트페어를 개최한다고 1일 밝혔다.",
-          "publishedAt": "2026-12-01T04:11:44.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201103800053_01_i_P2.jpg",
+          "title": "서서울미술관, 英 셰자드 다우드 개인전…첫 뉴미디어 국제전",
+          "link": "https://www.yna.co.kr/view/AKR20261201162800004",
+          "summary": "(서울=연합뉴스) 김동규 기자 = 서울시립미술관은 이달 3일부터 내년 2월 28일까지 서서울미술관에서 영국 작가 셰자드 다우드의 개인전 '미래의...",
+          "publishedAt": "2026-12-02T01:00:04.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201162800004_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 7.4
+          "score": 5.7
         },
         {
-          "title": "화랑미술제 첫날 작품 3점 완판…최병철 작가, 세 번째 개인전",
-          "link": "https://www.khan.co.kr/article/202612011505001/",
-          "summary": "독창적 시선으로 담아낸 자연 풍경‘숲은 빛나고 있다’전, 12월2일~15일근현대미술 단골집 인사동 ‘노화랑’서발달장애인 작가 최병철이 2일부터 15일까지 서울 종로구 인사동 노화랑에서 세 번째 개인전 ‘숲은 빛나고 있다’를 연다. 최 작가는 지난 4월 열린 ‘2026 화랑미술제’에서 출품작 3점이 개막 첫날 모두 판매되며 주목받았다.최병철 작가 세 번째 개…",
-          "publishedAt": "2026-12-01T06:05:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.4
-        },
-        {
-          "title": "전북산림박물관, 고가구·4인 회화작품 기획전",
-          "link": "https://www.yna.co.kr/view/AKR20261201084400055",
-          "summary": "(전주=연합뉴스) 정경재 기자 = 전북특별자치도는 내년 3월 28일까지 순창군에 있는 전북산림박물관에서 겨울 기획전 '깊이 고여, 마침내 흐르는...",
-          "publishedAt": "2026-12-01T02:22:00.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201084400055_01_i_P2.jpg",
+          "title": "연극 '소설의 목적' 작가 고영범 \"목적은 자기다움 찾기 위한것\"",
+          "link": "https://www.yna.co.kr/view/AKR20261202176300005",
+          "summary": "(서울=연합뉴스) 권지현 기자 = \"소설의 목적이요? '자기다움을 찾기 위해서'죠. 극 중 주인공인 전낙청이 인간으로서 살기 위해 한 행위가 '...",
+          "publishedAt": "2026-12-02T09:17:07.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120219240001300_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
@@ -281,11 +242,11 @@
           "score": 4.3
         },
         {
-          "title": "한남동 리움미술관 유리창 깨고 골목서 차에 불 지른 30대 체포",
-          "link": "https://www.yna.co.kr/view/AKR20261201076600004",
-          "summary": "(서울=연합뉴스) 양수연 기자 = 한밤중에 서울 한남동 리움미술관 앞에서 차에 불을 지르고 망치로 미술관 유리창을 깬 30대 남성이 경찰에 붙잡...",
-          "publishedAt": "2026-12-01T01:54:09.000Z",
-          "image": "https://img.yna.co.kr/photo/cms/2021/01/22/76/PCM20210122000176990_P2.jpg",
+          "title": "[웹툰소식] 솔체 작가, 신작 웹소설 '클라우스' 11일 공개",
+          "link": "https://www.yna.co.kr/view/AKR20261202151500005",
+          "summary": "(서울=연합뉴스) 고가혜 기자 = ▲ 솔체 작가, 3년 4개월 만에 신작 웹소설 공개 = 네이버웹툰이 운영하는 네이버시리즈는 인기 웹소설 작가 ...",
+          "publishedAt": "2026-12-02T07:27:36.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202151500005_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
@@ -294,11 +255,24 @@
           "score": 4.3
         },
         {
-          "title": "'가능한 사랑' 이창동 감독·오정미 작가, 美고담어워즈 각본상",
-          "link": "https://www.yna.co.kr/view/AKR20261201061100005",
-          "summary": "(서울=연합뉴스) 정래원 기자 = 이창동 감독의 영화 '가능한 사랑'이 미국 독립영화 시상식인 고담어워즈에서 각본상을 받았다.",
-          "publishedAt": "2026-12-01T01:26:23.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201061100005_01_i_P2.jpg",
+          "title": "인류무형문화유산 한지의 우수성, 전시·다큐로 만난다",
+          "link": "https://www.yna.co.kr/view/AKR20261202120200005",
+          "summary": "(서울=연합뉴스) 박상현 기자 = 한국의 24번째 유네스코 인류무형문화유산으로 등재된 한지의 매력과 우수성을 확인할 수 있는 전시, 방송 프로그...",
+          "publishedAt": "2026-12-02T05:21:37.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202120200005_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.3
+        },
+        {
+          "title": "20% 할인…내년 4월 2일까지 섬비엔날레 사전 예매",
+          "link": "https://www.yna.co.kr/view/AKR20261202112000063",
+          "summary": "(보령=연합뉴스) 정윤덕 기자 = 내년 4월부터 충남 보령에서 열리는 제1회 섬비엔날레의 조직위원회는 2일 입장권을 20% 싸게 구매할 수 있는...",
+          "publishedAt": "2026-12-02T05:21:03.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202112000063_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
