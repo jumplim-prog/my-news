@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-02T16:32:21.467Z",
+  "builtAt": "2026-12-03T20:49:52.358Z",
   "cards": [
     {
       "id": "econ",
@@ -15,17 +15,56 @@
       "poolSize": 335,
       "items": [
         {
-          "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의 개장전 요것만]",
-          "link": "https://www.hankyung.com/article/202612025894i",
-          "summary": "",
-          "publishedAt": "2026-12-02T15:16:10.000Z",
+          "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
+          "link": "https://www.khan.co.kr/article/202612032015005/",
+          "summary": "한은 기준금리 인상 효과도 겹쳐원·엔 재정환율도 19년 만에 최저미·일 재무회담, 미 금리 등 ‘변수’6거래일 연속 상승, 한 달 만에 5500 3일 서울 중구 하나은행 딜링룸 현황판에 코스피 지수 등이 표시돼 있다. 이날 코스피는 5518.27로 약 1개월 만에 5500선에서 마감했다. 연합뉴스원·달러 환율이 3일 장중 한때 1320원 밑으로 떨어지며 2…",
+          "publishedAt": "2026-12-03T11:15:00.000Z",
           "image": "",
-          "sourceName": "한국경제",
-          "sourceId": "hankyung-economy",
+          "sourceName": "경향신문",
+          "sourceId": "khan-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.5
+          "score": 7.3
+        },
+        {
+          "title": "원·달러 환율, 장중 1310원대, 엔화 820원대까지 떨어져",
+          "link": "https://www.khan.co.kr/article/202612031759001/",
+          "summary": "‘반도체 달러에 외국인 코스피 귀환’, 금리인상 영향지난 2일 서울 명동 거리 한 환전소에 환율이 표시돼 있다. 연합뉴스원·달러 환율이 3일 장중 한때 1320원 밑으로 떨어지며 2년 2개월 만에 최저 수준을 기록했다. 반도체 수출 대금 유입에 주식시장 외국인 매수세, 한국은행의 기준금리 인상 효과가 겹쳤다. 원·엔 재정환율도 100엔당 820원대로 19년…",
+          "publishedAt": "2026-12-03T08:59:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.3
+        },
+        {
+          "title": "[외환] 원/달러 환율 4.9원 내린 1,321.3원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261203145800002",
+          "summary": "(",
+          "publishedAt": "2026-12-03T06:38:50.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203145800002_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.2
+        },
+        {
+          "title": "\"국민연금 적자 돌아서면 환율 하락 압력…외화채권 발행해야\"",
+          "link": "https://www.yna.co.kr/view/AKR20261203119300008",
+          "summary": "(서울=연합뉴스) 황철환 기자 = 고령화 등 인구구조 변화로 국민연금 재정수지가 적자로 돌아서는 2040년대 후반부터는 연금 지급을 위한 해외자...",
+          "publishedAt": "2026-12-03T05:54:12.000Z",
+          "image": "https://img.yna.co.kr/photo/cms/2024/01/09/79/PCM20240109000179990_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.2
         },
         {
           "title": "“20년 뒤 원금의 두 배 반 확정”…내 연금계좌에 국채 담아볼까 [신환종의 채권&자산배분]",
@@ -38,46 +77,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
-        },
-        {
-          "title": "美국채·유가 상승에 국고채 금리 일제히↑…3년물 연 3.739%(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261202156651008",
-          "summary": "(서울=연합뉴스) 고은지 기자 = 간밤 미국 국채 금리와 국제유가가 큰 폭 오른 가운데 2일 코스피도 닷새 연속 상승세를 지속하면서 국고채 금리...",
-          "publishedAt": "2026-12-02T07:48:16.000Z",
-          "image": "https://img.yna.co.kr/photo/cms/2024/03/04/44/PCM20240304000144990_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.3
-        },
-        {
-          "title": "엔화 약세 어디까지…원·엔 환율 19년 만에 최저",
-          "link": "https://www.mk.co.kr/news/economy/12224107",
-          "summary": "전날 이어 100엔당 820원대 FOMC 앞두고 달러 강세 영향원·엔 재정환율이 연일 하락하며 19년 만에 최저 수준을 경신했다. 2일 서울 외환시장에서 원·엔 재정환율은 오후 ..",
-          "publishedAt": "2026-12-02T07:39:30.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/02/news-p.v1.20261202.1596b3599af947eea0c4561f4332b7c8_R.jpg",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.3
-        },
-        {
-          "title": "달러 강세에도 원/달러 환율 보합권…원/엔 또 최저치",
-          "link": "https://www.yna.co.kr/view/AKR20261202145900002",
-          "summary": "(서울=연합뉴스) 채새롬 기자 = 2일 원/달러 환율이 글로벌 달러 강세에도 증시 반등과 외국인 순매수에 보합권에서 움직였다. 원/엔 환율은 1...",
-          "publishedAt": "2026-12-02T06:51:47.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120216410001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.3
+          "score": 6.8
         }
       ]
     },
@@ -92,33 +92,72 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 203,
+      "poolSize": 210,
       "items": [
         {
-          "title": "동안거 직할교구 1차 포살법회…“불교중흥 힘 모아달라”",
-          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=444727",
-          "summary": "불기 2570년 병오년 동안거를 맞아 조계종 직할교구가 12월2일 조계사 대웅전에서 교구장인 총무원장 진우스님을 법사로 제1차 포살법회를 거행했다.이날 법회에 참석한 250여명의 비구·비구니 스님들은 종단 표준 을 독송하며 청정한 계율 정신을 되새겼다. 이어 총무원장 진우스님의 소참법문을 경청하며 수행자로서의 본분을 점검하고 정진 의지를 다졌다.총무원장 진…",
-          "publishedAt": "2026-12-02T17:19:14.000Z",
+          "title": "성철 스님 백일법문 59주년 기념 온라인 특강",
+          "link": "https://www.beopbo.com/news/articleView.html?idxno=339412",
+          "summary": "성철 스님의 ‘백일법문’과 초기경전을 함께 공부하며 불교의 근본 가르침인 중도(中道)의 의미를 살피는 강좌가 마련된다.생활선명상센터(대표 박희승)는 성철 스님 백일법문 59주년을 맞아 12월 8일부터 2027년 2월 16일까지 동안거 온라인 특강 ‘초기경전과 백일법문의 회통’을 진행한다. 백련불교문화재단(이사장 원택 스님)이 후원한다.‘백일법문’은 1967…",
+          "publishedAt": "2026-12-03T14:26:05.000Z",
           "image": "",
-          "sourceName": "불교신문",
-          "sourceId": "ibulgyo",
+          "sourceName": "법보신문",
+          "sourceId": "beopbo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 4.4
+        },
+        {
+          "title": "삶을 흔드는 유마의 질문",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506720",
+          "summary": "‘경전 이야기꾼’. 무겁고 어렵게 느껴지는 불교 경전을 우리 삶의 언어로 풀어내 쉽고 재미있게 전해 온 저자가 이번엔 〈유마경〉을 들고 찾아왔다.〈유마경〉은 부처님의 십대제자와 여러 보살이 유마(維摩) 거사의 설법을 듣는 형식으로 구성된 대승불교의 대표 경전이다. 출가 수행자가 아닌 재가자가 주인공으로 등장한다는 점에서 독특한 위상을 지닌다. 특히 출가 중…",
+          "publishedAt": "2026-12-03T19:51:14.000Z",
+          "image": "",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
           "candidates": [
             "buddhism"
           ],
           "score": 3
         },
         {
-          "title": "충북불교계, 민선 9기 도정 발전 기원법회 봉행",
-          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=444619",
-          "summary": "충북불교계가 민선 9기 충북도정의 원만한 발전과 도민의 안녕을 기원했다.충북불교총연합회(회장 정덕 스님)와 충청북도(도지사 신용한)는 11월26일 청주 리움컨벤션에서 ‘2026년 민선 9기 도정발전 기원법회’를 봉행했다.법회는 충북도립교향악단 현악 4중주 축하공연을 시작으로 삼귀의, 반야심경 봉독, 기원문 낭독, 연합회장 인사, 충북도지사 인사와 도정 현안…",
-          "publishedAt": "2026-11-30T17:05:42.000Z",
+          "title": "<47>보배 구슬을 잃어버리지 않길",
+          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=444792",
+          "summary": "‘사리품’에 다음과 같은 구절이 있다. “반야바라밀은 비유하면 공덕을 헤아릴 길이 없기에 차마 값을 매길 수 없는 보배 구슬과 같다. 이를 지니면 병이 든 사람은 병이 낫고, 추울 때는 따스하게 해주고, 더울 때는 시원하게 해주며, 독충이 우글거리는 곳에 구슬을 비추면 즉시 독이 사라진다.…만약 이 구슬을 상자 속에 넣었다가 다시 꺼내더라고 구슬의 공덕 덕…",
+          "publishedAt": "2026-12-03T17:37:15.000Z",
           "image": "",
           "sourceName": "불교신문",
           "sourceId": "ibulgyo",
           "candidates": [
             "buddhism"
           ],
-          "score": 2
+          "score": 2.9
+        },
+        {
+          "title": "마음챙김치유학회, 동작명상 주제 동계 워크숍",
+          "link": "https://www.beopbo.com/news/articleView.html?idxno=339415",
+          "summary": "몸의 움직임과 감각을 통해 마음챙김을 실천하는 다양한 동작명상 기법을 익히는 자리가 마련된다.마음챙김치유학회(회장 윤희조)는 12월 11~13일 충남 천안 호두마을 위빠사나 명상센터에서 ‘마음챙김 동작 명상 이해와 실습’을 주제로 동계 워크숍을 개최한다.마음챙김 동작명상은 신체의 움직임과 감각, 호흡에 주의를 기울이며 현재 순간을 알아차리는 수행 방식이다.…",
+          "publishedAt": "2026-12-03T17:23:53.000Z",
+          "image": "",
+          "sourceName": "법보신문",
+          "sourceId": "beopbo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 2.9
+        },
+        {
+          "title": "한마음선원 대행선연구원 제29회 계절발표회",
+          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=444782",
+          "summary": "대행스님의 법문 속 문답을 대규모 언어모델(LLM)로 분석한 연구가 공개된다.한마음선원(주지 혜솔스님) 부설 대행선연구원(원장 혜선스님)은 12월 19일 오후 1시 30분 안양 한마음선원 본원 3층에서 제29회 계절발표회를 연다. 첫 번째 주제는 '불교 종립학교 대학원 교육의 현황과 과제: 불교 관련 전공을 중심으로'다. 김은영 동국대 다르마칼리지 교수는…",
+          "publishedAt": "2026-12-03T15:55:06.000Z",
+          "image": "",
+          "sourceName": "불교신문",
+          "sourceId": "ibulgyo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 2.9
         }
       ]
     },
@@ -136,19 +175,6 @@
       "poolSize": 145,
       "items": [
         {
-          "title": "국립목포대 전형연 교수, 한국기호학회 회장 선출",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213080",
-          "summary": "국립목포대 문화콘텐츠학과 전형연 교수가 지난 11월 14일 홍익대에서 열린 ‘2026 한국기호학회 추계학술대회·정기총회’에서 차기 한국기호학회 회장으로 선출됐다. 임기는 2027년 1월 1일부터 2028년 12월 31일까지 2년이다. 한국기호학회는 1994년 이어령 교수가 창립한 융복합 학술단체다. 언어학, 문학, 철학, 사회학, 미학, 예술, 미디어, 문…",
-          "publishedAt": "2026-12-02T15:51:38.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 6
-        },
-        {
           "title": "A Priorism in Moral Epistemology",
           "link": "https://plato.stanford.edu/entries/moral-epistemology-a-priori/",
           "summary": "[New Entry by Elijah Chudnoff on November 26, 2026.] [Editor's Note: The following new entry by Elijah Chudnoff replaces the former entry on this topic by the previous authors.]...",
@@ -162,43 +188,56 @@
           "score": 6
         },
         {
-          "title": "Hume’s Moral Philosophy",
-          "link": "https://plato.stanford.edu/entries/hume-moral/",
-          "summary": "[Revised entry by Rachel Cohon on November 22, 2026. Changes to: Main text, Bibliography] Hume's position in ethics, which is based on his empiricist theory of the mind, is best known for four theses:…",
-          "publishedAt": "2026-11-23T07:15:26.000Z",
-          "image": "",
-          "sourceName": "Stanford Encyclopedia",
-          "sourceId": "stanford-sep",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 6
-        },
-        {
-          "title": "동의대 김규진 교수, 『배우의 자신감』 번역 출간…무대 공포증 극복법 소개",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213027",
-          "summary": "동의대 영화학과 김규진 교수가 알렉사 이스파스의 『배우의 자신감』을 번역해 출간했다. 이 책은 배우의 자신감을 가로막는 원인과 그 해결책을 심리학의 관점에서 다룬다. 김 교수는 앞서 『배우의 기억법』을 번역한 바 있다. 동의대에 따르면 저자는 배우들이 겪는 자신감 문제의 근원에 '부정 편향'이 있다고 진단한다. 책에서는 부정 편향의 원리와 함께 자신감을 지…",
-          "publishedAt": "2026-12-02T15:33:44.000Z",
+          "title": "AI를 어떻게 상대해야 하나…전자출판학회, 번역부터 수익 배분까지 대응 방안 논의",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213120",
+          "summary": "[한국전자출판학회, 4일 2026년 정기 학술대회] 생성형 AI가 번역과 기획·편집·인쇄에 가져온 변화를 살피고, 출판 저작물의 AI 활용에 따른 수익 배분과 권리자 보상 방안 등을 논의하는 자리가 마련됐다. (사)한국전자출판학회(회장 한주리 서일대 미디어출판학과 교수)는 오는 4일 오후 2시부터 6시까지 ‘출판 생태계와 생성형 AI’를 주제로 서울 마포구…",
+          "publishedAt": "2026-12-03T11:11:51.000Z",
           "image": "",
           "sourceName": "교수신문",
           "sourceId": "kyosu",
           "candidates": [
             "philosophy"
           ],
-          "score": 4.5
+          "score": 5.8
         },
         {
-          "title": "생생병원 조정기 병원장, ‘제1회 세계척추내시경학술대회’ 기조강연•좌장 참여",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213094",
-          "summary": "생생병원(대표원장 오종양•박범용) 조정기 병원장이 지난 11월 27일부터 28일까지 양일간 인천 송도컨벤시아에서 열린 ‘제1회 세계척추내시경학술대회(World Spinoscopy Congress 2026) 겸 제25회 대한최소침습척추학회(KOMISS) 정기학술대회’에 기조연자 및 좌장으로 참여했다.대한최소침습척추학회(회장 김현성)가 주도하고 세계 각국의 척…",
-          "publishedAt": "2026-12-02T14:45:31.000Z",
+          "title": "국립목포대 전형연 교수, 한국기호학회 회장 선출",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213080",
+          "summary": "국립목포대 문화콘텐츠학과 전형연 교수가 지난 11월 14일 홍익대에서 열린 ‘2026 한국기호학회 추계학술대회·정기총회’에서 차기 한국기호학회 회장으로 선출됐다. 임기는 2027년 1월 1일부터 2028년 12월 31일까지 2년이다. 한국기호학회는 1994년 이어령 교수가 창립한 융복합 학술단체다. 언어학, 문학, 철학, 사회학, 미학, 예술, 미디어, 문…",
+          "publishedAt": "2026-12-02T15:51:38.000Z",
           "image": "",
           "sourceName": "교수신문",
           "sourceId": "kyosu",
           "candidates": [
             "philosophy"
           ],
-          "score": 4.5
+          "score": 5.4
+        },
+        {
+          "title": "‘푸코 붐’에서 스캔들까지, 한국은 어떻게 푸코를 읽었나 [.txt]",
+          "link": "https://www.hani.co.kr/arti/culture/religion/1290484.html",
+          "summary": "",
+          "publishedAt": null,
+          "image": "",
+          "sourceName": "한겨레 문화",
+          "sourceId": "hani-culture",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 3.5
+        },
+        {
+          "title": "Dynamic Visualizations of the Most-Cited Philosophers and Writings in the SEP",
+          "link": "https://dailynous.com/2026/12/01/dynamic-visualizations-of-the-most-cited-philosophers-and-writings-in-the-sep/",
+          "summary": "Victor Li, a computer science student at the University of Illinois Urbana-Champaign, has created an impressive set of interactive visualizations and dynamic lists of philosophers […] The post Dynamic…",
+          "publishedAt": "2026-12-01T14:24:55.000Z",
+          "image": "https://dailynous.com/wp-content/uploads/2026/12/SEP-citations-timeline.png",
+          "sourceName": "Daily Nous",
+          "sourceId": "dailynous",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 3.4
         }
       ]
     },
@@ -213,27 +252,27 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 197,
+      "poolSize": 198,
       "items": [
         {
-          "title": "서서울미술관, 英 셰자드 다우드 개인전…첫 뉴미디어 국제전",
-          "link": "https://www.yna.co.kr/view/AKR20261201162800004",
-          "summary": "(서울=연합뉴스) 김동규 기자 = 서울시립미술관은 이달 3일부터 내년 2월 28일까지 서서울미술관에서 영국 작가 셰자드 다우드의 개인전 '미래의...",
-          "publishedAt": "2026-12-02T01:00:04.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201162800004_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
+          "title": "경남대표도서관, ‘한지 회화·공예전’ 5일 개막···세계문화 등재 기념",
+          "link": "https://www.khan.co.kr/article/202612031441001/",
+          "summary": "한지 회화·공예전 리플릿. 경남대표도서관 제공경남대표도서관은 유네스코가 지난 2일 한지를 인류무형문화유산으로 등재한 것을 기념해 5일부터 본관 전시실에서 한지 회화와 공예를 보여주는 ‘달빛 아래 꽃, 한지 위에’ 전시회를 시작한다고 3일 밝혔다.경남에서는 의령군이 닥나무 한지로 유명하다. 이 전시회에서 한국미술협회 의령지부 소속 김동진 작가가 한지 회화 6…",
+          "publishedAt": "2026-12-03T05:41:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
           "candidates": [
             "art"
           ],
-          "score": 5.7
+          "score": 7.2
         },
         {
-          "title": "연극 '소설의 목적' 작가 고영범 \"목적은 자기다움 찾기 위한것\"",
-          "link": "https://www.yna.co.kr/view/AKR20261202176300005",
-          "summary": "(서울=연합뉴스) 권지현 기자 = \"소설의 목적이요? '자기다움을 찾기 위해서'죠. 극 중 주인공인 전낙청이 인간으로서 살기 위해 한 행위가 '...",
-          "publishedAt": "2026-12-02T09:17:07.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120219240001300_P2.jpg",
+          "title": "24년만에 부활한 韓日 문학대화…도쿄서 '한일 작가 다이얼로그'",
+          "link": "https://www.yna.co.kr/view/AKR20261203181100073",
+          "summary": "(도쿄=연합뉴스) 조성미 특파원 = 한국과 일본을 대표하는 작가들이 한자리에 모여 작품세계를 공유하고 미래를 모색했던 행사가 24년 만에 일본 ...",
+          "publishedAt": "2026-12-03T09:08:40.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203181100073_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
@@ -242,43 +281,43 @@
           "score": 4.3
         },
         {
-          "title": "[웹툰소식] 솔체 작가, 신작 웹소설 '클라우스' 11일 공개",
-          "link": "https://www.yna.co.kr/view/AKR20261202151500005",
-          "summary": "(서울=연합뉴스) 고가혜 기자 = ▲ 솔체 작가, 3년 4개월 만에 신작 웹소설 공개 = 네이버웹툰이 운영하는 네이버시리즈는 인기 웹소설 작가 ...",
-          "publishedAt": "2026-12-02T07:27:36.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202151500005_01_i_P2.jpg",
+          "title": "신임 대구미술관장에 고원석 한예종 겸임교수 내정",
+          "link": "https://www.yna.co.kr/view/AKR20261203151800053",
+          "summary": "(대구=연합뉴스) 이강일 기자 = 대구시는 신임 대구미술관장에 고원석 한국예술종합학교 겸임교수를 내정했다고 3일 밝혔다.",
+          "publishedAt": "2026-12-03T07:01:26.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203151800053_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.3
+          "score": 4.2
         },
         {
-          "title": "인류무형문화유산 한지의 우수성, 전시·다큐로 만난다",
-          "link": "https://www.yna.co.kr/view/AKR20261202120200005",
-          "summary": "(서울=연합뉴스) 박상현 기자 = 한국의 24번째 유네스코 인류무형문화유산으로 등재된 한지의 매력과 우수성을 확인할 수 있는 전시, 방송 프로그...",
-          "publishedAt": "2026-12-02T05:21:37.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202120200005_01_i_P2.jpg",
+          "title": "전주 '한옥마을 문화장터' 참여작가 모집…10∼11일 접수",
+          "link": "https://www.yna.co.kr/view/AKR20261203131400055",
+          "summary": "(전주=연합뉴스) 홍인철 기자 = 전북 전주시는 한옥마을 방문객에게 다채로운 볼거리와 체험 기회를 제공하고 지역 공예인의 창작 활동을 지원하기 ...",
+          "publishedAt": "2026-12-03T05:56:33.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2014/11/28/PYH2014112807360006500_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.3
+          "score": 4.2
         },
         {
-          "title": "20% 할인…내년 4월 2일까지 섬비엔날레 사전 예매",
-          "link": "https://www.yna.co.kr/view/AKR20261202112000063",
-          "summary": "(보령=연합뉴스) 정윤덕 기자 = 내년 4월부터 충남 보령에서 열리는 제1회 섬비엔날레의 조직위원회는 2일 입장권을 20% 싸게 구매할 수 있는...",
-          "publishedAt": "2026-12-02T05:21:03.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202112000063_01_i_P2.jpg",
+          "title": "부산국제아동도서전 개막…'지도에 없는 세상' 주제 특별전시",
+          "link": "https://www.yna.co.kr/view/AKR20261203121900051",
+          "summary": "(부산=연합뉴스) 김선호 기자 = 대한출판문화협회가 주최하는 '2026 부산국제아동도서전'이 3일 부산 해운대구 벡스코에서 개막했다.",
+          "publishedAt": "2026-12-03T05:09:08.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120310020005100_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.3
+          "score": 4.2
         }
       ]
     }
