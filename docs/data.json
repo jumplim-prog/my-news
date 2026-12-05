@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T02:44:16.823Z",
+  "builtAt": "2026-12-05T11:25:33.190Z",
   "cards": [
     {
       "id": "econ",
@@ -12,7 +12,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 332,
+      "poolSize": 333,
       "items": [
         {
           "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
@@ -25,7 +25,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.2
         },
         {
           "title": "씨티 \"원/달러 환율 1,270원까지 하락할 것\"",
@@ -38,7 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.1
+          "score": 6.9
         },
         {
           "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
@@ -51,7 +51,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.1
+          "score": 6.9
         },
         {
           "title": "[외환] 원/달러 환율 1.4원 오른 1,322.7원(15:30 기준가)",
@@ -64,7 +64,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.1
+          "score": 6.9
         },
         {
           "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
@@ -77,7 +77,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 6.7
+          "score": 6.5
         }
       ]
     },
@@ -105,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.2
+          "score": 4
         },
         {
           "title": "[법인 스님의 문자 반야] 67. 육수면(六睡眠)",
@@ -118,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.2
+          "score": 4
         },
         {
           "title": "[반야 참회로 여는 수행의 첫걸음] 23. 한이 많은 사람의 참회 기도법",
@@ -131,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.2
+          "score": 4
         },
         {
           "title": "불교란 무엇이며, 어떻게 공부할 지 본질을 묻다",
@@ -144,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.1
+          "score": 4
         },
         {
           "title": "직지사 차기 주지 후보에 장명스님 재선출",
@@ -157,7 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.9
+          "score": 2.8
         }
       ]
     },
@@ -185,7 +185,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 6.9
+          "score": 6.7
         },
         {
           "title": "A Priorism in Moral Epistemology",
@@ -201,19 +201,6 @@
           "score": 6
         },
         {
-          "title": "한림대 인문학연구소, AI 시대 인문교육과 한국GB교육 확산 논의",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213158",
-          "summary": "한림대 인문학연구소가 12월 1일 'AI 시대에 춘천시와 함께 하는 세인트존스 칼리지와 한국GB교육'을 주제로 제175회 학술집담회를 열었다. 이번 집담회에서는 한림대 영어영문학과 한경민 교수가 미국 세인트존스 칼리지의 Great Books 교육 모델과 한국GB교육의 지역 확산 사례를 발표했다. 세인트존스 칼리지의 교육과정은 4년간 200여권의 고전과 원전…",
-          "publishedAt": "2026-12-04T09:32:32.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 5.6
-        },
-        {
           "title": "강원대 철학과·철학실천연구소, 평산신씨대종중과 학술·교육 업무협약 체결",
           "link": "https://www.kyosu.net/news/articleView.html?idxno=213227",
           "summary": "강원대 철학과와 철학실천연구소가 12월 3일 평산신씨대종중과 학술·교육 교류·상호 발전을 위한 업무협약을 체결했다. 이번 협약은 평산신씨대종중의 전통문화 자산과 강원대의 인문학 연구·교육 역량을 연계해 지역 유학 사상 연구와 현장 중심 교육 기회를 확대하기 위해 마련됐다. 협약에는 학술·문화 교류, 협력관계 구축, 연계 교육과정 운영 등이 포함됐다. 강원대…",
@@ -224,7 +211,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.3
+          "score": 5.1
         },
         {
           "title": "성균관대·경희대 공동 연구팀, 고전압 배터리 수명 저하 원인 표면·내부로 구분해 규명",
@@ -237,7 +224,20 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.3
+          "score": 4.1
+        },
+        {
+          "title": "명지대 이병권 교수, 교토 노무라미술관서 제16회 개인전",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213221",
+          "summary": "명지대 테크노아트대학원 세라믹디자인공학과 이병권 교수가 지난 12월 1일부터 오는 6일까지 일본 교토 노무라미술관에서 제16회 개인전 '6th. 달과 사발'을 연다. 이번 전시는 '달을 품은 찻사발'을 부제로 삼았다. 이 교수는 동양철학의 공(空) 사상과 선종의 불이(不二) 개념을 현대 도자예술로 해석한 작품을 선보인다. 전통 찻사발을 통해 비움과 공간,…",
+          "publishedAt": "2026-12-04T17:22:21.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.1
         }
       ]
     },
@@ -252,7 +252,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 196,
+      "poolSize": 189,
       "items": [
         {
           "title": "[신간] 큐레이터가 된 사회학자…'미술관을 걷다가 사직서를 썼습니다'",
@@ -265,20 +265,7 @@
           "candidates": [
             "art"
           ],
-          "score": 7.4
-        },
-        {
-          "title": "부산국제아트페어 개막…회화·조각·사진 등 3천여점 전시",
-          "link": "https://www.yna.co.kr/view/AKR20261204029300051",
-          "summary": "(부산=연합뉴스) 이영재 기자 = 국내외 작가 250명이 참가하는 '부산국제아트페어'가 개막했다.",
-          "publishedAt": "2026-12-03T23:48:11.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204029300051_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 6.9
+          "score": 7.2
         },
         {
           "title": "경남대표도서관, ‘한지 회화·공예전’ 5일 개막···세계문화 등재 기념",
@@ -291,7 +278,7 @@
           "candidates": [
             "art"
           ],
-          "score": 6.6
+          "score": 6.4
         },
         {
           "title": "[주말의 취향] 국가가 지운 문서, 예술이 되다···제니 홀저의 ‘검열 회화’",
@@ -304,7 +291,7 @@
           "candidates": [
             "art"
           ],
-          "score": 5.9
+          "score": 5.7
         },
         {
           "title": "[금주핫템] 노스페이스 '비알레띠 협업 제품'·오설록 '해리포터 컬렉션'",
@@ -317,7 +304,20 @@
           "candidates": [
             "art"
           ],
-          "score": 4.4
+          "score": 4.2
+        },
+        {
+          "title": "[게시판] 뮤지엄한미, 남아공 사진가 '로저 발렌' 개인전 연계 강연",
+          "link": "https://www.yna.co.kr/view/AKR20261204102800371",
+          "summary": "▲ 사진예술 전문 미술관 뮤지엄한미는 4일 서울 종로구 뮤지엄한미 삼청에서 진행 중인 전시 '로저 발렌. 더 워크스: 드로잉 미츠 포토그래피'(...",
+          "publishedAt": "2026-12-04T08:27:10.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204102800371_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 3.9
         }
       ]
     }
