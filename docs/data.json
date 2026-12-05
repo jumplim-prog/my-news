@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-04T10:29:25.567Z",
+  "builtAt": "2026-12-05T02:44:16.823Z",
   "cards": [
     {
       "id": "econ",
@@ -15,6 +15,19 @@
       "poolSize": 332,
       "items": [
         {
+          "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
+          "link": "https://www.yna.co.kr/view/AKR20261205007500071",
+          "summary": "(워싱턴=연합뉴스) 이유미 특파원 = 도널드 트럼프 미국 대통령은 4일(현지시간) 미 연방준비제도(Fed·연준)의 내주 기준금리 결정을 앞두고 ...",
+          "publishedAt": "2026-12-04T21:06:19.000Z",
+          "image": "https://img.yna.co.kr/photo/etc/gt/2026/12/05/PGT20261205087401009_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
           "title": "씨티 \"원/달러 환율 1,270원까지 하락할 것\"",
           "link": "https://www.yna.co.kr/view/AKR20261204130200002",
           "summary": "(서울=연합뉴스) 이도흔 기자 = 한국씨티은행은 한국의 구조적인 경상수지 흑자에 힘입어 원화 강세가 이어지면서 향후 6∼12개월 내 원/달러 환...",
@@ -25,7 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
           "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
@@ -38,7 +51,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
           "title": "[외환] 원/달러 환율 1.4원 오른 1,322.7원(15:30 기준가)",
@@ -51,7 +64,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
           "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
@@ -64,20 +77,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7
-        },
-        {
-          "title": "내년 전국 평균 ‘40도 폭염’에 폭우까지 겹친다면?···한국은행의 섬뜩한 경고",
-          "link": "https://www.khan.co.kr/article/202612041532001/",
-          "summary": "한은·금감원·기상청 ‘기후금융 콘퍼런스’“GDP 2.1% 감소 가능성” 분석 나와 물가상승률 2028년 1%P 가까이 상승2030년 전기·가스 공급업 주가 78%↓은행·보험사 누적 62조 손실…손보 54조서울 전역에 폭염특보 최고 단계인 폭염중대경보가 발효된 지난 8월4일 서울 동작구 기상청 최고기온 분포도 모니터에 서울과 경기, 강원 일부 지역이 붉게 나…",
-          "publishedAt": "2026-12-04T06:32:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 5.9
+          "score": 6.7
         }
       ]
     },
@@ -105,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.5
+          "score": 4.2
         },
         {
           "title": "[법인 스님의 문자 반야] 67. 육수면(六睡眠)",
@@ -118,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.5
+          "score": 4.2
         },
         {
           "title": "[반야 참회로 여는 수행의 첫걸음] 23. 한이 많은 사람의 참회 기도법",
@@ -131,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.5
+          "score": 4.2
         },
         {
           "title": "불교란 무엇이며, 어떻게 공부할 지 본질을 묻다",
@@ -144,20 +144,20 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.5
+          "score": 4.1
         },
         {
-          "title": "20. 금해성정 스님의 ‘25일 된장’",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339457",
-          "summary": "“세상 만물이 저마다 제 모습을 지켜내는 비결은 오직 원인과 조건의 조화에 있습니다.”금해성정 스님은 1967년 법주사 수정암에서 출가해 운문사 승가대와 동국대를 거쳐 일본 류코쿠대학에서 유식학을 공부했다. 관응 조사 문하에서 수학하고 전강을 받았으며, 조계종 교수아사리로 후학을 양성하는 한편 법화수행에 매진해 왔다. 경전과 교학을 깊이 공부한 스님에게 음…",
-          "publishedAt": "2026-12-04T10:53:28.000Z",
+          "title": "직지사 차기 주지 후보에 장명스님 재선출",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506757",
+          "summary": "조계종 제8교구본사 직지사 차기 주지 후보에 현 주지 장명 스님이 재선출됐다. 지난 4년간 교구를 이끌어온 장명 스님은 산중총회 대중의 재신임을 얻어 다시 4년간 직지사를 이끌게 됐다.직지사는 12월 4일 경내 만덕전에서 산중총회를 개최하고 차기 주지 후보 선출의 건을 상정해 장명 스님을 만장일치로 당선을 확정했다.이날 산중총회는 삼귀의와 반야심경 봉독에…",
+          "publishedAt": "2026-12-05T00:20:15.000Z",
           "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
           "candidates": [
             "buddhism"
           ],
-          "score": 3
+          "score": 2.9
         }
       ]
     },
@@ -185,20 +185,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 7.3
-        },
-        {
-          "title": "한림대 인문학연구소, AI 시대 인문교육과 한국GB교육 확산 논의",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213158",
-          "summary": "한림대 인문학연구소가 12월 1일 'AI 시대에 춘천시와 함께 하는 세인트존스 칼리지와 한국GB교육'을 주제로 제175회 학술집담회를 열었다. 이번 집담회에서는 한림대 영어영문학과 한경민 교수가 미국 세인트존스 칼리지의 Great Books 교육 모델과 한국GB교육의 지역 확산 사례를 발표했다. 세인트존스 칼리지의 교육과정은 4년간 200여권의 고전과 원전…",
-          "publishedAt": "2026-12-04T09:32:32.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 6
+          "score": 6.9
         },
         {
           "title": "A Priorism in Moral Epistemology",
@@ -214,6 +201,19 @@
           "score": 6
         },
         {
+          "title": "한림대 인문학연구소, AI 시대 인문교육과 한국GB교육 확산 논의",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213158",
+          "summary": "한림대 인문학연구소가 12월 1일 'AI 시대에 춘천시와 함께 하는 세인트존스 칼리지와 한국GB교육'을 주제로 제175회 학술집담회를 열었다. 이번 집담회에서는 한림대 영어영문학과 한경민 교수가 미국 세인트존스 칼리지의 Great Books 교육 모델과 한국GB교육의 지역 확산 사례를 발표했다. 세인트존스 칼리지의 교육과정은 4년간 200여권의 고전과 원전…",
+          "publishedAt": "2026-12-04T09:32:32.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 5.6
+        },
+        {
           "title": "강원대 철학과·철학실천연구소, 평산신씨대종중과 학술·교육 업무협약 체결",
           "link": "https://www.kyosu.net/news/articleView.html?idxno=213227",
           "summary": "강원대 철학과와 철학실천연구소가 12월 3일 평산신씨대종중과 학술·교육 교류·상호 발전을 위한 업무협약을 체결했다. 이번 협약은 평산신씨대종중의 전통문화 자산과 강원대의 인문학 연구·교육 역량을 연계해 지역 유학 사상 연구와 현장 중심 교육 기회를 확대하기 위해 마련됐다. 협약에는 학술·문화 교류, 협력관계 구축, 연계 교육과정 운영 등이 포함됐다. 강원대…",
@@ -224,7 +224,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.6
+          "score": 5.3
         },
         {
           "title": "성균관대·경희대 공동 연구팀, 고전압 배터리 수명 저하 원인 표면·내부로 구분해 규명",
@@ -237,7 +237,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.6
+          "score": 4.3
         }
       ]
     },
@@ -252,8 +252,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 200,
+      "poolSize": 196,
       "items": [
+        {
+          "title": "[신간] 큐레이터가 된 사회학자…'미술관을 걷다가 사직서를 썼습니다'",
+          "link": "https://www.yna.co.kr/view/AKR20261205011900005",
+          "summary": "(서울=연합뉴스) 양정우 기자 = ▲ 미술관을 걷다가 사직서를 썼습니다 = 김자영 지음.",
+          "publishedAt": "2026-12-04T22:33:17.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/05/AKR20261205011900005_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 7.4
+        },
         {
           "title": "부산국제아트페어 개막…회화·조각·사진 등 3천여점 전시",
           "link": "https://www.yna.co.kr/view/AKR20261204029300051",
@@ -265,7 +278,7 @@
           "candidates": [
             "art"
           ],
-          "score": 7.3
+          "score": 6.9
         },
         {
           "title": "경남대표도서관, ‘한지 회화·공예전’ 5일 개막···세계문화 등재 기념",
@@ -278,46 +291,33 @@
           "candidates": [
             "art"
           ],
-          "score": 6.9
+          "score": 6.6
         },
         {
-          "title": "[게시판] 뮤지엄한미, 남아공 사진가 '로저 발렌' 개인전 연계 강연",
-          "link": "https://www.yna.co.kr/view/AKR20261204102800371",
-          "summary": "▲ 사진예술 전문 미술관 뮤지엄한미는 4일 서울 종로구 뮤지엄한미 삼청에서 진행 중인 전시 '로저 발렌. 더 워크스: 드로잉 미츠 포토그래피'(...",
-          "publishedAt": "2026-12-04T08:27:10.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204102800371_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
+          "title": "[주말의 취향] 국가가 지운 문서, 예술이 되다···제니 홀저의 ‘검열 회화’",
+          "link": "https://www.khan.co.kr/article/202612050800001/",
+          "summary": "제니 홀저 ‘South North’(2026) 국제갤러리 제공주말의취향‘주말의 취향’은 지면에 다 담기 어려운 문화 현장의 소식들을 풀어서 전합니다. 마음은 가볍게, 생각은 깊이 할 수 있는 작품을 소개합니다.전시 하나를 보고 나왔다가 같은 골목에서 갤러리를 한 곳 더 발견하는 재미가 있죠. 이번 주말엔 서울 도산공원과 삼청동 주변에서 산책 삼아 들를 ··…",
+          "publishedAt": "2026-12-04T23:00:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.5
+          "score": 5.9
         },
         {
-          "title": "월간미술대상에 홍이현숙 작가·윤원화 비평가",
-          "link": "https://www.yna.co.kr/view/AKR20261204113500005",
-          "summary": "(서울=연합뉴스) 김예나 기자 = 홍이현숙 작가와 윤원화 미술 비평가가 미술전문지 '월간미술'이 주관하는 '제22회 월간미술대상'을 받았다고 월...",
-          "publishedAt": "2026-12-04T05:56:51.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204113500005_01_i_P2.jpg",
+          "title": "[금주핫템] 노스페이스 '비알레띠 협업 제품'·오설록 '해리포터 컬렉션'",
+          "link": "https://www.yna.co.kr/view/AKR20261202183100030",
+          "summary": "▲ 노스페이스는 이탈리아 커피 브랜드 '비알레띠'와 협업한 제품을 출시했다. 대표 제품인 '어드벤처 커피 세트 스몰'은 노스페이스의 전용 수납 ...",
+          "publishedAt": "2026-12-04T22:00:07.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202183100030_06_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
           "score": 4.4
-        },
-        {
-          "title": "이천월전미술관 소장 '신위 지상편첩', 도 유형문화유산 지정",
-          "link": "https://www.yna.co.kr/view/AKR20261204076400061",
-          "summary": "(이천=연합뉴스) 김광호 기자 = 경기 이천시는 이천시립월전미술관이 소장한 '신위 필 백거이 지상편첩'이 최근 경기도 유형문화유산으로 지정됐다고...",
-          "publishedAt": "2026-12-04T02:31:58.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204076400061_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.3
         }
       ]
     }
