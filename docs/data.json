@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-06T11:16:49.042Z",
+  "builtAt": "2026-12-07T02:12:30.810Z",
   "cards": [
     {
       "id": "econ",
@@ -12,13 +12,13 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 326,
+      "poolSize": 338,
       "items": [
         {
-          "title": "美 올해 마지막 금리 결정…中 수출·물가에 쏠린 눈",
-          "link": "https://www.hankyung.com/article/202612062032i",
+          "title": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박",
+          "link": "https://www.hankyung.com/article/2026120727687",
           "summary": "",
-          "publishedAt": "2026-12-06T04:15:48.000Z",
+          "publishedAt": "2026-12-06T21:34:13.000Z",
           "image": "",
           "sourceName": "한국경제",
           "sourceId": "hankyung-economy",
@@ -28,56 +28,56 @@
           "score": 7.4
         },
         {
-          "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
-          "link": "https://www.yna.co.kr/view/AKR20261205007500071",
-          "summary": "(워싱턴=연합뉴스) 이유미 특파원 = 도널드 트럼프 미국 대통령은 4일(현지시간) 미 연방준비제도(Fed·연준)의 내주 기준금리 결정을 앞두고 ...",
-          "publishedAt": "2026-12-04T21:06:19.000Z",
+          "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
+          "link": "https://www.yna.co.kr/view/AKR20261207001500071",
+          "summary": "(워싱턴=연합뉴스) 박성민 특파원 = 도널드 트럼프 미국 대통령은 연방준비제도(Fed·연준)의 올해 마지막 기준 금리 결정을 앞두고 6일(현지시...",
+          "publishedAt": "2026-12-06T16:38:43.000Z",
           "image": "https://img.yna.co.kr/photo/etc/gt/2026/12/05/PGT20261205087401009_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
-          "score": 6.7
+          "score": 7.3
         },
         {
-          "title": "씨티 \"원/달러 환율 1,270원까지 하락할 것\"",
-          "link": "https://www.yna.co.kr/view/AKR20261204130200002",
-          "summary": "(서울=연합뉴스) 이도흔 기자 = 한국씨티은행은 한국의 구조적인 경상수지 흑자에 힘입어 원화 강세가 이어지면서 향후 6∼12개월 내 원/달러 환...",
-          "publishedAt": "2026-12-04T07:15:20.000Z",
-          "image": "https://img.yna.co.kr/photo/cms/2022/12/03/61/PCM20221203000161990_P2.jpg",
+          "title": "일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리 인상 폭 주목",
+          "link": "https://www.mk.co.kr/news/economy/12227509",
+          "summary": "미국의 11월 고용지표가 시장 예상치를 크게 밑돌면서 연방준비제도(Fed·연준)의 이달 빅스텝(기준금리 0.50%포인트 인상) 가능성이 낮아졌다는 분석이 나온다. 7일 증권업계에 ..",
+          "publishedAt": "2026-12-07T01:06:48.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/07/rcv.YNA.20261120.PRU20261120007301009_R.jpg",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 6
+        },
+        {
+          "title": "[글로벌 마켓시황] 한국시간 10일 기준금리 결정…주가 지수 선물 일제히 하락",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880107",
+          "summary": "글로벌 시황입니다.먼저 이번 주 뉴욕증시부터 살펴보겠습니다.올해 마지막 연방공개시장위원회 FOMC 정례회의가 현지시간 8일부터 이틀간 진행되며 …",
+          "publishedAt": "2026-12-06T22:46:00.000Z",
+          "image": "https://img.sbs.co.kr/newimg/news/20261207/202247610_1280.jpg",
+          "sourceName": "SBS",
+          "sourceId": "sbs-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 5.9
+        },
+        {
+          "title": "KT&G, 9억달러 수출의 탑 수상…9년 만에 자체 수출 기록 경신",
+          "link": "https://www.yna.co.kr/view/AKR20261207036800030",
+          "summary": "(서울=연합뉴스) 한주홍 기자 = KT&amp;G[033780]는 지난 4일 서울 코엑스에서 열린 제63회 무역의 날 기념식에서 '9억불 수출의...",
+          "publishedAt": "2026-12-07T00:33:21.000Z",
+          "image": "https://img.yna.co.kr/photo/cms/2025/02/26/79/PCM20250226000079030_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
-          "score": 6.4
-        },
-        {
-          "title": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
-          "link": "https://www.yna.co.kr/view/AKR20261205042600002",
-          "summary": "(서울=연합뉴스) 채새롬 기자 = 한국은행의 기준금리 인상과 시장금리 상승 영향으로 은행들이 잇따라 정기예금 금리를 높이고 있다.",
-          "publishedAt": "2026-12-06T01:00:02.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/13/PYH2026091307140001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 5.8
-        },
-        {
-          "title": "내년 전국 평균 ‘40도 폭염’에 폭우까지 겹친다면?···한국은행의 섬뜩한 경고",
-          "link": "https://www.khan.co.kr/article/202612041532001/",
-          "summary": "한은·금감원·기상청 ‘기후금융 콘퍼런스’“GDP 2.1% 감소 가능성” 분석 나와 물가상승률 2028년 1%P 가까이 상승2030년 전기·가스 공급업 주가 78%↓은행·보험사 누적 62조 손실…손보 54조서울 전역에 폭염특보 최고 단계인 폭염중대경보가 발효된 지난 8월4일 서울 동작구 기상청 최고기온 분포도 모니터에 서울과 경기, 강원 일부 지역이 붉게 나…",
-          "publishedAt": "2026-12-04T06:32:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 4.9
+          "score": 4.5
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 202,
+      "poolSize": 196,
       "items": [
         {
           "title": "모든 중생의 성불 선언한 대승불교의 정수",
@@ -105,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.5
+          "score": 3.2
         },
         {
           "title": "[법인 스님의 문자 반야] 67. 육수면(六睡眠)",
@@ -118,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.5
+          "score": 3.2
         },
         {
           "title": "[반야 참회로 여는 수행의 첫걸음] 23. 한이 많은 사람의 참회 기도법",
@@ -131,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.5
+          "score": 3.2
         },
         {
           "title": "불교란 무엇이며, 어떻게 공부할 지 본질을 묻다",
@@ -144,20 +144,20 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.5
+          "score": 3.1
         },
         {
-          "title": "직지사 차기 주지 후보에 장명스님 재선출",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506757",
-          "summary": "조계종 제8교구본사 직지사 차기 주지 후보에 현 주지 장명 스님이 재선출됐다. 지난 4년간 교구를 이끌어온 장명 스님은 산중총회 대중의 재신임을 얻어 다시 4년간 직지사를 이끌게 됐다.직지사는 12월 4일 경내 만덕전에서 산중총회를 개최하고 차기 주지 후보 선출의 건을 상정해 장명 스님을 만장일치로 당선을 확정했다.이날 산중총회는 삼귀의와 반야심경 봉독에…",
-          "publishedAt": "2026-12-05T00:20:15.000Z",
+          "title": "명상전문도량 성주 자비선사, 개산 20주년 법회 봉행",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123066",
+          "summary": "경북 성주군에 자리한 명상전문도량 조계종 자비선사가 사찰 창건 20주년을 맞아 오늘(6일) 경내 대웅전에서 기념법회를 봉행했습니다.법회는 기념영상 상영과 경과보고, 감사패와 공로패 전달, 발원문 낭독, 선원장 원허 지운스님 특별법문 순으로 진행됐습니다.지운스님은 법어를 통해 많은 불자들이 깨달음을 얻을 수 있는 수행공간으로 자비선사가 오랫동안 자리매김하기…",
+          "publishedAt": "2026-12-06T22:19:18.000Z",
           "image": "",
-          "sourceName": "현대불교",
-          "sourceId": "hyunbul",
+          "sourceName": "BBS 불교방송",
+          "sourceId": "bbs-news",
           "candidates": [
             "buddhism"
           ],
-          "score": 2.3
+          "score": 2.9
         }
       ]
     },
@@ -185,7 +185,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 6.2
+          "score": 6
         },
         {
           "title": "A Priorism in Moral Epistemology",
@@ -211,7 +211,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.6
+          "score": 4.3
         },
         {
           "title": "Art and Ethical Value",
@@ -224,20 +224,20 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.3
+          "score": 4
         },
         {
-          "title": "성균관대·경희대 공동 연구팀, 고전압 배터리 수명 저하 원인 표면·내부로 구분해 규명",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213234",
-          "summary": "성균관대 에너지과학과 윤원섭 교수 연구팀과 경희대 박민식 교수 연구팀이 4.6V 고전압 리튬이온배터리의 수명을 줄이는 복합적인 열화 원인을 양극재의 표면과 내부로 구분해 규명했다고 밝혔다. 연구팀은 대표적인 양극재(LiCoO2)에 탄탈산리튬(LiTaO3) 보호막을 얇게 입혀 표면 손상만 선택적으로 억제했다. 포항방사광가속기의 X선 분석을 통해 용량 감소를…",
-          "publishedAt": "2026-12-04T17:25:01.000Z",
+          "title": "1990년대 ‘푸코 붐’에서 2021년 스캔들까지…한국은 어떻게 푸코를 읽었나 [.txt]",
+          "link": "https://www.hani.co.kr/arti/culture/religion/1290484.html",
+          "summary": "",
+          "publishedAt": null,
           "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
+          "sourceName": "한겨레 문화",
+          "sourceId": "hani-culture",
           "candidates": [
             "philosophy"
           ],
-          "score": 3.6
+          "score": 3.5
         }
       ]
     },
@@ -252,7 +252,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 182,
+      "poolSize": 173,
       "items": [
         {
           "title": "[신간] 큐레이터가 된 사회학자…'미술관을 걷다가 사직서를 썼습니다'",
@@ -265,7 +265,7 @@
           "candidates": [
             "art"
           ],
-          "score": 6.7
+          "score": 6.4
         },
         {
           "title": "[주말의 취향] 국가가 지운 문서, 예술이 되다···제니 홀저의 ‘검열 회화’",
@@ -278,46 +278,47 @@
           "candidates": [
             "art"
           ],
-          "score": 5.2
+          "score": 4.9
         },
         {
-          "title": "‘집단 성폭행’ 수사받는 작가 미셸 우엘벡…신간 출간도 보류",
-          "link": "https://www.khan.co.kr/article/202612052147001/",
-          "summary": "미셸 우엘벡. 게티이미지프랑스 국민 배우 제라르 드파르디외와 함꼐 집단 성폭행 혐의로 수사를 받게 된 소설가 미셸 우엘벡의 신간 출간이 보류됐다. 우엘벡은 프랑스 최고 권위의 문학상인 공쿠르상을 받은 작가다.영국 일간 가디언은 4일(현지시간) 프랑스 출판사 플라마리옹이 내년 초 출간 예정이었던 우엘벡의 소설을 내지 않기로 결정했다고 보도했다. 출판사는 출간…",
-          "publishedAt": "2026-12-05T12:47:00.000Z",
+          "title": "열다섯 소녀가 그림으로 전하는 세상…한소윤 그림 전시회",
+          "link": "https://www.yna.co.kr/view/AKR20261207065400062",
+          "summary": "(강릉=연합뉴스) 유형재 기자 = 말로 다 표현하지 못한 마음을 그림으로 전하는 열다섯 소녀의 특별한 전시회가 강릉에서 열린다.",
+          "publishedAt": "2026-12-07T01:46:17.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207065400062_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "동서발전 지원 중기 5개 사, 국제발명전시회서 6개 상",
+          "link": "https://www.yna.co.kr/view/AKR20261207033800057",
+          "summary": "(울산=연합뉴스) 장영은 기자 = 한국동서발전은 최근 서울 코엑스에서 열린 '2026 서울국제발명전시회'에서 참가를 지원한 중소기업 5개 사가 ...",
+          "publishedAt": "2026-12-07T00:29:45.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207033800057_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ",
+            "art"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "비틀린 청동 기둥에 낯선 우리의 얼굴이…조각가 토니 크랙 ‘형태의 대화’전",
+          "link": "https://www.khan.co.kr/article/202612062026005/",
+          "summary": "토니 크랙이 지난달 26일 서울 용산구 타데우스 로팍에서 열린 기자간담회에서 ‘대지 너머’ 옆에 서서 작업에 대해 설명하고 있다.“서울은 흥미로운 도시입니다. 그런데 세계 어디를 가도 볼 수 있는 것들이 여기에도 있어요. 같은 아스팔트, 같은 벽, 같은 기하학적 형태죠.”영국의 대표적인 현대 조각가 토니 크랙(77)은 지난달 26일 타데우스 로팍 서울에서…",
+          "publishedAt": "2026-12-06T11:26:00.000Z",
           "image": "",
           "sourceName": "경향신문",
           "sourceId": "khan-culture",
           "candidates": [
             "art"
           ],
-          "score": 4
-        },
-        {
-          "title": "집단성폭행 혐의 佛 유명 작가 우엘벡, 신작 출간 보류돼",
-          "link": "https://www.yna.co.kr/view/AKR20261205051400009",
-          "summary": "(서울=연합뉴스) 박성진 기자 = 프랑스의 대표적인 현대 소설가인 미셸 우엘벡(70)이 프랑스 국민배우 제라르 드파르디외(77)와 함께 집단 성...",
-          "publishedAt": "2026-12-05T11:49:02.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/05/AKR20261205051400009_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4
-        },
-        {
-          "title": "[금주핫템] 노스페이스 '비알레띠 협업 제품'·오설록 '해리포터 컬렉션'",
-          "link": "https://www.yna.co.kr/view/AKR20261202183100030",
-          "summary": "▲ 노스페이스는 이탈리아 커피 브랜드 '비알레띠'와 협업한 제품을 출시했다. 대표 제품인 '어드벤처 커피 세트 스몰'은 노스페이스의 전용 수납 ...",
-          "publishedAt": "2026-12-04T22:00:07.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202183100030_06_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 3.7
+          "score": 4.2
         }
       ]
     }
