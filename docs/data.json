@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-08T06:57:41.950Z",
+  "builtAt": "2026-12-08T21:04:56.448Z",
   "cards": [
     {
       "id": "econ",
@@ -12,72 +12,72 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 335,
+      "poolSize": 332,
       "items": [
         {
-          "title": "[외환] 원/달러 환율 5.8원 오른 1,320.2원(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261208134000002",
-          "summary": "(",
-          "publishedAt": "2026-12-08T06:30:46.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208134000002_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
+          "title": "\"韓경제 K자형 양극화 극심…물가안정 확신때까지 긴축\"",
+          "link": "https://www.mk.co.kr/news/economy/12229355",
+          "summary": "신현송 한국은행 총재(사진)는 인공지능(AI) 투자 붐에 따른 반도체 호황에도 성장의 온기가 내수 전반으로 확산하지 못하면서 한국 경제의 'K자형' 양극화가 심화하고 있다고 진단했..",
+          "publishedAt": "2026-12-08T13:55:58.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/09/20261209_01170110000001_M00.jpg",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.5
+          "score": 7.4
         },
         {
-          "title": "경제학자 84% \"美연준 이번주 금리 인상\"…증시 불안 가중",
-          "link": "https://www.hankyung.com/article/202612085528i",
-          "summary": "",
-          "publishedAt": "2026-12-07T23:25:49.000Z",
-          "image": "",
-          "sourceName": "한국경제",
-          "sourceId": "hankyung-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.3
-        },
-        {
-          "title": "반도체 호황에 10월 경상수지 흑자 503억달러···역대 2위",
-          "link": "https://www.khan.co.kr/article/202612080847001/",
-          "summary": "2026년 10월 국제수지(잠정). 한국은행 제공반도체 호황에 힘입어 지난 10월 상품 수출이 1년 전의 두 배로 늘면서 경상수지 흑자가 역대 두 번째로 큰 규모를 기록했다. 올해 들어 10월까지 누적 경상수지 흑자는 4000억달러에 육박했다.한국은행이 8일 발표한 ‘10월 국제수지(잠정)’ 통계를 보면 지난 10월 경상수지는 503억6000만달러 흑자로…",
-          "publishedAt": "2026-12-07T23:47:00.000Z",
+          "title": "신현송 “한국 경제, 극명한 K자형…금리 인상 따른 원화 강세가 격차 완화에 도움”",
+          "link": "https://www.khan.co.kr/article/202612082211001/",
+          "summary": "신현송 한은 총재가 26일 서울 중구 한국은행에서 열린 금융통화위원회의 통화정책 방향에 대해 설명하고 있다. 사진공동취재단신현송 한국은행 총재가 “한국 경제는 K자형 경제의 매우 극명한 사례”라고 진단하며, 금리 인상이 원화 강세를 통해 이 같은 간극을 완화할 수 있다고 밝혔다.신 총재는 8일 영국 파이낸셜타임스(FT)가 개최한 ‘글로벌 보드룸 콘퍼런스’에…",
+          "publishedAt": "2026-12-08T13:11:00.000Z",
           "image": "",
           "sourceName": "경향신문",
           "sourceId": "khan-economy",
           "candidates": [
             "econ"
           ],
-          "score": 5.9
+          "score": 7.3
         },
         {
-          "title": "일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리 인상 폭 주목",
-          "link": "https://www.mk.co.kr/news/economy/12227509",
-          "summary": "미국의 11월 고용지표가 시장 예상치를 크게 밑돌면서 연방준비제도(Fed·연준)의 이달 빅스텝(기준금리 0.50%포인트 인상) 가능성이 낮아졌다는 분석이 나온다. 7일 증권업계에 ..",
-          "publishedAt": "2026-12-07T01:06:48.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/07/rcv.YNA.20261120.PRU20261120007301009_R.jpg",
+          "title": "고금리에 빚 부담 커지자 … 연체채권 매입펀드 연장",
+          "link": "https://www.mk.co.kr/news/economy/12229046",
+          "summary": "금융당국이 개인 연체자에 대한 과도한 빚 독촉을 막기 위해 도입한 '개인연체채권 매입펀드' 운영 기간을 내년까지 연장하는 방안을 검토한다. 고금리 장기화로 취약 차주의 상환 부담이..",
+          "publishedAt": "2026-12-08T08:25:32.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/09/20261209_01110112000005_S00.jpg",
           "sourceName": "매일경제",
           "sourceId": "mk-economy",
           "candidates": [
             "econ"
           ],
-          "score": 5.4
+          "score": 7.2
         },
         {
-          "title": "이형일 \"내년 국채투자 시대 구현…글로벌 투자기반 확대\"",
-          "link": "https://www.yna.co.kr/view/AKR20261208125500002",
-          "summary": "(세종=연합뉴스) 이미령 기자 = 이형일 부총리 겸 재정경제부 장관은 내년 '전 국민 국채투자 시대'를 구현하고 세계국채지수(WGBI) 편입 성...",
-          "publishedAt": "2026-12-08T06:00:00.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120815970001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
+          "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883285",
+          "summary": "▲ 코스피가 반등에 성공해 2% 상승 마감한 8일 서울 중구 하나은행 본점 딜링룸에 코스피와 코스닥, 원/달러 환율이 표시되고 있다.…",
+          "publishedAt": "2026-12-08T07:35:00.000Z",
+          "image": "https://img.sbs.co.kr/newimg/news/20261208/202248159_1280.jpg",
+          "sourceName": "SBS",
+          "sourceId": "sbs-economy",
           "candidates": [
             "econ"
           ],
-          "score": 4.5
+          "score": 7.2
+        },
+        {
+          "title": "‘메모리 정점론’에도 코스피 5300선 회복…이번 주 FOMC가 변수",
+          "link": "https://www.khan.co.kr/article/202612081631001/",
+          "summary": "8일 서울 중구 하나은행 딜링룸에 코스피 지수가 표시돼 있다. 2026.12.08. 정효진 기자코스피 지수가 8일 미국발 ‘메모리 정점론’에 장 초반 크게 밀렸다가 반등에 성공하며 5300선을 되찾았다. 다만 반도체 업황 우려가 가시지 않은 데다 미국 연방준비제도(연준)의 금리 결정도 앞두고 있어 당분간 변동성이 클 것이라는 관측이 나온다.한국거래소에 따르…",
+          "publishedAt": "2026-12-08T07:31:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.2
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 172,
+      "poolSize": 190,
       "items": []
     },
     {
@@ -106,7 +106,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 143,
+      "poolSize": 145,
       "items": [
         {
           "title": "Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program",
@@ -135,39 +135,40 @@
           "score": 6
         },
         {
-          "title": "한국공학대 권구민 박사과정생, 자폐 아동 뇌파 연구로 학술대회 우수상",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213359",
-          "summary": "권구민 한국공학대 박사과정생이 자폐스펙트럼장애 아동의 뇌파 연구로 우수상을 받았다. 권씨는 11월 27일 백범김구기념관 컨벤션홀에서 열린 2026 대한불안의학회 추계학술대회에서 연구 결과를 포스터로 발표했다. 이 연구는 심미선 한국공학대 교수 연구팀과 이승환 인제대 일산백병원 정신건강의학과 교수 연구팀이 공동으로 수행했다. 연구팀은 14세 미만 아동 298…",
-          "publishedAt": "2026-12-08T09:16:14.000Z",
+          "title": "The Best Philosophy Books of 2026",
+          "link": "https://3quarksdaily.com/3quarksdaily/2026/12/the-best-philosophy-books-of-2026.html",
+          "summary": "Nigel Warburton interviewed by Cal Flyn at Five Books: Well, let’s have a look at the five books you’ve elected to recommend, beginning with Lani Watson’s Q: The Hidden Power of Questions in a World T…",
+          "publishedAt": "2026-12-08T19:45:00.000Z",
+          "image": "https://3quarksdaily.com/wp-content/uploads/2026/12/Q-Lani-Watson-book-cover-360x360.jpg",
+          "sourceName": "3 Quarks Daily",
+          "sourceId": "3quarks",
+          "candidates": [
+            "philosophy",
+            "art"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "부산대 여성연구소, ‘인공지능시대, 플랫폼 노동과 젠더’ 학술대회 개최",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213382",
+          "summary": "부산대 여성연구소가 오는 12일 오전 10시 교내 인덕관 101호에서 부산노동권익센터와 함께 '인공지능시대, 플랫폼 노동과 젠더'를 주제로 2026년 정기학술대회를 연다. 부산대 여성연구소는 1989년부터 젠더와 성평등을 주제로 정기학술대회를 개최해왔다고 밝혔다. 이번 학술대회에서는 생성형 인공지능과 플랫폼 기술이 노동시장에 미치는 영향, 여성·청년·비정규…",
+          "publishedAt": "2026-12-08T18:26:24.000Z",
           "image": "",
           "sourceName": "교수신문",
           "sourceId": "kyosu",
           "candidates": [
             "philosophy"
           ],
-          "score": 4.5
+          "score": 4.4
         },
         {
-          "title": "한양대 인공지능연구실, 주요 AI 국제학술대회서 논문 30편 이상 채택",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213272",
-          "summary": "한양대 컴퓨터소프트웨어학부 최용석 교수가 이끄는 인공지능연구실이 2026년 세계 주요 인공지능 국제학술대회 6곳에서 논문 30편 이상이 채택됐다고 밝혔다. 연구실은 NeurIPS, CVPR, ICML, ICLR, ACL, EMNLP 등에서 연구성과를 인정받았다고 설명했다. 연구팀은 AI가 스스로 문제 해결 과정을 계획하고 자신의 판단을 검증하며 지속적으로…",
-          "publishedAt": "2026-12-08T08:34:01.000Z",
+          "title": "포이어바흐 논문집",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213406",
+          "summary": "헤겔 이후를 꿈꾼 철학자, 루트비히 포이어바흐에리히 티스가 편집한 『포이어바흐 저작집』에서 논문 4편과 서신 2편을 뽑아 우리말로 옮겼다. 「헤겔 철학 비판을 위하여」와 「육체와 영혼, 살과 정신의 이원론에 반대하여」는 국내 초역이다. 그간 국내 번역이 『기독교의 본질』 같은 종교·신학 비판서에 치중해 철학 연구가 미진했던 현실을 짚는다. 1839년과 18…",
+          "publishedAt": "2026-12-08T18:23:26.000Z",
           "image": "",
           "sourceName": "교수신문",
           "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.5
-        },
-        {
-          "title": "Logic and Language in Early Chinese Philosophy",
-          "link": "https://plato.stanford.edu/entries/chinese-logic-language/",
-          "summary": "[Revised entry by Marshall D. Willman on December 7, 2026. Changes to: Main text, Bibliography] While growing attention has been paid in recent years to the logical insights and contributions of philo…",
-          "publishedAt": "2026-12-08T02:10:37.000Z",
-          "image": "",
-          "sourceName": "Stanford Encyclopedia",
-          "sourceId": "stanford-sep",
           "candidates": [
             "philosophy"
           ],
@@ -186,33 +187,20 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 180,
+      "poolSize": 185,
       "items": [
         {
-          "title": "전승공예대전 대통령상에 류오형 작가…16∼24일 수상작 전시",
-          "link": "https://www.yna.co.kr/view/AKR20261208025100005",
-          "summary": "(서울=연합뉴스) 김예나 기자 = 국가유산청과 국가무형유산기능협회는 '제51회 대한민국 전승공예대전' 대통령상 수상자로 류오형 작가를 선정했다고...",
-          "publishedAt": "2026-12-08T00:00:01.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208025100005_01_i_P2.jpg",
+          "title": "국립현대미술관, '소망나무' 행사…아동 미술 심리치료 지원",
+          "link": "https://www.yna.co.kr/view/AKR20261208166300005",
+          "summary": "(서울=연합뉴스) 김예나 기자 = 국립현대미술관은 내년 1월 10일까지 서울관에서 관람객 참여형 예술 나눔 행사인 'MMCA 소망나무'를 연다고...",
+          "publishedAt": "2026-12-08T08:37:07.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208166300005_02_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 7.4
-        },
-        {
-          "title": "[부산소식] 부산현대미술관 플랫폼 '공생 직조'",
-          "link": "https://www.yna.co.kr/view/AKR20261208021400051",
-          "summary": "(부산=연합뉴스) ▲ 부산현대미술관 플랫폼 '공생 직조' = 부산현대미술관은 오는 11일부터 내년 3월 7일까지 미술관 2층 전시실에서 2026...",
-          "publishedAt": "2026-12-07T23:23:13.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208021400051_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 5.8
+          "score": 7.2
         },
         {
           "title": "쥐 죽은 듯 엎드린 이불, ‘멍’ 하고 말하는 현판···장인의 손끝에서 건져 올린 유희",
@@ -225,7 +213,20 @@
           "candidates": [
             "art"
           ],
-          "score": 5.5
+          "score": 5.2
+        },
+        {
+          "title": "인사동서 느끼는 한국화의 매력…16∼21일 '한국화 아트페어'",
+          "link": "https://www.yna.co.kr/view/AKR20261208153000005",
+          "summary": "(서울=연합뉴스) 김예나 기자 = 한국화진흥회는 16∼21일 서울 인사동 일대에서 '2026 한국화 아트페어 - 팝업! 한국화! 우리나라 우리그...",
+          "publishedAt": "2026-12-08T07:40:31.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208153000005_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.2
         },
         {
           "title": "한국문화예술위원회, 조형준 예술극장장·김지연 미술관장 임명",
@@ -238,7 +239,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.5
+          "score": 4.2
         },
         {
           "title": "남원 왕정동 도요지 출토 백자·분청사기, 향토박물관서 전시",
@@ -251,7 +252,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.5
+          "score": 4.2
         }
       ]
     }
