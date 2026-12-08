@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-07T12:32:07.944Z",
+  "builtAt": "2026-12-08T06:57:41.950Z",
   "cards": [
     {
       "id": "econ",
@@ -12,72 +12,72 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 338,
+      "poolSize": 335,
       "items": [
         {
-          "title": "[머니버스] 오픈AI발 악재에 \"아시아 시장 길들이려는 의심도\"…미 연준, 내년 초 공격적인 금리 인상 가능성은?",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881377",
-          "summary": "'SBS <뉴스브리핑>' ■ <뉴스브리핑> ■ 진행 : 박진호 논설위원■ 박상현 iM증권 리서치센…",
-          "publishedAt": "2026-12-07T09:05:00.000Z",
-          "image": "https://img.sbs.co.kr/newimg/news/20261207/202247758_1280.jpg",
-          "sourceName": "SBS",
-          "sourceId": "sbs-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.4
-        },
-        {
-          "title": "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저",
-          "link": "https://www.yna.co.kr/view/AKR20261207127400002",
-          "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 미국 고용지표가 시장 예상을 하회하고 미국 기준금리 결정을 앞둔 7일 하락세를 보였다.",
-          "publishedAt": "2026-12-07T07:04:53.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120701530001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.4
-        },
-        {
-          "title": "[외환] 원/달러 환율 8.3원 내린 1,314.4원(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261207117700002",
+          "title": "[외환] 원/달러 환율 5.8원 오른 1,320.2원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261208134000002",
           "summary": "(",
-          "publishedAt": "2026-12-07T06:34:38.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207117700002_01_i_P2.jpg",
+          "publishedAt": "2026-12-08T06:30:46.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208134000002_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.5
         },
         {
-          "title": "\"미국 금리 올려도 환율 안정…연말 코스피 5,500 전망\"",
-          "link": "https://www.yna.co.kr/view/AKR20261207114300002",
-          "summary": "(서울=연합뉴스) 이도흔 기자 = 미국 연방준비제도(Fed·연준)가 이달 기준금리를 인상하더라도 원/달러 환율은 국내 수출 호조에 힘입어 안정적...",
-          "publishedAt": "2026-12-07T06:23:50.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2024/12/19/PYH2024121907150001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
+          "title": "경제학자 84% \"美연준 이번주 금리 인상\"…증시 불안 가중",
+          "link": "https://www.hankyung.com/article/202612085528i",
+          "summary": "",
+          "publishedAt": "2026-12-07T23:25:49.000Z",
+          "image": "",
+          "sourceName": "한국경제",
+          "sourceId": "hankyung-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.3
         },
         {
-          "title": "강달러의 귀환…AI 붐·매파 연준에 올해 달러가치 10% 상승",
-          "link": "https://www.yna.co.kr/view/AKR20261207112500009",
-          "summary": "(서울=연합뉴스) 주종국 기자 = 올해 1월에 4년 만의 최저치로 떨어지며 약세 전망이 많던 달러화 가치가 이후 강세로 돌아서면서 12월 초 현...",
-          "publishedAt": "2026-12-07T06:18:31.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/03/04/PYH2026030414510001300_P2.jpg",
+          "title": "반도체 호황에 10월 경상수지 흑자 503억달러···역대 2위",
+          "link": "https://www.khan.co.kr/article/202612080847001/",
+          "summary": "2026년 10월 국제수지(잠정). 한국은행 제공반도체 호황에 힘입어 지난 10월 상품 수출이 1년 전의 두 배로 늘면서 경상수지 흑자가 역대 두 번째로 큰 규모를 기록했다. 올해 들어 10월까지 누적 경상수지 흑자는 4000억달러에 육박했다.한국은행이 8일 발표한 ‘10월 국제수지(잠정)’ 통계를 보면 지난 10월 경상수지는 503억6000만달러 흑자로…",
+          "publishedAt": "2026-12-07T23:47:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 5.9
+        },
+        {
+          "title": "일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리 인상 폭 주목",
+          "link": "https://www.mk.co.kr/news/economy/12227509",
+          "summary": "미국의 11월 고용지표가 시장 예상치를 크게 밑돌면서 연방준비제도(Fed·연준)의 이달 빅스텝(기준금리 0.50%포인트 인상) 가능성이 낮아졌다는 분석이 나온다. 7일 증권업계에 ..",
+          "publishedAt": "2026-12-07T01:06:48.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/07/rcv.YNA.20261120.PRU20261120007301009_R.jpg",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 5.4
+        },
+        {
+          "title": "이형일 \"내년 국채투자 시대 구현…글로벌 투자기반 확대\"",
+          "link": "https://www.yna.co.kr/view/AKR20261208125500002",
+          "summary": "(세종=연합뉴스) 이미령 기자 = 이형일 부총리 겸 재정경제부 장관은 내년 '전 국민 국채투자 시대'를 구현하고 세계국채지수(WGBI) 편입 성...",
+          "publishedAt": "2026-12-08T06:00:00.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120815970001300_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 4.5
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 167,
+      "poolSize": 172,
       "items": []
     },
     {
@@ -106,21 +106,8 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 142,
+      "poolSize": 143,
       "items": [
-        {
-          "title": "마음 다스려 병 고친다…'사상의학의 해설과 응용' 출간, 암기 넘어 체득으로",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213288",
-          "summary": "[신간_『사상의학의 해설과 응용』]",
-          "publishedAt": "2026-12-07T13:27:05.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 6
-        },
         {
           "title": "Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program",
           "link": "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/",
@@ -148,30 +135,43 @@
           "score": 6
         },
         {
-          "title": "강원대 철학과·철학실천연구소, 평산신씨대종중과 학술·교육 업무협약 체결",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213227",
-          "summary": "강원대 철학과와 철학실천연구소가 12월 3일 평산신씨대종중과 학술·교육 교류·상호 발전을 위한 업무협약을 체결했다. 이번 협약은 평산신씨대종중의 전통문화 자산과 강원대의 인문학 연구·교육 역량을 연계해 지역 유학 사상 연구와 현장 중심 교육 기회를 확대하기 위해 마련됐다. 협약에는 학술·문화 교류, 협력관계 구축, 연계 교육과정 운영 등이 포함됐다. 강원대…",
-          "publishedAt": "2026-12-04T17:22:31.000Z",
+          "title": "한국공학대 권구민 박사과정생, 자폐 아동 뇌파 연구로 학술대회 우수상",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213359",
+          "summary": "권구민 한국공학대 박사과정생이 자폐스펙트럼장애 아동의 뇌파 연구로 우수상을 받았다. 권씨는 11월 27일 백범김구기념관 컨벤션홀에서 열린 2026 대한불안의학회 추계학술대회에서 연구 결과를 포스터로 발표했다. 이 연구는 심미선 한국공학대 교수 연구팀과 이승환 인제대 일산백병원 정신건강의학과 교수 연구팀이 공동으로 수행했다. 연구팀은 14세 미만 아동 298…",
+          "publishedAt": "2026-12-08T09:16:14.000Z",
           "image": "",
           "sourceName": "교수신문",
           "sourceId": "kyosu",
           "candidates": [
             "philosophy"
           ],
-          "score": 4.1
+          "score": 4.5
         },
         {
-          "title": "Art and Ethical Value",
-          "link": "https://plato.stanford.edu/entries/art-ethical-value/",
-          "summary": "[New Entry by A. W. Eaton and Nils-Hennes Stear on December 5, 2026.] In a 1926 lecture on art, W.E.B. DuBois asked: \"What has Beauty to do with Truth and Goodness?\" He answered that \"in the world in…",
-          "publishedAt": "2026-12-06T00:35:38.000Z",
+          "title": "한양대 인공지능연구실, 주요 AI 국제학술대회서 논문 30편 이상 채택",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213272",
+          "summary": "한양대 컴퓨터소프트웨어학부 최용석 교수가 이끄는 인공지능연구실이 2026년 세계 주요 인공지능 국제학술대회 6곳에서 논문 30편 이상이 채택됐다고 밝혔다. 연구실은 NeurIPS, CVPR, ICML, ICLR, ACL, EMNLP 등에서 연구성과를 인정받았다고 설명했다. 연구팀은 AI가 스스로 문제 해결 과정을 계획하고 자신의 판단을 검증하며 지속적으로…",
+          "publishedAt": "2026-12-08T08:34:01.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "Logic and Language in Early Chinese Philosophy",
+          "link": "https://plato.stanford.edu/entries/chinese-logic-language/",
+          "summary": "[Revised entry by Marshall D. Willman on December 7, 2026. Changes to: Main text, Bibliography] While growing attention has been paid in recent years to the logical insights and contributions of philo…",
+          "publishedAt": "2026-12-08T02:10:37.000Z",
           "image": "",
           "sourceName": "Stanford Encyclopedia",
           "sourceId": "stanford-sep",
           "candidates": [
             "philosophy"
           ],
-          "score": 3.8
+          "score": 4.4
         }
       ]
     },
@@ -186,8 +186,34 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 176,
+      "poolSize": 180,
       "items": [
+        {
+          "title": "전승공예대전 대통령상에 류오형 작가…16∼24일 수상작 전시",
+          "link": "https://www.yna.co.kr/view/AKR20261208025100005",
+          "summary": "(서울=연합뉴스) 김예나 기자 = 국가유산청과 국가무형유산기능협회는 '제51회 대한민국 전승공예대전' 대통령상 수상자로 류오형 작가를 선정했다고...",
+          "publishedAt": "2026-12-08T00:00:01.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208025100005_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "[부산소식] 부산현대미술관 플랫폼 '공생 직조'",
+          "link": "https://www.yna.co.kr/view/AKR20261208021400051",
+          "summary": "(부산=연합뉴스) ▲ 부산현대미술관 플랫폼 '공생 직조' = 부산현대미술관은 오는 11일부터 내년 3월 7일까지 미술관 2층 전시실에서 2026...",
+          "publishedAt": "2026-12-07T23:23:13.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208021400051_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 5.8
+        },
         {
           "title": "쥐 죽은 듯 엎드린 이불, ‘멍’ 하고 말하는 현판···장인의 손끝에서 건져 올린 유희",
           "link": "https://www.khan.co.kr/article/202612071556001/",
@@ -199,26 +225,13 @@
           "candidates": [
             "art"
           ],
-          "score": 5.9
+          "score": 5.5
         },
         {
-          "title": "[주말의 취향] 국가가 지운 문서, 예술이 되다···제니 홀저의 ‘검열 회화’",
-          "link": "https://www.khan.co.kr/article/202612050800001/",
-          "summary": "제니 홀저 ‘South North’(2026) 국제갤러리 제공주말의취향‘주말의 취향’은 지면에 다 담기 어려운 문화 현장의 소식들을 풀어서 전합니다. 마음은 가볍게, 생각은 깊이 할 수 있는 작품을 소개합니다.전시 하나를 보고 나왔다가 같은 골목에서 갤러리를 한 곳 더 발견하는 재미가 있죠. 이번 주말엔 서울 도산공원과 삼청동 주변에서 산책 삼아 들를 ··…",
-          "publishedAt": "2026-12-04T23:00:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.7
-        },
-        {
-          "title": "긴 검은 선 따라 이불이 말 걸고 나무가 “멍” 하고",
-          "link": "https://www.khan.co.kr/article/202612072022005/",
-          "summary": "서울시립미술관 ‘요모조모 이슬기’전…익숙한 대상 속 뜻밖의 발견서울시립미술관 ‘요모조모 이슬기’ 전시 모습. 익숙한 사물을 여러 각도에서 살피며 그 안에 깃든 사람과 기억, 문화의 관계를 새롭게 발견하도록 이끈다. Seulgi Lee ⓒADAGP, Paris, 2026서울시립미술관 서소문본관에서 열리는 ‘요모조모 이슬기’는 보다보면 슬며시 웃음이 나는 전시…",
-          "publishedAt": "2026-12-07T11:22:00.000Z",
+          "title": "한국문화예술위원회, 조형준 예술극장장·김지연 미술관장 임명",
+          "link": "https://www.khan.co.kr/article/202612081502001/",
+          "summary": "한국문화예술위원회 조형준 예술극장장, 김지연 미술관장(왼쪽부터). 한국문화예술위원회 제공한국문화예술위원회(아르코)는 신임 예술극장장에 조형준씨, 미술관장에 김지연씨를 임명했다고 8일 밝혔다.조 신임 극장장은 아르코예술극장 기획자, 서울프린지네트워크 프로그래머, 안산문화재단 공연기획부장을 지냈다. 조 극장장은 “서울 대학로와 전국의 공연예술 생태계를 유기적·…",
+          "publishedAt": "2026-12-08T06:02:00.000Z",
           "image": "",
           "sourceName": "경향신문",
           "sourceId": "khan-culture",
@@ -228,30 +241,17 @@
           "score": 4.5
         },
         {
-          "title": "강유정 “한류 중국 진출 확대 전망···예술요원 병역특례는 단계적 축소”",
-          "link": "https://www.khan.co.kr/article/202612071805001/",
-          "summary": "강유정 문화체육관광부 장관 후보자가 지난달 26일 서울 종로구 국립현대미술관 서울관 사무동에 마련된 인사청문회 준비단 사무실로 출근하며 취재진 질문에 답하고 있다. 연합뉴스강유정 문화체육관광부 장관 후보자는 한중 자유무역협정(FTA) 서비스·투자 후속 협상 타결과 관련해 “한류 콘텐츠 진출이 크게 확대될 것으로 전망된다”며 “2027년 한중 수교 35주년을…",
-          "publishedAt": "2026-12-07T09:05:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.4
-        },
-        {
-          "title": "[청주소식] 한국공예관, 뮤지엄숍 신규 입점 작가·업체 모집",
-          "link": "https://www.yna.co.kr/view/AKR20261207149400064",
-          "summary": "(청주=연합뉴스) 청주시한국공예관은 내년 1월 3일까지 공예·문화상품 판매 공간인 뮤지엄숍에 입점할 작가와 업체를 모집한다고 7일 밝혔다.",
-          "publishedAt": "2026-12-07T08:40:50.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207149400064_01_i_P2.jpg",
+          "title": "남원 왕정동 도요지 출토 백자·분청사기, 향토박물관서 전시",
+          "link": "https://www.yna.co.kr/view/AKR20261208112400055",
+          "summary": "(남원=연합뉴스) 백도인 기자 = 전북 남원시 향토박물관이 '왕정동 도요지' 출토 유물 전시회를 8일 시작했다.",
+          "publishedAt": "2026-12-08T05:03:20.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208112400055_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.4
+          "score": 4.5
         }
       ]
     }
