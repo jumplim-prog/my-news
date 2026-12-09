@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-08T21:04:56.448Z",
+  "builtAt": "2026-12-09T15:51:09.451Z",
   "cards": [
     {
       "id": "econ",
@@ -12,8 +12,60 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 332,
+      "poolSize": 339,
       "items": [
+        {
+          "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261209053551071",
+          "summary": "(워싱턴·서울=연합뉴스) 이유미 특파원 고현실 기자 = 도널드 트럼프 미국 대통령이 연방준비제도(Fed·연준)의 기준금리 결정을 앞두고 연준 이...",
+          "publishedAt": "2026-12-09T12:16:20.000Z",
+          "image": "https://img.yna.co.kr/photo/ap/2026/12/04/PAP20261204227701009_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "국고채 금리 하락…FOMC 대기 속 한은 직접 매입 등 영향(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261209151551008",
+          "summary": "(서울=연합뉴스) 강수지 기자 = 9일 국고채 금리가 하락했다.",
+          "publishedAt": "2026-12-09T08:07:29.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209151551008_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.3
+        },
+        {
+          "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
+          "link": "https://www.yna.co.kr/view/AKR20261209143600002",
+          "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 미국 기준금리 결정을 앞둔 9일 외국인의 달러 매매에 장중 급등했다가 하락세로 돌아섰다.",
+          "publishedAt": "2026-12-09T07:13:22.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120917950001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.3
+        },
+        {
+          "title": "[외환] 원/달러 환율 0.3원 내린 1,319.9원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261209132800002",
+          "summary": "(",
+          "publishedAt": "2026-12-09T06:31:12.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209132800002_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.3
+        },
         {
           "title": "\"韓경제 K자형 양극화 극심…물가안정 확신때까지 긴축\"",
           "link": "https://www.mk.co.kr/news/economy/12229355",
@@ -25,59 +77,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
-        },
-        {
-          "title": "신현송 “한국 경제, 극명한 K자형…금리 인상 따른 원화 강세가 격차 완화에 도움”",
-          "link": "https://www.khan.co.kr/article/202612082211001/",
-          "summary": "신현송 한은 총재가 26일 서울 중구 한국은행에서 열린 금융통화위원회의 통화정책 방향에 대해 설명하고 있다. 사진공동취재단신현송 한국은행 총재가 “한국 경제는 K자형 경제의 매우 극명한 사례”라고 진단하며, 금리 인상이 원화 강세를 통해 이 같은 간극을 완화할 수 있다고 밝혔다.신 총재는 8일 영국 파이낸셜타임스(FT)가 개최한 ‘글로벌 보드룸 콘퍼런스’에…",
-          "publishedAt": "2026-12-08T13:11:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.3
-        },
-        {
-          "title": "고금리에 빚 부담 커지자 … 연체채권 매입펀드 연장",
-          "link": "https://www.mk.co.kr/news/economy/12229046",
-          "summary": "금융당국이 개인 연체자에 대한 과도한 빚 독촉을 막기 위해 도입한 '개인연체채권 매입펀드' 운영 기간을 내년까지 연장하는 방안을 검토한다. 고금리 장기화로 취약 차주의 상환 부담이..",
-          "publishedAt": "2026-12-08T08:25:32.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/09/20261209_01110112000005_S00.jpg",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.2
-        },
-        {
-          "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883285",
-          "summary": "▲ 코스피가 반등에 성공해 2% 상승 마감한 8일 서울 중구 하나은행 본점 딜링룸에 코스피와 코스닥, 원/달러 환율이 표시되고 있다.…",
-          "publishedAt": "2026-12-08T07:35:00.000Z",
-          "image": "https://img.sbs.co.kr/newimg/news/20261208/202248159_1280.jpg",
-          "sourceName": "SBS",
-          "sourceId": "sbs-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.2
-        },
-        {
-          "title": "‘메모리 정점론’에도 코스피 5300선 회복…이번 주 FOMC가 변수",
-          "link": "https://www.khan.co.kr/article/202612081631001/",
-          "summary": "8일 서울 중구 하나은행 딜링룸에 코스피 지수가 표시돼 있다. 2026.12.08. 정효진 기자코스피 지수가 8일 미국발 ‘메모리 정점론’에 장 초반 크게 밀렸다가 반등에 성공하며 5300선을 되찾았다. 다만 반도체 업황 우려가 가시지 않은 데다 미국 연방준비제도(연준)의 금리 결정도 앞두고 있어 당분간 변동성이 클 것이라는 관측이 나온다.한국거래소에 따르…",
-          "publishedAt": "2026-12-08T07:31:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.2
+          "score": 7
         }
       ]
     },
@@ -92,8 +92,61 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 190,
-      "items": []
+      "poolSize": 202,
+      "items": [
+        {
+          "title": "법보신문·일일시호일 송년회…한 해 돌아보고 새해 다짐 나눠",
+          "link": "https://www.beopbo.com/news/articleView.html?idxno=339558",
+          "summary": "2026년 법보신문·일일시호일 송년회가 12월 8일 서울역 만복림에서 열렸다. 법보신문과 일일시호일 임직원, 필진, 후원자와 내빈 등 100여 명이 참석해 한 해의 활동을 돌아보고 서로의 노고를 격려했다. 행사는 삼귀의와 반야심경 봉독에 이어 인사말과 축사, 논설위원 위촉식, 감사패·공로패·표창장 수여 등으로 진행됐다.이재형 법보신문 대표는 인사말에서 올해…",
+          "publishedAt": "2026-12-09T16:24:50.000Z",
+          "image": "",
+          "sourceName": "법보신문",
+          "sourceId": "beopbo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3
+        },
+        {
+          "title": "통도사, 100년 법맥 잇는 화엄 대장정 입재",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506830",
+          "summary": "영축총림 통도사(주지 현덕 스님)가 100여 년의 전통을 잇는 화엄의 대장정에 올랐다.통도사는 12월 9일 설법전에서 ‘불기 2570년 화엄산림대법회 입재 법회’를 봉행했다. 입재 법회는 삼귀의례, 청법게, 입정, 입재 법문, 주지 스님 입재사, 사홍서원, 입재 시식 순으로 진행됐다.이날 입재 법문은 조계종 원로의원이자 통도사 백련암 감원인 원산 대종사가…",
+          "publishedAt": "2026-12-09T16:04:11.000Z",
+          "image": "",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3
+        },
+        {
+          "title": "부산불교지도자포럼 창립 20주년…세대 잇는 도약 모색",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506822",
+          "summary": "(사)부산불교지도자포럼(회장 장병주)이 창립 20주년을 맞아 지난 활동을 돌아보고 새로운 도약을 다짐하는 자리를 마련했다.부산불교지도자포럼은 12월 8일 부산 국제식품 양정점 5층 연회장에서 '20주년 기념 창립제 및 송년의 밤'을 개최했다. 행사에는 역대 회장과 고문, 임원 및 회원 등 사부대중이 참석했다.이날 행사는 개회선언과 삼귀의례, 반야심경 봉독에…",
+          "publishedAt": "2026-12-09T14:05:44.000Z",
+          "image": "",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3
+        },
+        {
+          "title": "대행 선사 문답 설법, LLM으로 분석한다",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506820",
+          "summary": "방대한 텍스트 데이터를 학습해 인간의 언어를 이해하고 자연스러운 문장을 생성하는 인공지능 모델인 LLM(Large Language Model)은 방대한 텍스트들을 분석하는데 주로 활용된다. LLM은 문자 또는 음성으로 사용자와 상호작용하는 인공지능에서 핵심적 역할을 한다. LLM를 활용해 대행 선사의 법문을 분석한 연구 논문이 발표된다.한마음선원 부설 대행…",
+          "publishedAt": "2026-12-09T10:50:22.000Z",
+          "image": "",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 2.9
+        }
+      ]
     },
     {
       "id": "philosophy",
@@ -106,8 +159,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 145,
+      "poolSize": 146,
       "items": [
+        {
+          "title": "‘가짜 번역가’ 글항아리 “책임 통감…전액 환불·신간 출고 중지”",
+          "link": "https://www.hani.co.kr/arti/culture/book/1291161.html",
+          "summary": "",
+          "publishedAt": null,
+          "image": "",
+          "sourceName": "한겨레 문화",
+          "sourceId": "hani-culture",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 6.5
+        },
         {
           "title": "Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program",
           "link": "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/",
@@ -135,44 +201,30 @@
           "score": 6
         },
         {
-          "title": "The Best Philosophy Books of 2026",
-          "link": "https://3quarksdaily.com/3quarksdaily/2026/12/the-best-philosophy-books-of-2026.html",
-          "summary": "Nigel Warburton interviewed by Cal Flyn at Five Books: Well, let’s have a look at the five books you’ve elected to recommend, beginning with Lani Watson’s Q: The Hidden Power of Questions in a World T…",
-          "publishedAt": "2026-12-08T19:45:00.000Z",
-          "image": "https://3quarksdaily.com/wp-content/uploads/2026/12/Q-Lani-Watson-book-cover-360x360.jpg",
-          "sourceName": "3 Quarks Daily",
-          "sourceId": "3quarks",
+          "title": "한국외대 인도연구소, 2026 동계 인도-동남아시아 국제학술대회 개최",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213473",
+          "summary": "한국외대 인도연구소가 2026 동계 인도-동남아시아 국제학술대회를 12월 11일에 연다. 학술대회는 이날 오후 1시부터 6시까지 한국외대 서울캠퍼스 교수회관 2층 강연실과 세미나실에서 대면으로 진행된다. 인도연구소는 세부 일정은 별도 포스터와 프로그램을 통해 안내한다고 밝혔다.",
+          "publishedAt": "2026-12-09T17:12:35.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
           "candidates": [
-            "philosophy",
-            "art"
+            "philosophy"
           ],
           "score": 4.5
         },
         {
-          "title": "부산대 여성연구소, ‘인공지능시대, 플랫폼 노동과 젠더’ 학술대회 개최",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213382",
-          "summary": "부산대 여성연구소가 오는 12일 오전 10시 교내 인덕관 101호에서 부산노동권익센터와 함께 '인공지능시대, 플랫폼 노동과 젠더'를 주제로 2026년 정기학술대회를 연다. 부산대 여성연구소는 1989년부터 젠더와 성평등을 주제로 정기학술대회를 개최해왔다고 밝혔다. 이번 학술대회에서는 생성형 인공지능과 플랫폼 기술이 노동시장에 미치는 영향, 여성·청년·비정규…",
-          "publishedAt": "2026-12-08T18:26:24.000Z",
+          "title": "한국유럽학회, 연례학술대회 열어 한반도 평화협력 방안 논의",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213460",
+          "summary": "경기도와 한국유럽학회가 지난 12월 4일 고려대 국제관에서 '위기를 넘어, 불확실성 시대의 새로운 질서를 향하여'를 주제로 2026년 연례학술대회를 열었다. 한국유럽학회는 경기도가 추진하는 '유럽 기반 한반도 평화 지식교류 플랫폼' 사업의 보조사업자다. 이번 학술대회에서는 미·중 스마트항만 경쟁을 사례로 항만의 디지털 전환이 해양 물류와 국가 간 경쟁에 미…",
+          "publishedAt": "2026-12-09T17:12:19.000Z",
           "image": "",
           "sourceName": "교수신문",
           "sourceId": "kyosu",
           "candidates": [
             "philosophy"
           ],
-          "score": 4.4
-        },
-        {
-          "title": "포이어바흐 논문집",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213406",
-          "summary": "헤겔 이후를 꿈꾼 철학자, 루트비히 포이어바흐에리히 티스가 편집한 『포이어바흐 저작집』에서 논문 4편과 서신 2편을 뽑아 우리말로 옮겼다. 「헤겔 철학 비판을 위하여」와 「육체와 영혼, 살과 정신의 이원론에 반대하여」는 국내 초역이다. 그간 국내 번역이 『기독교의 본질』 같은 종교·신학 비판서에 치중해 철학 연구가 미진했던 현실을 짚는다. 1839년과 18…",
-          "publishedAt": "2026-12-08T18:23:26.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.4
+          "score": 4.5
         }
       ]
     },
@@ -187,21 +239,8 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 185,
+      "poolSize": 188,
       "items": [
-        {
-          "title": "국립현대미술관, '소망나무' 행사…아동 미술 심리치료 지원",
-          "link": "https://www.yna.co.kr/view/AKR20261208166300005",
-          "summary": "(서울=연합뉴스) 김예나 기자 = 국립현대미술관은 내년 1월 10일까지 서울관에서 관람객 참여형 예술 나눔 행사인 'MMCA 소망나무'를 연다고...",
-          "publishedAt": "2026-12-08T08:37:07.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208166300005_02_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 7.2
-        },
         {
           "title": "쥐 죽은 듯 엎드린 이불, ‘멍’ 하고 말하는 현판···장인의 손끝에서 건져 올린 유희",
           "link": "https://www.khan.co.kr/article/202612071556001/",
@@ -213,40 +252,53 @@
           "candidates": [
             "art"
           ],
-          "score": 5.2
+          "score": 4.8
         },
         {
-          "title": "인사동서 느끼는 한국화의 매력…16∼21일 '한국화 아트페어'",
-          "link": "https://www.yna.co.kr/view/AKR20261208153000005",
-          "summary": "(서울=연합뉴스) 김예나 기자 = 한국화진흥회는 16∼21일 서울 인사동 일대에서 '2026 한국화 아트페어 - 팝업! 한국화! 우리나라 우리그...",
-          "publishedAt": "2026-12-08T07:40:31.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208153000005_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.2
-        },
-        {
-          "title": "한국문화예술위원회, 조형준 예술극장장·김지연 미술관장 임명",
-          "link": "https://www.khan.co.kr/article/202612081502001/",
-          "summary": "한국문화예술위원회 조형준 예술극장장, 김지연 미술관장(왼쪽부터). 한국문화예술위원회 제공한국문화예술위원회(아르코)는 신임 예술극장장에 조형준씨, 미술관장에 김지연씨를 임명했다고 8일 밝혔다.조 신임 극장장은 아르코예술극장 기획자, 서울프린지네트워크 프로그래머, 안산문화재단 공연기획부장을 지냈다. 조 극장장은 “서울 대학로와 전국의 공연예술 생태계를 유기적·…",
-          "publishedAt": "2026-12-08T06:02:00.000Z",
+          "title": "‘목조 불상 제작’ 전기만 목조각장, 은관문화훈장",
+          "link": "https://www.khan.co.kr/article/202612092016005/",
+          "summary": "국가무형유산 보유자 가운데 최고령인 전기만 목조각장(97·사진)이 은관문화훈장을 받았다.국가유산청은 9일 서울 강남구 민속극장 풍류에서 ‘제3회 국가유산의 날’ 기념식을 열고 국가유산 보존·연구·활용에 기여한 개인 11명과 단체 2곳을 포상했다.전 장인은 반세기 넘게 목조 불상 등을 만들고 후진을 길러 왔다. 이형만 나전장 보유자와 최유현 자수장 보유자도…",
+          "publishedAt": "2026-12-09T11:16:00.000Z",
           "image": "",
           "sourceName": "경향신문",
           "sourceId": "khan-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.2
+          "score": 4.4
         },
         {
-          "title": "남원 왕정동 도요지 출토 백자·분청사기, 향토박물관서 전시",
-          "link": "https://www.yna.co.kr/view/AKR20261208112400055",
-          "summary": "(남원=연합뉴스) 백도인 기자 = 전북 남원시 향토박물관이 '왕정동 도요지' 출토 유물 전시회를 8일 시작했다.",
-          "publishedAt": "2026-12-08T05:03:20.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208112400055_01_i_P2.jpg",
+          "title": "한·중 수교 35주년 기념전 '수묵, 전통을 넘어 동시대로' 개막",
+          "link": "https://www.yna.co.kr/view/AKR20261209166700054",
+          "summary": "(전남광주=연합뉴스) 형민우 기자 = 한·중 수교 35주년을 기념하는 특별전 '수묵, 전통을 넘어 동시대로' 전시 개막식이 9일 광주미술관에서 ...",
+          "publishedAt": "2026-12-09T08:43:17.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209166700054_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.4
+        },
+        {
+          "title": "‘현역 최고령’ 전기만 목조각장·이형만 나전장·최유현 자수장…은관문화훈장 받는다",
+          "link": "https://www.khan.co.kr/article/202612091547001/",
+          "summary": "은관문화훈장을 받은 이형만 나전장, 전기만 목조각장, 최유현 자수장(왼쪽부터). 국가유산청 제공국가무형유산 보유자 가운데 최고령인 전기만 목조각장(97)이 은관문화훈장을 받았다.국가유산청은 9일 서울 강남구 민속극장 풍류에서 ‘제3회 국가유산의 날’ 기념식을 열고 국가유산 보존·연구·활용에 기여한 개인 11명과 단체 2곳을 포상했다.전 장인은 반세기 넘게·…",
+          "publishedAt": "2026-12-09T06:47:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.3
+        },
+        {
+          "title": "화천산천어축제 앞두고 얼음조각광장 조성 한창…26일 개장",
+          "link": "https://www.yna.co.kr/view/AKR20261209062200062",
+          "summary": "(화천=연합뉴스) 이상학 기자 = 강원 화천군이 내년 화천산천어축제를 한달여 앞두고 화천읍 서화산 다목적광장에 실내 얼음조각광장 조성이 한창이다...",
+          "publishedAt": "2026-12-09T01:18:21.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209062200062_02_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
