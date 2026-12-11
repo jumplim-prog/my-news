@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-10T09:10:00.990Z",
+  "builtAt": "2026-12-11T10:45:16.168Z",
   "cards": [
     {
       "id": "econ",
@@ -12,8 +12,60 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 342,
+      "poolSize": 341,
       "items": [
+        {
+          "title": "AI 투자 불안에 주식 팔고 채권 사고…국고채 3·10년물 금리차 2년 4개월 만에 최소",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889315",
+          "summary": "▲ 자료화면AI 투자 불안에 국내 증시가 휘청인 반면 안전자산인 국고채 가격은 뛰었습니다.오늘 서울 채권시장에서 3년 만기 국고채 금…",
+          "publishedAt": "2026-12-11T09:07:00.000Z",
+          "image": "https://img.sbs.co.kr/newimg/news/20261107/202238786_1280.jpg",
+          "sourceName": "SBS",
+          "sourceId": "sbs-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.5
+        },
+        {
+          "title": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파",
+          "link": "https://www.yna.co.kr/view/AKR20261211132100002",
+          "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 11일 달러 강세와 외국인의 대규모 증시자금 이탈이 동반된 위험선호 심리 위축 영향으로 한때 ...",
+          "publishedAt": "2026-12-11T07:05:35.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121114490001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "[외환] 원/달러 환율 6.5원 오른 1,327.7원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261211123600002",
+          "summary": "(",
+          "publishedAt": "2026-12-11T06:33:29.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211123600002_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓",
+          "link": "https://www.khan.co.kr/article/202612110702001/",
+          "summary": "연합뉴스 제공10일(현지시간) 미국 뉴욕증시가 연방준비제도(Fed·연준)의 추가 금리인상 우려와 인공지능(AI)에 대한 투자 불안으로 일제히 급락했다.이날 뉴욕증시에서 다우존스30 산업평균지수는 전장보다 1,586.58포인트(3.13%) 내린 49,148.59에 거래를 마쳤다.스탠더드앤드푸어스(S&P) 500지수는 전장보다 211.50포인트(2.91···",
+          "publishedAt": "2026-12-10T22:02:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.2
+        },
         {
           "title": "한미 금리차 다시 1%P 벌어져 … 한은, 소비 부진에 추가긴축 '고심'",
           "link": "https://www.mk.co.kr/news/economy/12231246",
@@ -25,59 +77,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.5
-        },
-        {
-          "title": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261210165651008",
-          "summary": "(서울=연합뉴스) 강수지 기자 = 10일 국고채 금리 대체로 상승했다.",
-          "publishedAt": "2026-12-10T08:18:53.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/10/AKR20261210165651008_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.5
-        },
-        {
-          "title": "미국 내년 기준금리 두 번 더 올린다는데 한국도 “동반 긴축 예상”",
-          "link": "https://www.khan.co.kr/article/202612101718001/",
-          "summary": "9일(현지시간) 미국 뉴욕 주식시장의 트레이더들이 일하는 사이, TV에 케빈 워시 미국 연방준비제도 의장이 기준금리 인상을 발표하는 장면이 나오고 있다. 로이터연합뉴스미국 중앙은행인 연방준비제도(Fed)가 9일(현지시간) 기준금리를 올리면서 내년에도 두세 차례 기준금리를 더 인상하겠다고 예고했다. 한국을 비롯한 다른 나라들도 미국과 인상 기조를 같이 할 것…",
-          "publishedAt": "2026-12-10T08:18:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.5
-        },
-        {
-          "title": "[머니버스] 매파 연준의 숨은 반전? \"미국 내년 금리, 점도표 다를 가능성\" / 비트코인 5만 달러 복귀…\"양자암호 뚫을 방법은 아직\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887176",
-          "summary": "'SBS <뉴스브리핑>' ■ <뉴스브리핑> ■ 진행 : 박진호 논설위원■ 신중호 LS증권 리서치센…",
-          "publishedAt": "2026-12-10T07:10:00.000Z",
-          "image": "https://img.sbs.co.kr/newimg/news/20261210/202248945_1280.jpg",
-          "sourceName": "SBS",
-          "sourceId": "sbs-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.5
-        },
-        {
-          "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
-          "link": "https://www.yna.co.kr/view/AKR20261210153500002",
-          "summary": "(서울=연합뉴스) 이도흔 기자 = 미국 연방준비제도(Fed·연준)의 기준금리 인상에도 원/달러 환율은 1,320원대 초반에서 소폭 상승하는 데 ...",
-          "publishedAt": "2026-12-10T06:56:02.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121012190001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.5
+          "score": 7
         }
       ]
     },
@@ -92,72 +92,72 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 202,
+      "poolSize": 203,
       "items": [
         {
-          "title": "월정사서 불교의 연기로 기후위기 사유하는 ‘앰비언트 레이브’",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339571",
-          "summary": "불교의 연기적 관점에서 환경문제를 사유하는 행사가 오대산 월정사에서 열렸다.한강시원지체험관은 11월 28~29일 월정사와 한강시원지체험관 일대에서 ‘연기의 파동-엎질러진 물의 소리를 듣다’를 개최했다. 행사에는 120명이 참여해 법문과 대담, 앰비언트 공연을 함께하며 기후위기와 생태 문제를 살폈다.월정사 주지 인광 스님은 법문에서 물방울의 경계가 허물어져…",
-          "publishedAt": "2026-12-10T16:19:33.000Z",
+          "title": "신순숙(우빽카·72) 사마타·위빠사나 수행 - 하",
+          "link": "https://www.beopbo.com/news/articleView.html?idxno=339607",
+          "summary": "사마타 수행을 이어간 뒤 위빠사나에 들어갔다. 내가 배우는 파욱 전통에서 사마타는 움직이지 않는 명상 대상을 개발하고 그 개념에 집중해 선정력을 기르는 수행이다. 본삼매에 들면 마음의 장애가 가라앉아 고요하고 편안하게 오래 머물 수 있다. 반면 위빠사나는 순간순간 일어나고 사라지는 물질과 정신, 곧 오온(몸과 마음)을 대상으로 찰나삼매의 힘으로 그 속성을…",
+          "publishedAt": "2026-12-11T11:02:00.000Z",
           "image": "",
           "sourceName": "법보신문",
           "sourceId": "beopbo",
           "candidates": [
             "buddhism"
           ],
-          "score": 3.1
+          "score": 7.5
         },
         {
-          "title": "통도사 화엄산림대법회 입재, 원산스님 \"너·나 분별 버리고 화합하는 산림돼야\"",
-          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=444989",
-          "summary": "영축총림 통도사(주지 현덕스님)가 12월9일 경내 설법전에서 '화엄산림대법회' 입재식을 봉행했다. '화엄세계로의 구법여행'을 주제로 한 이번 법회는 내년 1월7일 회향까지 한 달간 매일 오전·오후 두 차례 이어진다.입재법문은 조계종 원로의원 원산스님(통도사 백련암 감원)이 맡았다. 스님은 화엄경 사구게 '약인욕요지 삼세일체불 응관법계성 일체유심조(若人欲了知…",
-          "publishedAt": "2026-12-10T14:22:26.000Z",
-          "image": "",
-          "sourceName": "불교신문",
-          "sourceId": "ibulgyo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 3.1
-        },
-        {
-          "title": "영축총림 통도사, 화엄산림 대법회 입재…30일 대장정 시작",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339566",
-          "summary": "병오년 동안거의 특별 정진 여정인 영축총림 통도사 화엄의 법석이 시작됐다. 겨울비가 내린 12월 9일, 궂은 날씨에도 우산을 든 불자들이 이른 아침부터 설법전으로 모여들었고, 설법전은 이내 대중으로 가득 찼다. 미처 들어가지 못한 불자들은 설법전 지하 문수법당과 공양실까지 자리를 메우고 법문을 경청했다. 입재를 알린 이날부터 한 달 동안 제방의 법사 스님…",
-          "publishedAt": "2026-12-10T08:44:35.000Z",
+          "title": "전연화 동산반야회·동산불교대학 이사장",
+          "link": "https://www.beopbo.com/news/articleView.html?idxno=339608",
+          "summary": "서울 종로구 동산불교회관에는 매일 아침 부처님께 삼배를 올리며 하루를 시작하는 불자가 있다. 삼배를 마치면 회관 곳곳을 쓸고 닦으며 시설을 살핀다. 회관을 찾는 이들이 쾌적한 환경에서 공부하고 수행할 수 있도록 하기 위해서다. 올해 6월 동산반야회·동산불교대학 이사장에 취임한 전연화(원각성) 보살의 일상이다. 그에게 청소는 마음속 때를 씻어내는 수행이자 타…",
+          "publishedAt": "2026-12-11T11:08:05.000Z",
           "image": "",
           "sourceName": "법보신문",
           "sourceId": "beopbo",
           "candidates": [
             "buddhism"
           ],
-          "score": 3
+          "score": 4.5
         },
         {
-          "title": "법보신문·일일시호일 송년회…30년근속·우수기자·후원자 등에 시상",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339558",
-          "summary": "2026년 법보신문·일일시호일 송년회가 12월 8일 서울역 만복림에서 열렸다. 법보신문과 일일시호일 임직원, 필진, 후원자와 내빈 등 100여 명이 참석해 한 해의 활동을 돌아보고 서로의 노고를 격려했다. 행사는 삼귀의와 반야심경 봉독에 이어 인사말과 축사, 논설위원 위촉식, 감사패·공로패·표창장 수여 등으로 진행됐다.이재형 법보신문 대표는 인사말에서 올해…",
-          "publishedAt": "2026-12-09T16:24:50.000Z",
+          "title": "일본 선불교 수행 전통‧불교미술 정수를 만나다",
+          "link": "https://www.beopbo.com/news/articleView.html?idxno=339605",
+          "summary": "일본 선불교의 수행 전통을 살피고 한반도와 일본의 불교문화 교류 흔적을 만나는 순례길이 마련된다.불교성지순례 전문 성산여행사는 일본 조동종 대본산 영평사(永平寺)를 비롯해 교토와 우지, 나라 일대의 주요 불교성지를 돌아보는 3박 4일 순례 프로그램을 선보인다. 일본 선불교의 수행도량과 정토신앙을 꽃피운 사찰, 고대 한일 불교문화 교류를 보여주는 불교미술의…",
+          "publishedAt": "2026-12-11T10:57:04.000Z",
           "image": "",
           "sourceName": "법보신문",
           "sourceId": "beopbo",
           "candidates": [
             "buddhism"
           ],
-          "score": 2.7
+          "score": 4.5
         },
         {
-          "title": "통도사, 100년 법맥 잇는 화엄 대장정 입재",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506830",
-          "summary": "영축총림 통도사(주지 현덕 스님)가 100여 년의 전통을 잇는 화엄의 대장정에 올랐다.통도사는 12월 9일 설법전에서 ‘불기 2570년 화엄산림대법회 입재 법회’를 봉행했다. 입재 법회는 삼귀의례, 청법게, 입정, 입재 법문, 주지 스님 입재사, 사홍서원, 입재 시식 순으로 진행됐다.이날 입재 법문은 조계종 원로의원이자 통도사 백련암 감원인 원산 대종사가…",
-          "publishedAt": "2026-12-09T16:04:11.000Z",
+          "title": "초기불교 가르침 토대로 명상 본질 탐구",
+          "link": "https://www.beopbo.com/news/articleView.html?idxno=339599",
+          "summary": "스리랑카에서 출가자 신분으로 수행하고 미국에서 상담심리학을 공부한 명상 지도자 제이슨 시프는 ‘왜 명상을 하면 딴 생각이 더 날까?’를 통해 명상에 대한 오랜 통념에 질문을 던진다. 생각은 명상을 방해하는 장애물이 아니라 마음을 이해하고 지혜를 계발하는 소중한 자원이라는 것이다. 생각을 없애려 애쓰기보다 생각과 지혜로운 관계를 맺는 것이 고요함과 통찰에 이…",
+          "publishedAt": "2026-12-11T10:26:57.000Z",
+          "image": "",
+          "sourceName": "법보신문",
+          "sourceId": "beopbo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "[법인 스님의 문자 반야] 68. 일행삼매(一行三昧)",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506866",
+          "summary": "오늘날 직장과 학교, 가정에서 일은 견뎌야 할 의무나 생계 수단으로 여겨진다. 자본주의 사회에서 노동은 밥벌이에 머물고, 공부는 입시와 취업을 위한 도구가 되며, 놀이조차 피로를 달래기 위한 소비로 전락한다. 지금 이 순간의 행위는 미래의 보상을 얻기 위한 징검다리일 뿐이다. 몸은 일터에 있지만 마음은 늘 다른 곳을 향한다. 이러한 괴리 속에서 현대인은 노…",
+          "publishedAt": "2026-12-11T10:26:34.000Z",
           "image": "",
           "sourceName": "현대불교",
           "sourceId": "hyunbul",
           "candidates": [
             "buddhism"
           ],
-          "score": 2.6
+          "score": 4.5
         }
       ]
     },
@@ -175,19 +175,6 @@
       "poolSize": 146,
       "items": [
         {
-          "title": "‘가짜 번역가’ 글항아리 “책임 통감…전액 환불·신간 출고 중지”",
-          "link": "https://www.hani.co.kr/arti/culture/book/1291161.html",
-          "summary": "",
-          "publishedAt": null,
-          "image": "",
-          "sourceName": "한겨레 문화",
-          "sourceId": "hani-culture",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 6.5
-        },
-        {
           "title": "Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program",
           "link": "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/",
           "summary": "The Alfred P. Sloan Foundation has awarded philosophers Katie Creel (Michigan) and John Basl (Northeastern) $580,000 in continued support of their AI + Data Ethics and Philosophy of Science of […] The…",
@@ -201,23 +188,10 @@
           "score": 6
         },
         {
-          "title": "A Priorism in Moral Epistemology",
-          "link": "https://plato.stanford.edu/entries/moral-epistemology-a-priori/",
-          "summary": "[New Entry by Elijah Chudnoff on November 26, 2026.] [Editor's Note: The following new entry by Elijah Chudnoff replaces the former entry on this topic by the previous authors.]...",
-          "publishedAt": "2026-11-27T06:36:05.000Z",
-          "image": "",
-          "sourceName": "Stanford Encyclopedia",
-          "sourceId": "stanford-sep",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 6
-        },
-        {
-          "title": "건국대병원 송주혜 교수, 국제소화기학술대회 젊은 연구자상 수상",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213529",
-          "summary": "건국대병원 소화기내과 송주혜 교수가 지난달 19일부터 21일까지 서울 그랜드 워커힐 호텔에서 열린 제10차 국제소화기학술대회에서 젊은 연구자상을 받았다. 건국대병원에 따르면 이번 수상은 2010년부터 2024년까지 국내 염증성 장질환 환자의 치료 데이터를 분석한 연구 성과를 인정받은 결과다. 송 교수는 대한장연구학회 주도 IBD 연구회가 진행한 연구의 제1…",
-          "publishedAt": "2026-12-10T15:12:14.000Z",
+          "title": "가톨릭대, 전공자율선택제 확대…BDM 첨단융합교육으로 미래 인재 키운다",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213689",
+          "summary": "[가톨릭대, 2027학년도 정시 박람회 현장]“수험생은 지원에 앞서 전형별 반영 방식과 모집단위별 선발 규모를 확인하고, 자신의 수능 영역별 성적을 기준으로 유불리를 따져볼 필요가 있다.” 노상욱 가톨릭대 입학처장이 2027학년도 정시모집에서 강조한 지원 전략이다. 전형별 수능 반영비율과 영어 등급별 환산점수가 달라진 만큼 수험생의 세밀한 성적 분석이 중요…",
+          "publishedAt": "2026-12-11T14:29:36.000Z",
           "image": "",
           "sourceName": "교수신문",
           "sourceId": "kyosu",
@@ -227,17 +201,43 @@
           "score": 4.6
         },
         {
-          "title": "Where “The Most Impactful Research Is Getting Done” in Philosophy",
-          "link": "https://dailynous.com/2026/12/09/where-the-most-impactful-research-is-getting-done-in-philosophy/",
-          "summary": "Recognized Research in Philosophy is a site that tracks “five public markers of standout published work” in philosophy, and offers rankings of departments based on those […] The post Where “The Most I…",
-          "publishedAt": "2026-12-09T14:11:24.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/12/rrip-equal-weights-2026.png",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
+          "title": "Neo-Kantianism",
+          "link": "https://plato.stanford.edu/entries/neo-kantianism/",
+          "summary": "[Revised entry by Jeremy Heis on December 11, 2026. Changes to: Main text, Bibliography, mathematics.html, precursors.html] Neo-Kantianism was the dominant philosophical movement in Germany from rough…",
+          "publishedAt": "2026-12-11T11:48:58.000Z",
+          "image": "",
+          "sourceName": "Stanford Encyclopedia",
+          "sourceId": "stanford-sep",
           "candidates": [
             "philosophy"
           ],
-          "score": 4.1
+          "score": 4.5
+        },
+        {
+          "title": "국립순천대 그린바이오 지산학캠퍼스, 국제학술대회 연계 글로벌 취업캠프 운영",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213657",
+          "summary": "국립순천대 그린바이오 지산학캠퍼스는 지난 11월 25일부터 27일까지 여수 베네치아호텔에서 '2026년 그린바이오 글로벌 취업캠프'를 운영했다고 밝혔다. 이번 캠프는 국제학술대회와 연계해 재학생 48명이 참여했다. 캠프는 학생들이 전공 지식을 실제 연구와 산업 현장에 적용해 볼 수 있도록 구성됐다. 참가 학생들은 연구 역량 강화 교육, 학술대회 참관, 기업…",
+          "publishedAt": "2026-12-11T09:51:04.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "율곡 사상의 체(體)와 용(用), 원리와 실천을 함께 살펴야",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213280",
+          "summary": "[저자가 말하다_『이이』]",
+          "publishedAt": "2026-12-11T08:57:23.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.5
         }
       ]
     },
@@ -252,27 +252,40 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 189,
+      "poolSize": 198,
       "items": [
         {
-          "title": "강원디자인페스타 개막…지역 기업·청년 디자이너 성과 전시",
-          "link": "https://www.yna.co.kr/view/AKR20261210174600062",
-          "summary": "(춘천=연합뉴스) 이상학 기자 = 강원지역 기업과 디자이너들의 성과를 한자리에서 볼 수 있는 '강원디자인페스타 2026'이 10일 춘천시 강원디...",
-          "publishedAt": "2026-12-10T08:23:33.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/10/AKR20261210174600062_02_i_P2.jpg",
+          "title": "김환기 '날으는 새', 32년 만에 경매…추정가 최대 20억원",
+          "link": "https://www.yna.co.kr/view/AKR20261211119400005",
+          "summary": "(서울=연합뉴스) 박의래 기자 = 한국 추상미술의 선구자 김환기의 1958년 작 '날으는 새'가 1994년 환기미술관 회고전 이후 32년 만에 ...",
+          "publishedAt": "2026-12-11T06:24:38.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211119400005_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.5
+          "score": 5.9
         },
         {
-          "title": "'꿈을 찾아서' 익산 꿈의 스튜디오 전시 12일 개막",
-          "link": "https://www.yna.co.kr/view/AKR20261210123100055",
-          "summary": "(익산=연합뉴스) 김진방 기자 = 전북 익산시는 오는 12일부터 19일까지 솜리문화의숲 솜리화랑에서 '2026 꿈의 스튜디오 익산' 성과 전시회...",
-          "publishedAt": "2026-12-10T05:03:10.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/10/AKR20261210123100055_02_i_P2.jpg",
+          "title": "[여행소식] 구겐하임 아부다비 개관…한국 작가 이불 특별전",
+          "link": "https://www.yna.co.kr/view/AKR20261211092700805",
+          "summary": "(서울=연합뉴스) 성연재 기자 = 아부다비 문화관광부는 세계적인 건축가 고(故) 프랭크 게리가 설계한 근현대미술관 '구겐하임 아부다비'(Gugg...",
+          "publishedAt": "2026-12-11T05:10:53.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211092700805_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 5.9
+        },
+        {
+          "title": "원주 전통판화 공모전 대상에 이상운 작가",
+          "link": "https://www.yna.co.kr/view/AKR20261211127600005",
+          "summary": "(서울=연합뉴스) 김예나 기자 = 강원 원주 명주사 고판화박물관은 '제14회 원주 전통판화 공모전' 대상 수상자로 이상운 작가를 선정했다고 11...",
+          "publishedAt": "2026-12-11T06:47:44.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211127600005_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
@@ -281,11 +294,11 @@
           "score": 4.4
         },
         {
-          "title": "서울시립 북서울미술관 국제교류전 '사운드는 언제나 살아있다'",
-          "link": "https://www.yna.co.kr/view/AKR20261209171500004",
-          "summary": "(서울=연합뉴스) 김준태 기자 = 10일 서울시립미술관은 국제교류전 '사운드는 언제나 살아있다'를 이날부터 내년 3월 21일까지 서울시립 북서울...",
-          "publishedAt": "2026-12-10T02:00:09.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209171500004_01_i_P2.jpg",
+          "title": "주먹도끼·빗살무늬토기는…국중박, 어린이 위한 전시 도록 펴내",
+          "link": "https://www.yna.co.kr/view/AKR20261211115900005",
+          "summary": "(서울=연합뉴스) 김예나 기자 = 국립중앙박물관은 어린이를 위한 상설 전시 도록 '처음 만나는 국립중앙박물관'을 펴냈다고 11일 밝혔다.",
+          "publishedAt": "2026-12-11T06:08:49.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211115900005_02_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
@@ -294,30 +307,17 @@
           "score": 4.4
         },
         {
-          "title": "'빈 상가를 예술 공간으로'…충주시 원도심서 체험형 전시",
-          "link": "https://www.yna.co.kr/view/AKR20261210072800064",
-          "summary": "(충주=연합뉴스) 천경환 기자 = 충북 충주시는 11∼20일 성서동 젊음의 거리 일원에서 여러 장르의 문화 프로그램을 체험하는 '국악이 사라졌다...",
-          "publishedAt": "2026-12-10T01:19:33.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/10/AKR20261210072800064_01_i_P2.jpg",
+          "title": "경북 산업디자인 전람회 대상에 김소희 작가 '운화다기'",
+          "link": "https://www.yna.co.kr/view/AKR20261211101300053",
+          "summary": "(안동=연합뉴스) 이승형 기자 = 경북도와 대구경북공예협동조합은 11일 구미 새마을운동 테마공원에서 '제57회 경북도 산업디자인 전람회' 시상식...",
+          "publishedAt": "2026-12-11T05:15:46.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211101300053_02_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.3
-        },
-        {
-          "title": "[게시판] 현대차·기아, 동커볼케 CCO 디자인 전시 내년 1월까지 연장",
-          "link": "https://www.yna.co.kr/view/AKR20261210052100003",
-          "summary": "▲ 현대차·기아는 세계적인 자동차 디자이너이자 현대차·기아의 최고 크리에이티브 책임자(CCO) 겸 최고 디자인 책임자(CDO)인 루크 동커볼케 ...",
-          "publishedAt": "2026-12-10T00:30:40.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/10/AKR20261210052100003_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.3
+          "score": 4.4
         }
       ]
     }
