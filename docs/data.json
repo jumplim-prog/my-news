@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-11T10:45:16.168Z",
+  "builtAt": "2026-12-12T10:51:32.674Z",
   "cards": [
     {
       "id": "econ",
@@ -12,7 +12,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 341,
+      "poolSize": 340,
       "items": [
         {
           "title": "AI 투자 불안에 주식 팔고 채권 사고…국고채 3·10년물 금리차 2년 4개월 만에 최소",
@@ -25,7 +25,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.5
+          "score": 7
         },
         {
           "title": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파",
@@ -38,7 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 6.9
         },
         {
           "title": "[외환] 원/달러 환율 6.5원 오른 1,327.7원(15:30 기준가)",
@@ -51,7 +51,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 6.9
         },
         {
           "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓",
@@ -64,7 +64,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.2
+          "score": 6.7
         },
         {
           "title": "한미 금리차 다시 1%P 벌어져 … 한은, 소비 부진에 추가긴축 '고심'",
@@ -77,7 +77,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7
+          "score": 6.5
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 203,
+      "poolSize": 202,
       "items": [
         {
           "title": "신순숙(우빽카·72) 사마타·위빠사나 수행 - 하",
@@ -105,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 7.5
+          "score": 7
         },
         {
           "title": "전연화 동산반야회·동산불교대학 이사장",
@@ -118,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.5
+          "score": 4
         },
         {
           "title": "일본 선불교 수행 전통‧불교미술 정수를 만나다",
@@ -131,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.5
+          "score": 4
         },
         {
           "title": "초기불교 가르침 토대로 명상 본질 탐구",
@@ -144,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.5
+          "score": 4
         },
         {
           "title": "[법인 스님의 문자 반야] 68. 일행삼매(一行三昧)",
@@ -157,7 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.5
+          "score": 4
         }
       ]
     },
@@ -175,17 +175,17 @@
       "poolSize": 146,
       "items": [
         {
-          "title": "Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program",
-          "link": "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/",
-          "summary": "The Alfred P. Sloan Foundation has awarded philosophers Katie Creel (Michigan) and John Basl (Northeastern) $580,000 in continued support of their AI + Data Ethics and Philosophy of Science of […] The…",
-          "publishedAt": "2026-12-03T23:09:24.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/12/AIDE-summer-program-1024x576.jpg",
+          "title": "A Tenured Trans Philosopher Resigns",
+          "link": "https://dailynous.com/2026/12/11/a-tenured-trans-philosopher-resigns/",
+          "summary": "Gwendolyn Marshall yesterday submitted her letter of resignation from her position as associate professor of philosophy (with tenure) at Florida International University. Marshall specializes in […] T…",
+          "publishedAt": "2026-12-11T22:41:53.000Z",
+          "image": "https://dailynous.com/wp-content/uploads/2026/12/florida-flag-anti-trans-1024x683.png",
           "sourceName": "Daily Nous",
           "sourceId": "dailynous",
           "candidates": [
             "philosophy"
           ],
-          "score": 6
+          "score": 5.7
         },
         {
           "title": "가톨릭대, 전공자율선택제 확대…BDM 첨단융합교육으로 미래 인재 키운다",
@@ -198,7 +198,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.6
+          "score": 4.1
         },
         {
           "title": "Neo-Kantianism",
@@ -211,33 +211,34 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.5
+          "score": 4
         },
         {
-          "title": "국립순천대 그린바이오 지산학캠퍼스, 국제학술대회 연계 글로벌 취업캠프 운영",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213657",
-          "summary": "국립순천대 그린바이오 지산학캠퍼스는 지난 11월 25일부터 27일까지 여수 베네치아호텔에서 '2026년 그린바이오 글로벌 취업캠프'를 운영했다고 밝혔다. 이번 캠프는 국제학술대회와 연계해 재학생 48명이 참여했다. 캠프는 학생들이 전공 지식을 실제 연구와 산업 현장에 적용해 볼 수 있도록 구성됐다. 참가 학생들은 연구 역량 강화 교육, 학술대회 참관, 기업…",
-          "publishedAt": "2026-12-11T09:51:04.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
+          "title": "Michel Foucault And Mom",
+          "link": "https://3quarksdaily.com/3quarksdaily/2026/12/michel-foucault-and-mom.html",
+          "summary": "Leigh Claire La Berge at n+1: Foucault’s books proliferated around our house. Discipline and Punish; The Archaeology of Knowledge; Madness and Civilization; The Order of Things; Naissance de la cliniq…",
+          "publishedAt": "2026-12-10T12:25:31.000Z",
+          "image": "https://3quarksdaily.com/wp-content/uploads/2026/12/images-42-238x360.jpg",
+          "sourceName": "3 Quarks Daily",
+          "sourceId": "3quarks",
+          "candidates": [
+            "philosophy",
+            "art"
+          ],
+          "score": 3.5
+        },
+        {
+          "title": "Where “The Most Impactful Research Is Getting Done” in Philosophy",
+          "link": "https://dailynous.com/2026/12/09/where-the-most-impactful-research-is-getting-done-in-philosophy/",
+          "summary": "Recognized Research in Philosophy is a site that tracks “five public markers of standout published work” in philosophy, and offers rankings of departments based on those […] The post Where “The Most I…",
+          "publishedAt": "2026-12-09T14:11:24.000Z",
+          "image": "https://dailynous.com/wp-content/uploads/2026/12/rrip-equal-weights-2026.png",
+          "sourceName": "Daily Nous",
+          "sourceId": "dailynous",
           "candidates": [
             "philosophy"
           ],
-          "score": 4.5
-        },
-        {
-          "title": "율곡 사상의 체(體)와 용(用), 원리와 실천을 함께 살펴야",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213280",
-          "summary": "[저자가 말하다_『이이』]",
-          "publishedAt": "2026-12-11T08:57:23.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.5
+          "score": 3.1
         }
       ]
     },
@@ -252,8 +253,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 198,
+      "poolSize": 188,
       "items": [
+        {
+          "title": "국전 스타작가였던 이봉열 작가 별세···독신 고수하며 화업·교육에 매진",
+          "link": "https://www.khan.co.kr/article/202612121218001/",
+          "summary": "1960~70년대 ‘국전’(대한민국미술전람회) 스타작가였던 서양화가 이봉열 전 숙명여대 교수가 11일 서울 은평구 자택에서 별세했다. 향년 89세.고인은 1937년(호적상 1938년) 황해도 연백에서 태어났다. 1951년 월남해 서울예고를 거쳐 서울대 회화과에 들어갔다. 재학 중이던 1961년 ‘서편’으로 국전 문교부장관상을 받았다. 1968년 첫 개인전을…",
+          "publishedAt": "2026-12-12T03:18:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 5.8
+        },
         {
           "title": "김환기 '날으는 새', 32년 만에 경매…추정가 최대 20억원",
           "link": "https://www.yna.co.kr/view/AKR20261211119400005",
@@ -265,7 +279,7 @@
           "candidates": [
             "art"
           ],
-          "score": 5.9
+          "score": 5.4
         },
         {
           "title": "[여행소식] 구겐하임 아부다비 개관…한국 작가 이불 특별전",
@@ -278,46 +292,33 @@
           "candidates": [
             "art"
           ],
-          "score": 5.9
+          "score": 5.4
         },
         {
-          "title": "원주 전통판화 공모전 대상에 이상운 작가",
-          "link": "https://www.yna.co.kr/view/AKR20261211127600005",
-          "summary": "(서울=연합뉴스) 김예나 기자 = 강원 원주 명주사 고판화박물관은 '제14회 원주 전통판화 공모전' 대상 수상자로 이상운 작가를 선정했다고 11...",
-          "publishedAt": "2026-12-11T06:47:44.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211127600005_01_i_P2.jpg",
+          "title": "청년 그림과 만나는 최승범 문학…14일부터 전북대서 전시",
+          "link": "https://www.yna.co.kr/view/AKR20261212024200055",
+          "summary": "(전주=연합뉴스) 홍인철 기자 = 가람 이병기 선생의 수제자이자 일평생 고전 시가와 시조론을 연구해 온 고하 최승범((1931∼2023)의 문학...",
+          "publishedAt": "2026-12-12T01:05:21.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212024200055_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.4
+          "score": 4.3
         },
         {
-          "title": "주먹도끼·빗살무늬토기는…국중박, 어린이 위한 전시 도록 펴내",
-          "link": "https://www.yna.co.kr/view/AKR20261211115900005",
-          "summary": "(서울=연합뉴스) 김예나 기자 = 국립중앙박물관은 어린이를 위한 상설 전시 도록 '처음 만나는 국립중앙박물관'을 펴냈다고 11일 밝혔다.",
-          "publishedAt": "2026-12-11T06:08:49.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211115900005_02_i_P2.jpg",
+          "title": "AI 번역 논란 이어…김금희 작가, 출판사와 'AI 삽화' 갈등",
+          "link": "https://www.yna.co.kr/view/AKR20261211174700005",
+          "summary": "(서울=연합뉴스) 김기훈 기자 = 출판사 글항아리의 인공지능(AI) 번역이 논란에 휩싸인 가운데, 김금희 작가의 에세이 출간 과정에서 출판사가 ...",
+          "publishedAt": "2026-12-11T11:14:50.000Z",
+          "image": "https://img.yna.co.kr/photo/cms/2025/02/07/06/PCM20250207000006005_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.4
-        },
-        {
-          "title": "경북 산업디자인 전람회 대상에 김소희 작가 '운화다기'",
-          "link": "https://www.yna.co.kr/view/AKR20261211101300053",
-          "summary": "(안동=연합뉴스) 이승형 기자 = 경북도와 대구경북공예협동조합은 11일 구미 새마을운동 테마공원에서 '제57회 경북도 산업디자인 전람회' 시상식...",
-          "publishedAt": "2026-12-11T05:15:46.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211101300053_02_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.4
+          "score": 4
         }
       ]
     }
