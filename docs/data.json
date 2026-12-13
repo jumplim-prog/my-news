@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-12T10:51:32.674Z",
+  "builtAt": "2026-12-13T08:58:17.276Z",
   "cards": [
     {
       "id": "econ",
@@ -12,8 +12,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 340,
+      "poolSize": 283,
       "items": [
+        {
+          "title": "“환율 공식 완전히 깨졌다”…뛰는 달러 위에 날아가는 원화 언제까지",
+          "link": "https://www.mk.co.kr/news/economy/12232792",
+          "summary": "달러인덱스 상승불구 원화값 227원↑ 반도체 호황·한미 금리차 축소 영향 내년 상반기 원·달러 비동조화 전망글로벌 달러 강세에도 원화 가치가 거침없이 오르고 있다. 통상 달러화 가..",
+          "publishedAt": "2026-12-13T01:22:32.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/13/news-p.v1.20261213.216c9b24b83942b6b3adc19880cd91ce_R.png",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.3
+        },
         {
           "title": "AI 투자 불안에 주식 팔고 채권 사고…국고채 3·10년물 금리차 2년 4개월 만에 최소",
           "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889315",
@@ -25,7 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7
+          "score": 6.5
         },
         {
           "title": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파",
@@ -38,20 +51,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 6.9
-        },
-        {
-          "title": "[외환] 원/달러 환율 6.5원 오른 1,327.7원(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261211123600002",
-          "summary": "(",
-          "publishedAt": "2026-12-11T06:33:29.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211123600002_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.9
+          "score": 6.5
         },
         {
           "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓",
@@ -64,20 +64,20 @@
           "candidates": [
             "econ"
           ],
-          "score": 6.7
+          "score": 6.3
         },
         {
-          "title": "한미 금리차 다시 1%P 벌어져 … 한은, 소비 부진에 추가긴축 '고심'",
-          "link": "https://www.mk.co.kr/news/economy/12231246",
-          "summary": "미국 연방준비제도(Fed·연준)가 9일(현지시간) 기준금리를 0.25%포인트 올리면서 한국과 미국의 기준금리 차이가 다시 1%포인트로 벌어졌다. 연준이 내년에도 추가 인상을 예고해..",
-          "publishedAt": "2026-12-10T08:36:28.000Z",
-          "image": "",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
+          "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
+          "link": "https://www.yna.co.kr/view/AKR20261212019100009",
+          "summary": "(서울=연합뉴스) 박상돈 기자 = 미국 중앙은행인 연방준비제도(Fed·연준)의 크리스토퍼 월러 이사가 기준금리 인하를 촉구하는 도널드 트럼프 대...",
+          "publishedAt": "2026-12-11T23:16:45.000Z",
+          "image": "https://img.yna.co.kr/photo/reuters/2026/11/18/PRU20261118009601009_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
-          "score": 6.5
+          "score": 5.3
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 202,
+      "poolSize": 204,
       "items": [
         {
           "title": "신순숙(우빽카·72) 사마타·위빠사나 수행 - 하",
@@ -105,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 7
+          "score": 6.5
         },
         {
           "title": "전연화 동산반야회·동산불교대학 이사장",
@@ -118,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4
+          "score": 3.5
         },
         {
           "title": "일본 선불교 수행 전통‧불교미술 정수를 만나다",
@@ -131,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4
+          "score": 3.5
         },
         {
           "title": "초기불교 가르침 토대로 명상 본질 탐구",
@@ -144,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4
+          "score": 3.5
         },
         {
           "title": "[법인 스님의 문자 반야] 68. 일행삼매(一行三昧)",
@@ -157,7 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4
+          "score": 3.5
         }
       ]
     },
@@ -185,7 +185,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.7
+          "score": 5.3
         },
         {
           "title": "가톨릭대, 전공자율선택제 확대…BDM 첨단융합교육으로 미래 인재 키운다",
@@ -198,7 +198,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.1
+          "score": 3.6
         },
         {
           "title": "Neo-Kantianism",
@@ -211,7 +211,20 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4
+          "score": 3.6
+        },
+        {
+          "title": "“AI 번역, 뼈아픈 오만”…글항아리 대표, “실험” 표현도 사과",
+          "link": "https://www.hani.co.kr/arti/culture/book/1291770.html",
+          "summary": "",
+          "publishedAt": null,
+          "image": "",
+          "sourceName": "한겨레 문화",
+          "sourceId": "hani-culture",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 3.5
         },
         {
           "title": "Michel Foucault And Mom",
@@ -224,19 +237,6 @@
           "candidates": [
             "philosophy",
             "art"
-          ],
-          "score": 3.5
-        },
-        {
-          "title": "Where “The Most Impactful Research Is Getting Done” in Philosophy",
-          "link": "https://dailynous.com/2026/12/09/where-the-most-impactful-research-is-getting-done-in-philosophy/",
-          "summary": "Recognized Research in Philosophy is a site that tracks “five public markers of standout published work” in philosophy, and offers rankings of departments based on those […] The post Where “The Most I…",
-          "publishedAt": "2026-12-09T14:11:24.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/12/rrip-equal-weights-2026.png",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
-          "candidates": [
-            "philosophy"
           ],
           "score": 3.1
         }
@@ -253,7 +253,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 188,
+      "poolSize": 179,
       "items": [
         {
           "title": "국전 스타작가였던 이봉열 작가 별세···독신 고수하며 화업·교육에 매진",
@@ -266,7 +266,7 @@
           "candidates": [
             "art"
           ],
-          "score": 5.8
+          "score": 5.4
         },
         {
           "title": "김환기 '날으는 새', 32년 만에 경매…추정가 최대 20억원",
@@ -279,46 +279,46 @@
           "candidates": [
             "art"
           ],
-          "score": 5.4
+          "score": 4.9
         },
         {
-          "title": "[여행소식] 구겐하임 아부다비 개관…한국 작가 이불 특별전",
-          "link": "https://www.yna.co.kr/view/AKR20261211092700805",
-          "summary": "(서울=연합뉴스) 성연재 기자 = 아부다비 문화관광부는 세계적인 건축가 고(故) 프랭크 게리가 설계한 근현대미술관 '구겐하임 아부다비'(Gugg...",
-          "publishedAt": "2026-12-11T05:10:53.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211092700805_01_i_P2.jpg",
+          "title": "[이집트 미라전] \"전시 보러 대구에서 왔어요\"…첫 주말 관람객 '북적'",
+          "link": "https://www.yna.co.kr/view/AKR20261213026600005",
+          "summary": "(서울=연합뉴스) 김예나 기자 = \"생전에 푸근한 인상이었을 것 같지 않아?\", \"실제 크기가 얼마나 됐을까?\"",
+          "publishedAt": "2026-12-13T03:16:42.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213026600005_05_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 5.4
+          "score": 4.4
         },
         {
-          "title": "청년 그림과 만나는 최승범 문학…14일부터 전북대서 전시",
-          "link": "https://www.yna.co.kr/view/AKR20261212024200055",
-          "summary": "(전주=연합뉴스) 홍인철 기자 = 가람 이병기 선생의 수제자이자 일평생 고전 시가와 시조론을 연구해 온 고하 최승범((1931∼2023)의 문학...",
-          "publishedAt": "2026-12-12T01:05:21.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212024200055_01_i_P2.jpg",
+          "title": "미리 만나는 국립도시건축박물관…서울서 사전 홍보전시회",
+          "link": "https://www.yna.co.kr/view/AKR20261213019900003",
+          "summary": "(서울=연합뉴스) 임기창 기자 = 국토교통부는 내년 국립도시건축박물관 개관을 앞두고 이달 15일부터 내년 1월31일까지 서울 중구 국토발전전시관...",
+          "publishedAt": "2026-12-13T02:03:13.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213019900003_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.4
+        },
+        {
+          "title": "LG전자, TV로 보는 예술작품에 인도 컬렉션 35점 추가",
+          "link": "https://www.yna.co.kr/view/AKR20261213012200003",
+          "summary": "(서울=연합뉴스) 송정은 기자 = LG전자는 TV로 다양한 예술작품을 감상할 수 있는 콘텐츠 서비스 'LG 갤러리 플러스'에 인도 컬렉션 35점...",
+          "publishedAt": "2026-12-13T01:00:02.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213012200003_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
           "score": 4.3
-        },
-        {
-          "title": "AI 번역 논란 이어…김금희 작가, 출판사와 'AI 삽화' 갈등",
-          "link": "https://www.yna.co.kr/view/AKR20261211174700005",
-          "summary": "(서울=연합뉴스) 김기훈 기자 = 출판사 글항아리의 인공지능(AI) 번역이 논란에 휩싸인 가운데, 김금희 작가의 에세이 출간 과정에서 출판사가 ...",
-          "publishedAt": "2026-12-11T11:14:50.000Z",
-          "image": "https://img.yna.co.kr/photo/cms/2025/02/07/06/PCM20250207000006005_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4
         }
       ]
     }
