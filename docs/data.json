@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-13T08:58:17.276Z",
+  "builtAt": "2026-12-14T00:38:24.229Z",
   "cards": [
     {
       "id": "econ",
@@ -12,7 +12,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 283,
+      "poolSize": 281,
       "items": [
         {
           "title": "“환율 공식 완전히 깨졌다”…뛰는 달러 위에 날아가는 원화 언제까지",
@@ -25,7 +25,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.3
+          "score": 7
         },
         {
           "title": "AI 투자 불안에 주식 팔고 채권 사고…국고채 3·10년물 금리차 2년 4개월 만에 최소",
@@ -38,33 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 6.5
-        },
-        {
-          "title": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파",
-          "link": "https://www.yna.co.kr/view/AKR20261211132100002",
-          "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 11일 달러 강세와 외국인의 대규모 증시자금 이탈이 동반된 위험선호 심리 위축 영향으로 한때 ...",
-          "publishedAt": "2026-12-11T07:05:35.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121114490001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.5
-        },
-        {
-          "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓",
-          "link": "https://www.khan.co.kr/article/202612110702001/",
-          "summary": "연합뉴스 제공10일(현지시간) 미국 뉴욕증시가 연방준비제도(Fed·연준)의 추가 금리인상 우려와 인공지능(AI)에 대한 투자 불안으로 일제히 급락했다.이날 뉴욕증시에서 다우존스30 산업평균지수는 전장보다 1,586.58포인트(3.13%) 내린 49,148.59에 거래를 마쳤다.스탠더드앤드푸어스(S&P) 500지수는 전장보다 211.50포인트(2.91···",
-          "publishedAt": "2026-12-10T22:02:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.3
+          "score": 6.2
         },
         {
           "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
@@ -77,7 +51,33 @@
           "candidates": [
             "econ"
           ],
-          "score": 5.3
+          "score": 5
+        },
+        {
+          "title": "엔·달러 쌀때 쟁여둔다…여행카드 환전 3조 돌파",
+          "link": "https://www.mk.co.kr/news/economy/12232258",
+          "summary": "한국인의 환전 공식이 바뀌고 있다. 과거에는 해외여행이나 출장 등 출국 일정에 맞춰 환전했다면, 최근에는 자신만의 목표 환율을 정해놓고 환율이 일정 수준 이하로 떨어지면 미리 외화..",
+          "publishedAt": "2026-12-11T08:41:55.000Z",
+          "image": "",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 4.7
+        },
+        {
+          "title": "[글로벌 마켓시황] 이번 주 G20 정상회의…오라클·마이크론 실적 발표도",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890882",
+          "summary": "글로벌 시황입니다.먼저 이번 주 뉴욕증시부터 살펴보겠습니다.지난주 AI 데이터센터 투자 불안과 연준의 추가 긴축 전망에 큰 폭으로 떨어졌던 뉴욕…",
+          "publishedAt": "2026-12-13T22:39:00.000Z",
+          "image": "https://img.sbs.co.kr/newimg/news/20261214/202249769_1280.jpg",
+          "sourceName": "SBS",
+          "sourceId": "sbs-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 4.5
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 204,
+      "poolSize": 188,
       "items": [
         {
           "title": "신순숙(우빽카·72) 사마타·위빠사나 수행 - 하",
@@ -105,7 +105,46 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 6.5
+          "score": 6.2
+        },
+        {
+          "title": "대야성 전투와 반야의 지혜",
+          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445106",
+          "summary": "642년 여름, 신라의 서남쪽 안보 요충지였던 대야성(현 합천)이 백제군의 파상 공세 앞에 함락되었다. 낙동강 서안의 방어 관문이 무너지면서 신라 조정은 순식간에 국가적 존망의 위기에 직면했고, 신라의 실권자 김춘추는 딸 고타소와 사위 김품석을 한날한시에 잃는 극심한 비통함에 빠졌다. 역사는 이 사건을 삼국통일전쟁의 막을 올린 결정적 변곡점으로 기록하고 있…",
+          "publishedAt": "2026-12-14T09:27:01.000Z",
+          "image": "",
+          "sourceName": "불교신문",
+          "sourceId": "ibulgyo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 4.7
+        },
+        {
+          "title": "동국대 분당한방병원 12월10일 ‘송년법회’ 봉행",
+          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445105",
+          "summary": "동국대학교 분당한방병원(병원장 김근우)은 12월10일 원내 6층 강당에서 송년법회를 봉행하고, 한 해 동안 애쓴 교직원들의 노고를 격려하며 새해를 준비하는 시간을 가졌다. 이날 법회는 삼귀의례와 반야심경 봉독으로 시작해 QI 경진대회 발표, 시상, 병원장 축사, 지도법사 보경스님의 법문 순으로 진행됐다.올해 QI 경진대회에는 총 6개 팀이 참여해 1차 심사…",
+          "publishedAt": "2026-12-14T09:11:40.000Z",
+          "image": "",
+          "sourceName": "불교신문",
+          "sourceId": "ibulgyo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 4.7
+        },
+        {
+          "title": "김천불교대학 송년법회...\"부처님처럼 행동하는 불자 되자\"",
+          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445100",
+          "summary": "김천불교대학(학장 장명스님)은 12월13일 직지사 만덕전에서 한 해를 마무리하고 내년을 계획하는 ‘2026년 김천불교대학 송년법회’를 마련하고 청암사 율학승가대학원 율주 및 율원장인 지형스님의 법문을 청했다.김천불교대학은 섭심(攝心), 지혜(智慧, 도생(倒生)을 교훈으로 보살의 실천행인 상구보리 하화중생의 깨달음을 열어가는 정법도량이다. 부처님의 가피 속에…",
+          "publishedAt": "2026-12-14T09:04:17.000Z",
+          "image": "",
+          "sourceName": "불교신문",
+          "sourceId": "ibulgyo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3.2
         },
         {
           "title": "전연화 동산반야회·동산불교대학 이사장",
@@ -118,46 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.5
-        },
-        {
-          "title": "일본 선불교 수행 전통‧불교미술 정수를 만나다",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339605",
-          "summary": "일본 선불교의 수행 전통을 살피고 한반도와 일본의 불교문화 교류 흔적을 만나는 순례길이 마련된다.불교성지순례 전문 성산여행사는 일본 조동종 대본산 영평사(永平寺)를 비롯해 교토와 우지, 나라 일대의 주요 불교성지를 돌아보는 3박 4일 순례 프로그램을 선보인다. 일본 선불교의 수행도량과 정토신앙을 꽃피운 사찰, 고대 한일 불교문화 교류를 보여주는 불교미술의…",
-          "publishedAt": "2026-12-11T10:57:04.000Z",
-          "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 3.5
-        },
-        {
-          "title": "초기불교 가르침 토대로 명상 본질 탐구",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339599",
-          "summary": "스리랑카에서 출가자 신분으로 수행하고 미국에서 상담심리학을 공부한 명상 지도자 제이슨 시프는 ‘왜 명상을 하면 딴 생각이 더 날까?’를 통해 명상에 대한 오랜 통념에 질문을 던진다. 생각은 명상을 방해하는 장애물이 아니라 마음을 이해하고 지혜를 계발하는 소중한 자원이라는 것이다. 생각을 없애려 애쓰기보다 생각과 지혜로운 관계를 맺는 것이 고요함과 통찰에 이…",
-          "publishedAt": "2026-12-11T10:26:57.000Z",
-          "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 3.5
-        },
-        {
-          "title": "[법인 스님의 문자 반야] 68. 일행삼매(一行三昧)",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506866",
-          "summary": "오늘날 직장과 학교, 가정에서 일은 견뎌야 할 의무나 생계 수단으로 여겨진다. 자본주의 사회에서 노동은 밥벌이에 머물고, 공부는 입시와 취업을 위한 도구가 되며, 놀이조차 피로를 달래기 위한 소비로 전락한다. 지금 이 순간의 행위는 미래의 보상을 얻기 위한 징검다리일 뿐이다. 몸은 일터에 있지만 마음은 늘 다른 곳을 향한다. 이러한 괴리 속에서 현대인은 노…",
-          "publishedAt": "2026-12-11T10:26:34.000Z",
-          "image": "",
-          "sourceName": "현대불교",
-          "sourceId": "hyunbul",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 3.5
+          "score": 3.2
         }
       ]
     },
@@ -175,6 +175,20 @@
       "poolSize": 146,
       "items": [
         {
+          "title": "The Inscrutable Quantum World: Quantum Computing And Metaphysics",
+          "link": "https://3quarksdaily.com/3quarksdaily/2026/12/the-inscrutable-quantum-world-quantum-computing-and-metaphysics.html",
+          "summary": "by Jochen Szangolies In Der Logische Aufbau der Welt (translated as The Logical Structure of the World), the logical empiricist philosopher Rudolf Carnap formulated his Konstitutionstheorie (‘constitu…",
+          "publishedAt": "2026-12-13T10:00:37.000Z",
+          "image": "https://3quarksdaily.com/wp-content/uploads/2026/12/Porphyry-252x360.png",
+          "sourceName": "3 Quarks Daily",
+          "sourceId": "3quarks",
+          "candidates": [
+            "philosophy",
+            "art"
+          ],
+          "score": 5.7
+        },
+        {
           "title": "A Tenured Trans Philosopher Resigns",
           "link": "https://dailynous.com/2026/12/11/a-tenured-trans-philosopher-resigns/",
           "summary": "Gwendolyn Marshall yesterday submitted her letter of resignation from her position as associate professor of philosophy (with tenure) at Florida International University. Marshall specializes in […] T…",
@@ -185,33 +199,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.3
-        },
-        {
-          "title": "가톨릭대, 전공자율선택제 확대…BDM 첨단융합교육으로 미래 인재 키운다",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213689",
-          "summary": "[가톨릭대, 2027학년도 정시 박람회 현장]“수험생은 지원에 앞서 전형별 반영 방식과 모집단위별 선발 규모를 확인하고, 자신의 수능 영역별 성적을 기준으로 유불리를 따져볼 필요가 있다.” 노상욱 가톨릭대 입학처장이 2027학년도 정시모집에서 강조한 지원 전략이다. 전형별 수능 반영비율과 영어 등급별 환산점수가 달라진 만큼 수험생의 세밀한 성적 분석이 중요…",
-          "publishedAt": "2026-12-11T14:29:36.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 3.6
-        },
-        {
-          "title": "Neo-Kantianism",
-          "link": "https://plato.stanford.edu/entries/neo-kantianism/",
-          "summary": "[Revised entry by Jeremy Heis on December 11, 2026. Changes to: Main text, Bibliography, mathematics.html, precursors.html] Neo-Kantianism was the dominant philosophical movement in Germany from rough…",
-          "publishedAt": "2026-12-11T11:48:58.000Z",
-          "image": "",
-          "sourceName": "Stanford Encyclopedia",
-          "sourceId": "stanford-sep",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 3.6
+          "score": 5
         },
         {
           "title": "“AI 번역, 뼈아픈 오만”…글항아리 대표, “실험” 표현도 사과",
@@ -227,18 +215,30 @@
           "score": 3.5
         },
         {
-          "title": "Michel Foucault And Mom",
-          "link": "https://3quarksdaily.com/3quarksdaily/2026/12/michel-foucault-and-mom.html",
-          "summary": "Leigh Claire La Berge at n+1: Foucault’s books proliferated around our house. Discipline and Punish; The Archaeology of Knowledge; Madness and Civilization; The Order of Things; Naissance de la cliniq…",
-          "publishedAt": "2026-12-10T12:25:31.000Z",
-          "image": "https://3quarksdaily.com/wp-content/uploads/2026/12/images-42-238x360.jpg",
-          "sourceName": "3 Quarks Daily",
-          "sourceId": "3quarks",
+          "title": "가톨릭대, 전공자율선택제 확대…BDM 첨단융합교육으로 미래 인재 키운다",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213689",
+          "summary": "[가톨릭대, 2027학년도 정시 박람회 현장]“수험생은 지원에 앞서 전형별 반영 방식과 모집단위별 선발 규모를 확인하고, 자신의 수능 영역별 성적을 기준으로 유불리를 따져볼 필요가 있다.” 노상욱 가톨릭대 입학처장이 2027학년도 정시모집에서 강조한 지원 전략이다. 전형별 수능 반영비율과 영어 등급별 환산점수가 달라진 만큼 수험생의 세밀한 성적 분석이 중요…",
+          "publishedAt": "2026-12-11T14:29:36.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
           "candidates": [
-            "philosophy",
-            "art"
+            "philosophy"
           ],
-          "score": 3.1
+          "score": 3.3
+        },
+        {
+          "title": "Neo-Kantianism",
+          "link": "https://plato.stanford.edu/entries/neo-kantianism/",
+          "summary": "[Revised entry by Jeremy Heis on December 11, 2026. Changes to: Main text, Bibliography, mathematics.html, precursors.html] Neo-Kantianism was the dominant philosophical movement in Germany from rough…",
+          "publishedAt": "2026-12-11T11:48:58.000Z",
+          "image": "",
+          "sourceName": "Stanford Encyclopedia",
+          "sourceId": "stanford-sep",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 3.2
         }
       ]
     },
@@ -253,8 +253,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 179,
+      "poolSize": 166,
       "items": [
+        {
+          "title": "한국계 작가 차학경 회고전, NYT '올해 10대 미술 전시' 선정",
+          "link": "https://www.yna.co.kr/view/AKR20261213049200009",
+          "summary": "(서울=연합뉴스) 고일환 기자 = 31세에 비극적인 죽음을 맞은 한국 출신 개념미술가 차학경의 회고전이 미국 뉴욕타임스(NYT)의 '2026년 ...",
+          "publishedAt": "2026-12-13T11:44:20.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213049200009_02_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 7.2
+        },
         {
           "title": "국전 스타작가였던 이봉열 작가 별세···독신 고수하며 화업·교육에 매진",
           "link": "https://www.khan.co.kr/article/202612121218001/",
@@ -266,20 +279,7 @@
           "candidates": [
             "art"
           ],
-          "score": 5.4
-        },
-        {
-          "title": "김환기 '날으는 새', 32년 만에 경매…추정가 최대 20억원",
-          "link": "https://www.yna.co.kr/view/AKR20261211119400005",
-          "summary": "(서울=연합뉴스) 박의래 기자 = 한국 추상미술의 선구자 김환기의 1958년 작 '날으는 새'가 1994년 환기미술관 회고전 이후 32년 만에 ...",
-          "publishedAt": "2026-12-11T06:24:38.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211119400005_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.9
+          "score": 5.1
         },
         {
           "title": "[이집트 미라전] \"전시 보러 대구에서 왔어요\"…첫 주말 관람객 '북적'",
@@ -292,7 +292,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.4
+          "score": 4.1
         },
         {
           "title": "미리 만나는 국립도시건축박물관…서울서 사전 홍보전시회",
@@ -305,7 +305,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.4
+          "score": 4
         },
         {
           "title": "LG전자, TV로 보는 예술작품에 인도 컬렉션 35점 추가",
@@ -318,7 +318,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.3
+          "score": 4
         }
       ]
     }
