@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-14T18:20:47.598Z",
+  "builtAt": "2026-12-15T15:12:43.224Z",
   "cards": [
     {
       "id": "econ",
@@ -12,24 +12,63 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 220,
+      "poolSize": 288,
       "items": [
         {
-          "title": "환율, 미국 기술주 반등·연말 달러 매도에 하락…1,322.3원",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892279",
-          "summary": "▲ 코스피가 전일 종가 대비 66.92포인트 오른 5,131.24로, 코스닥이 26.29포인트 오른 734.17로 장을 마감한 14일…",
-          "publishedAt": "2026-12-14T07:06:00.000Z",
-          "image": "https://img.sbs.co.kr/newimg/news/20261214/202249929_1280.jpg",
-          "sourceName": "SBS",
-          "sourceId": "sbs-economy",
+          "title": "신현송 \"물가 안정 확신때까지 대응\"… 추가긴축 예고",
+          "link": "https://www.mk.co.kr/news/economy/12234925",
+          "summary": "신현송 한국은행 총재(사진)가 소비자물가 상승률 2%를 목표로 하는 물가안정목표제를 유지하겠다고 밝혔다. 중동전쟁과 인공지능(AI) 투자 확대 등 내년에도 물가 상승 위험이 지속된..",
+          "publishedAt": "2026-12-15T08:43:47.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/16/20261216_01110112000006_L00.jpg",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로",
+          "link": "https://www.yna.co.kr/view/AKR20261215148500002",
+          "summary": "(서울=연합뉴스) 이도흔 기자 = 원/달러 환율은 15일 22원 넘게 급등하며 1,340원대로 올라섰다.",
+          "publishedAt": "2026-12-15T07:13:48.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121517470001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
           "score": 7.3
         },
         {
-          "title": "미 연준, AI 발전 따른 ‘물가 왜곡’ 우려…“각국 정교한 조정 필요”",
-          "link": "https://www.hani.co.kr/arti/economy/global/1291923.html",
+          "title": "[외환] 원/달러 환율 22.1원 오른 1,344.4원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261215138900002",
+          "summary": "(",
+          "publishedAt": "2026-12-15T06:30:42.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215138900002_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.3
+        },
+        {
+          "title": "국제유가 급락에 수입물가도 두달 연속 내려···수출물량은 역대 가장 많이 늘어",
+          "link": "https://www.khan.co.kr/article/202612150821001/",
+          "summary": "이재명 대통령과 내빈들이 4일 서울에서 열린 제63회 무역의 날 기념식에서 수출 1조 달러 달성을 자축하는 출항 세리머니를 하고 있다.지난달 국제유가가 18%가량 급락하면서 수입물가도 두달 연속 하락세를 보였다. 반도체가 수출 호조를 이어가면서 수출물량은 1년 전보다 45% 늘어 역대 가장 많이 늘었다.한국은행이 15일 발표한 수출입물가지수 통계를 보면,…",
+          "publishedAt": "2026-12-14T23:21:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.2
+        },
+        {
+          "title": "한은 “물가, 상당기간 ‘2% 목표’ 웃도는 흐름”…통화긴축 지속 전망",
+          "link": "https://www.hani.co.kr/arti/economy/economy_general/1292057.html",
           "summary": "",
           "publishedAt": null,
           "image": "",
@@ -39,45 +78,6 @@
             "econ"
           ],
           "score": 6.5
-        },
-        {
-          "title": "환율 1300원대로 내려오자…불티나게 팔린 '뜻밖의 상품'",
-          "link": "https://www.hankyung.com/article/2026121492381",
-          "summary": "",
-          "publishedAt": "2026-12-14T09:21:43.000Z",
-          "image": "",
-          "sourceName": "한국경제",
-          "sourceId": "hankyung-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 4.3
-        },
-        {
-          "title": "[기고]물류·교통, 2050년 1조 달러 산업으로 키우자",
-          "link": "https://www.hankyung.com/article/202612149272i",
-          "summary": "",
-          "publishedAt": "2026-12-14T08:40:24.000Z",
-          "image": "",
-          "sourceName": "한국경제",
-          "sourceId": "hankyung-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 4.3
-        },
-        {
-          "title": "[표] 외국환율고시표",
-          "link": "https://www.mk.co.kr/news/economy/12233890",
-          "summary": "",
-          "publishedAt": "2026-12-14T08:34:08.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/15/20261215_01110110000007_L00.jpg",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 4.3
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 146,
+      "poolSize": 190,
       "items": [
         {
           "title": "대승불교조계종 자비사 법성 스님 입적",
@@ -105,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.3
+          "score": 3.9
         },
         {
           "title": "대야성 전투와 반야의 지혜",
@@ -118,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.3
+          "score": 3.9
         },
         {
           "title": "동국대 분당한방병원 12월10일 ‘송년법회’ 봉행",
@@ -131,33 +131,33 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.3
+          "score": 3.9
         },
         {
-          "title": "총무원장 진우스님, 무안 봉불사 명상센터 ‘쉼’ 방문…선명상의 사회적 확산 모색",
-          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445103",
-          "summary": "조계종이 국민의 마음건강 증진과 행복을 위해 선명상 대중화에 앞장서고 있는 가운데 총무원장 진우스님이 부처님의 연기법을 바탕으로 사별가족의 아픔을 치유해 온 일선 사찰의 명상센터를 찾아 선명상의 사회적 확산과 종단 차원의 지원 방안을 모색했다.총무원장 진우스님은 12월12일 무안 봉불사(주지 성원스님) 산하 명상심리상담센터 ‘쉼’(원장 지오스님)을 방문해…",
-          "publishedAt": "2026-12-14T10:14:51.000Z",
+          "title": "오송보건의료행정타운불자연합회, 동지팥죽 나누며 송년법회 봉행",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125011",
+          "summary": "식품의약품안전처와 질병관리청 등 6개 국책기관 직원들의 신행모임인 오송보건의료행정타운 불자연합회가 동지팥죽을 나누며 한 해를 마무리하는 시간을 가졌습니다.불자연합회는 오늘(15일) 오송보건의료행정타운 내 한국보건복지인재원 강당에서 안국선원 세종분원 세종선원 주지 서공스님을 법사로 모시고 송년법회를 열었습니다.서공스님은 ‘윤회와 수행’을 주제로 한 법문을 통…",
+          "publishedAt": "2026-12-15T16:46:07.000Z",
           "image": "",
-          "sourceName": "불교신문",
-          "sourceId": "ibulgyo",
+          "sourceName": "BBS 불교방송",
+          "sourceId": "bbs-news",
           "candidates": [
             "buddhism"
           ],
-          "score": 2.8
+          "score": 3
         },
         {
-          "title": "김천불교대학 송년법회...\"부처님처럼 행동하는 불자 되자\"",
-          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445100",
-          "summary": "김천불교대학(학장 장명스님)은 12월13일 직지사 만덕전에서 한 해를 마무리하고 내년을 계획하는 ‘2026년 김천불교대학 송년법회’를 마련하고 청암사 율학승가대학원 율주 및 율원장인 지형스님의 법문을 청했다.김천불교대학은 섭심(攝心), 지혜(智慧, 도생(倒生)을 교훈으로 보살의 실천행인 상구보리 하화중생의 깨달음을 열어가는 정법도량이다. 부처님의 가피 속에…",
-          "publishedAt": "2026-12-14T09:04:17.000Z",
+          "title": "전북불교대학 송년법회 \"인재 양성 매진\"",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506920",
+          "summary": "호남 최초의 불교 인재 양성 도량인 전북불교대학이 한 해를 마무리하며 지역 불교 발전과 전법 활성화를 위한 새로운 도약을 다짐했다.전북불교대학(학장 김윤봉)은 12월 11일 전주 알펜시아 마리아주홀에서 ‘송년법회 및 전북불교대학인의 밤’을 개최했다.1부 송년법회는 이지복 부학장의 사회와 장순금 전법사 회장의 집전으로 진행됐다. 삼귀의와 우리말 반야심경 봉독…",
+          "publishedAt": "2026-12-15T11:33:54.000Z",
           "image": "",
-          "sourceName": "불교신문",
-          "sourceId": "ibulgyo",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
           "candidates": [
             "buddhism"
           ],
-          "score": 2.8
+          "score": 2.9
         }
       ]
     },
@@ -175,18 +175,30 @@
       "poolSize": 146,
       "items": [
         {
-          "title": "The Inscrutable Quantum World: Quantum Computing And Metaphysics",
-          "link": "https://3quarksdaily.com/3quarksdaily/2026/12/the-inscrutable-quantum-world-quantum-computing-and-metaphysics.html",
-          "summary": "by Jochen Szangolies In Der Logische Aufbau der Welt (translated as The Logical Structure of the World), the logical empiricist philosopher Rudolf Carnap formulated his Konstitutionstheorie (‘constitu…",
-          "publishedAt": "2026-12-13T10:00:37.000Z",
-          "image": "https://3quarksdaily.com/wp-content/uploads/2026/12/Porphyry-252x360.png",
-          "sourceName": "3 Quarks Daily",
-          "sourceId": "3quarks",
+          "title": "하루 한 장, 흔들리는 나에게 돌아가는 길...'나를 찾아가는 인문학 365' 출간",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213795",
+          "summary": "[신간_『나를 찾아가는 인문학 365』]",
+          "publishedAt": "2026-12-15T09:50:28.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
           "candidates": [
-            "philosophy",
-            "art"
+            "philosophy"
           ],
-          "score": 5.3
+          "score": 5.9
+        },
+        {
+          "title": "숭실대 한국학연구소, ‘2026 국제학술대회’ 개최…전통예술 해외 교육 연계 모색",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213830",
+          "summary": "숭실대 한국학연구소는 12월 11일 벤처중소기업센터에서 '한국예술과 문화의 지평: 전통의 심화와 글로벌 확산'을 주제로 '2026 국제학술대회'를 개최했다고 밝혔다. 이번 학술대회는 K-학술확산연구소사업의 일환으로 열렸다. 연구소는 한국예술의 역사적·문화적 가치를 조명하고 연구 성과를 해외 한국학 교육과 문화예술 현장에 연계하는 방안을 논의했다. 기조강연…",
+          "publishedAt": "2026-12-15T17:58:44.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.6
         },
         {
           "title": "A Tenured Trans Philosopher Resigns",
@@ -199,7 +211,20 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.6
+          "score": 4.5
+        },
+        {
+          "title": "Hilde Lindemann (1947-2026)",
+          "link": "https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/",
+          "summary": "Hilde Lindemann, professor emerita of philosophy at Michigan State University, has died. Professor Lindemann was well known for her work in bioethics, feminist ethics, philosophy […] The post Hilde Li…",
+          "publishedAt": "2026-12-14T19:08:08.000Z",
+          "image": "https://dailynous.com/wp-content/uploads/2026/12/img_2364.jpg",
+          "sourceName": "Daily Nous",
+          "sourceId": "dailynous",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.1
         },
         {
           "title": "Fernando Pessoa on the Existential Dimension of the Horizontal Hours",
@@ -213,33 +238,7 @@
             "philosophy",
             "art"
           ],
-          "score": 4.4
-        },
-        {
-          "title": "New Digital Editions of Kant’s Writings",
-          "link": "https://dailynous.com/2026/12/14/new-digital-editions-of-kants-writings/",
-          "summary": "Kant Atlas is a new site containing searchable digital transcriptions of the Academy Edition of Kant’s works—28 volumes containing over 21,594 pages. Kant Atlas was […] The post New Digital Editions o…",
-          "publishedAt": "2026-12-14T13:42:56.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/12/Kant-Atlas-1.png",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.4
-        },
-        {
-          "title": "Online Philosophy Resources Weekly Update",
-          "link": "https://dailynous.com/2026/12/14/online-philosophy-resources-weekly-update-452/",
-          "summary": "New and revised entries at online philosophy resources, new reviews of philosophy books, new podcast episodes, recently published open access philosophy books, and more… . […] The post Online Philosop…",
-          "publishedAt": "2026-12-14T13:06:21.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/09/weekly-update-logo-2023.png",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.4
+          "score": 4
         }
       ]
     },
@@ -254,40 +253,27 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 169,
+      "poolSize": 175,
       "items": [
         {
-          "title": "강릉시립미술관, 크루즈 디에즈 전시 연계 워크숍 19일 개최",
-          "link": "https://www.yna.co.kr/view/AKR20261214044400062",
-          "summary": "(강릉=연합뉴스) 류호준 기자 = 강원 강릉시립미술관은 기획전시 '크루즈 디에즈: RGB, 공간 속의 색'과 연계해 오는 19일 건축과 공간을 ...",
-          "publishedAt": "2026-12-14T00:46:18.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214044400062_01_i_P2.jpg",
+          "title": "미술관 '솔', 조선∼근현대 서화 작품 188점 전북대에 기증",
+          "link": "https://www.yna.co.kr/view/AKR20261215133200055",
+          "summary": "(전주=연합뉴스) 홍인철 기자 = 전북 전주에 있는 미술관 '솔'이 조선 후기부터 근현대에 이르는 다양한 회화·서예 작품 188점을 전북대학교에...",
+          "publishedAt": "2026-12-15T06:15:06.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215133200055_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 7.1
+          "score": 5.8
         },
         {
-          "title": "국전 스타작가였던 이봉열 작가 별세···독신 고수하며 화업·교육에 매진",
-          "link": "https://www.khan.co.kr/article/202612121218001/",
-          "summary": "1960~70년대 ‘국전’(대한민국미술전람회) 스타작가였던 서양화가 이봉열 전 숙명여대 교수가 11일 서울 은평구 자택에서 별세했다. 향년 89세.고인은 1937년(호적상 1938년) 황해도 연백에서 태어났다. 1951년 월남해 서울예고를 거쳐 서울대 회화과에 들어갔다. 재학 중이던 1961년 ‘서편’으로 국전 문교부장관상을 받았다. 1968년 첫 개인전을…",
-          "publishedAt": "2026-12-12T03:18:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.7
-        },
-        {
-          "title": "서울 국제미술전 폐막…17개국 출신 작가 22명 참여",
-          "link": "https://www.yna.co.kr/view/AKR20261214122000371",
-          "summary": "(서울=연합뉴스) 정아란 기자 = 인터내셔널월드인코리아(IWIK)는 12일부터 이틀간 서울 마포구 레드로드예술실험센터에서 '2026 서울 국제미...",
-          "publishedAt": "2026-12-14T06:14:35.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214122000371_01_i_P2.jpg",
+          "title": "미디어 아트로 변신한 K팝 응원봉…하이브 사옥에 팝업 전시",
+          "link": "https://www.yna.co.kr/view/AKR20261215080900005",
+          "summary": "(서울=연합뉴스) 이태수 기자 = 방탄소년단(BTS), 세븐틴, 뉴진스, 캣츠아이 등 하이브 소속 가수 14팀의 응원봉을 색다른 미디어 아트로 ...",
+          "publishedAt": "2026-12-15T02:06:09.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215080900005_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
@@ -296,11 +282,11 @@
           "score": 4.2
         },
         {
-          "title": "[게시판] 항공박물관, 항공 과학기술 전시 탐구관·북카페 개설",
-          "link": "https://www.yna.co.kr/view/AKR20261214106600003",
-          "summary": "▲ 국립항공박물관은 상설전시실(2층)과 항공도서관(3층)을 새롭게 단장한다고 14일 밝혔다. 상설전시실을 개편한 항공탐구관에서는 항공기 엔진 등...",
-          "publishedAt": "2026-12-14T05:21:39.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214106600003_01_i_P2.jpg",
+          "title": "울주선바위도서관 연말행사 다채…'독서공간이 전시공간으로'",
+          "link": "https://www.yna.co.kr/view/AKR20261215071100057",
+          "summary": "(울산=연합뉴스) 장영은 기자 = 울산 울주선바위도서관은 오는 20일까지 '울산건축문화제' 특별 순회전시를 비롯해 연말맞이 다채로운 전시 프로그...",
+          "publishedAt": "2026-12-15T01:56:15.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2014/07/10/PYH2014071002890005700_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
@@ -309,17 +295,30 @@
           "score": 4.2
         },
         {
-          "title": "해방 직후 조선인 정치범 맞은 日 작가 기록 공개",
-          "link": "https://www.yna.co.kr/view/AKR20261214069300054",
-          "summary": "(전남광주=연합뉴스) 박철홍 기자 = 일본의 반전 작가 마쓰다 도키코가 해방 직후 출옥한 조선인 정치범과 만나 조선의 독립을 축하한 기록이 국내...",
-          "publishedAt": "2026-12-14T02:03:46.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214069300054_01_i_P2.jpg",
+          "title": "AI 불안감 엄습한 올해의 단어…에이전시·휴먼·슬로파간다",
+          "link": "https://www.yna.co.kr/view/AKR20261215056900009",
+          "summary": "(서울=연합뉴스) 노효동 기자 = 미국의 유명 사전 출판사 메리엄-웹스터는 인공지능(AI)에 맞서는 인간의 주체성 또는 행위 주체성을 뜻하는 '...",
+          "publishedAt": "2026-12-15T01:07:46.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215056900009_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
           "score": 4.2
+        },
+        {
+          "title": "한국추리문학상 대상에 홍선주 '반차 쓰고 복수 좀…'",
+          "link": "https://www.yna.co.kr/view/AKR20261215139200005",
+          "summary": "(서울=연합뉴스) 김기훈 기자 = '2026 한국추리문학상' 대상에 홍선주 작가의 장편 '반차 쓰고 복수 좀 하고 오겠습니다'가 선정됐다고 한국...",
+          "publishedAt": "2026-12-15T06:35:03.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215139200005_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 2.8
         }
       ]
     }
