@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T09:24:04.660Z",
+  "builtAt": "2026-12-17T01:40:47.326Z",
   "cards": [
     {
       "id": "econ",
@@ -15,6 +15,32 @@
       "poolSize": 338,
       "items": [
         {
+          "title": "대신증권 \"한·미 국채 수익률곡선 평탄화, 경기침체 신호 아냐\"",
+          "link": "https://www.yna.co.kr/view/AKR20261217029100008",
+          "summary": "(서울=연합뉴스) 강수지 기자 = 대신증권은 17일 한국과 미국 국채의 수익률곡선 평탄화(커브 플래트닝)가 빠르게 나타나고 있지만, 이를 경기 ...",
+          "publishedAt": "2026-12-16T23:48:25.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217029100008_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.5
+        },
+        {
+          "title": "수출업체 달러 매도 줄자 이틀 새 30원 오른 환율",
+          "link": "https://www.hankyung.com/article/2026121646031",
+          "summary": "",
+          "publishedAt": "2026-12-16T09:05:24.000Z",
+          "image": "",
+          "sourceName": "한국경제",
+          "sourceId": "hankyung-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.2
+        },
+        {
           "title": "강달러에 주가 하락 겹치며 원화값 ‘뚝’…이틀새 27.7원 내려",
           "link": "https://www.mk.co.kr/news/economy/12235673",
           "summary": "1350원대 다시 진입하며 한 달여 만에 최저 경신해 美 연준 긴축 기조 지속에 잠재적 원화 약세 우려도글로벌 달러 강세와 금융시장 전반에 퍼진 위험회피 심리에 달러당 원화값이 ..",
@@ -25,7 +51,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.5
+          "score": 7.1
         },
         {
           "title": "원/달러 환율 이틀새 30원 가까이 상승…1,350원선 올라",
@@ -38,46 +64,20 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
-          "title": "[외환] 원/달러 환율 5.6원 오른 1,350.0원(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261216137700002",
-          "summary": "(",
-          "publishedAt": "2026-12-16T06:31:28.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216137700002_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
+          "title": "원-달러 환율 1350원으로 ‘껑충’…코스피는 간신히 5천선",
+          "link": "https://www.hani.co.kr/arti/economy/finance/1292317.html",
+          "summary": "",
+          "publishedAt": null,
+          "image": "",
+          "sourceName": "한겨레",
+          "sourceId": "hani-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.4
-        },
-        {
-          "title": "골드만삭스 \"美금리인상 내년 1월이 마지막\" 전망 변경",
-          "link": "https://www.yna.co.kr/view/AKR20261216127600009",
-          "summary": "(서울=연합뉴스) 황정우 기자 = 존 윌리엄스 뉴욕 연방준비은행(연은) 총재가 연준이 점진적인 긴축 속도를 유지할 가능성이 작아졌음을 시사한 뒤...",
-          "publishedAt": "2026-12-16T06:02:26.000Z",
-          "image": "https://img.yna.co.kr/photo/reuters/2026/12/10/PRU20261210301201009_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.4
-        },
-        {
-          "title": "신현송 \"물가 안정 확신때까지 대응\"… 추가긴축 예고",
-          "link": "https://www.mk.co.kr/news/economy/12234925",
-          "summary": "신현송 한국은행 총재(사진)가 소비자물가 상승률 2%를 목표로 하는 물가안정목표제를 유지하겠다고 밝혔다. 중동전쟁과 인공지능(AI) 투자 확대 등 내년에도 물가 상승 위험이 지속된..",
-          "publishedAt": "2026-12-15T08:43:47.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/16/20261216_01110112000006_L00.jpg",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7
+          "score": 6.5
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 199,
+      "poolSize": 198,
       "items": [
         {
           "title": "대야성 전투와 반야의 지혜",
@@ -105,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.5
+          "score": 3.2
         },
         {
           "title": "동국대 분당한방병원 12월10일 ‘송년법회’ 봉행",
@@ -118,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.5
+          "score": 3.2
         },
         {
           "title": "봉은사, 동지 맞아 도심서 팥죽 1만인분 나눈다",
@@ -131,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.2
+          "score": 2.8
         },
         {
           "title": "동국대 분당한방병원 교직원, 자비 실천 다짐",
@@ -144,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.1
+          "score": 2.8
         },
         {
           "title": "전북불교대학 송년법회 \"인재 양성 매진\"",
@@ -157,7 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.5
+          "score": 2.2
         }
       ]
     },
@@ -172,7 +172,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 146,
+      "poolSize": 145,
       "items": [
         {
           "title": "A Tenured Trans Philosopher Resigns",
@@ -188,6 +188,19 @@
           "score": 4.5
         },
         {
+          "title": "Plato’s ship of state",
+          "link": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+          "summary": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar? - by Aeon Video Watch on Aeon",
+          "publishedAt": "2026-12-16T11:01:00.000Z",
+          "image": "https://images.aeonmedia.co/images/616e35fa-bb7d-4a22-8e27-e7254899a16d/platos-ship-of-state-landscape-1.jpg?width=1200&quality=75&format=auto",
+          "sourceName": "Aeon",
+          "sourceId": "aeon",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.2
+        },
+        {
           "title": "Existentialism",
           "link": "https://plato.stanford.edu/entries/existentialism/",
           "summary": "[Revised entry by Kevin Aho on December 15, 2026. Changes to: Main text, Bibliography, notes.html] As an intellectual movement that exploded on the scene in mid-twentieth-century France, \"existentiali…",
@@ -198,47 +211,33 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.4
+          "score": 4
         },
         {
-          "title": "Hilde Lindemann (1947-2026)",
-          "link": "https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/",
-          "summary": "Hilde Lindemann, professor emerita of philosophy at Michigan State University, has died. Professor Lindemann was well known for her work in bioethics, feminist ethics, philosophy […] The post Hilde Li…",
-          "publishedAt": "2026-12-14T19:08:08.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/12/img_2364.jpg",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
+          "title": "‘가짜 번역가’ 파문 글항아리, 이은혜 공동대표 사임…보도 6일 만",
+          "link": "https://www.hani.co.kr/arti/culture/book/1292217.html",
+          "summary": "",
+          "publishedAt": null,
+          "image": "",
+          "sourceName": "한겨레 문화",
+          "sourceId": "hani-culture",
           "candidates": [
             "philosophy"
           ],
-          "score": 3.7
+          "score": 3.5
         },
         {
-          "title": "Fernando Pessoa on the Existential Dimension of the Horizontal Hours",
-          "link": "https://3quarksdaily.com/3quarksdaily/2026/12/fernando-pessoa-on-the-existential-dimension-of-the-horizontal-hours.html",
-          "summary": "Maria Popova at The Marginalian: One of the most important things I have learned about living is that, in any life of purpose and creative vitality, you must be as religious and disciplined about your…",
-          "publishedAt": "2026-12-14T13:57:06.000Z",
-          "image": "https://3quarksdaily.com/wp-content/uploads/2026/12/images-44-249x360.jpg",
-          "sourceName": "3 Quarks Daily",
-          "sourceId": "3quarks",
-          "candidates": [
-            "philosophy",
-            "art"
-          ],
-          "score": 3.6
-        },
-        {
-          "title": "New Digital Editions of Kant’s Writings",
-          "link": "https://dailynous.com/2026/12/14/new-digital-editions-of-kants-writings/",
-          "summary": "Kant Atlas is a new site containing searchable digital transcriptions of the Academy Edition of Kant’s works—28 volumes containing over 21,594 pages. Kant Atlas was […] The post New Digital Editions o…",
-          "publishedAt": "2026-12-14T13:42:56.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/12/Kant-Atlas-1.png",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
+          "title": "“AI 번역, 뼈아픈 오만”…글항아리 대표, “실험” 표현도 사과",
+          "link": "https://www.hani.co.kr/arti/culture/book/1291770.html",
+          "summary": "",
+          "publishedAt": null,
+          "image": "",
+          "sourceName": "한겨레 문화",
+          "sourceId": "hani-culture",
           "candidates": [
             "philosophy"
           ],
-          "score": 3.6
+          "score": 3.5
         }
       ]
     },
@@ -256,6 +255,19 @@
       "poolSize": 177,
       "items": [
         {
+          "title": "서울시립미술관, 송수련컬렉션 기증기획전 '관조-추상'",
+          "link": "https://www.yna.co.kr/view/AKR20261216174400004",
+          "summary": "(서울=연합뉴스) 김준태 기자 = 서울시립미술관은 송수련컬렉션 기증기획전 '관조-추상'을 17일부터 내년 3월 21일까지 서소문본관 2층에서 개...",
+          "publishedAt": "2026-12-16T21:00:04.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216174400004_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 7.4
+        },
+        {
           "title": "송은미술대상 본선작가 20인 신작 한자리에…내달 대상 발표",
           "link": "https://www.yna.co.kr/view/AKR20261216160300005",
           "summary": "(서울=연합뉴스) 박의래 기자 = 송은문화재단은 서울 강남구 청담동에 있는 미술관 '송은'에서 '제26회 송은미술대상전'을 개최한다고 16일 밝...",
@@ -266,7 +278,20 @@
           "candidates": [
             "art"
           ],
-          "score": 6
+          "score": 5.6
+        },
+        {
+          "title": "신동빈 회장, 롯데뮤지엄 '미셸 들라쿠아' 관람…\"따뜻한 전시\"",
+          "link": "https://www.yna.co.kr/view/AKR20261217064200030",
+          "summary": "(서울=연합뉴스) 정수연 기자 = 신동빈 롯데 회장이 최근 롯데뮤지엄에서 열린 '미셸 들라쿠아' 전시회를 관람했다.",
+          "publishedAt": "2026-12-17T01:30:00.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217064200030_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.5
         },
         {
           "title": "전남광주시의회 \"대만관 논란 책임…광주비엔날레 대표 사퇴\"(종합)",
@@ -279,46 +304,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.4
-        },
-        {
-          "title": "한국방송작가상에 '직장인들' 시즌3 안용진 작가 등 5명",
-          "link": "https://www.yna.co.kr/view/AKR20261216074000005",
-          "summary": "(서울=연합뉴스) 장진리 기자 = 사단법인 한국방송작가협회는 제39회 한국방송작가상 예능 부문 수상자로 쿠팡플레이 '직장인들' 시즌3의 안용진 ...",
-          "publishedAt": "2026-12-16T01:30:28.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216074000005_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.3
-        },
-        {
-          "title": "우크라 군인이 된 평화주의자가 전장서 마주한 모순의 기록들",
-          "link": "https://www.yna.co.kr/view/AKR20261216103200005",
-          "summary": "(서울=연합뉴스) 김준억 기자 = 좌파, 페미니스트, 평화주의자로 살았던 우크라이나의 작가 아르템 채파이는 러시아의 침공 이후 소신과 반대의 길...",
-          "publishedAt": "2026-12-16T04:41:04.000Z",
-          "image": "https://img.yna.co.kr/photo/ap/2025/07/17/PAP20250717060601009_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 2.9
-        },
-        {
-          "title": "연말 한강공원에 크리스마스 마켓부터 눈썰매장·사우나까지",
-          "link": "https://www.yna.co.kr/view/AKR20261216069000004",
-          "summary": "(서울=연합뉴스) 김준태 기자 = 서울시는 축제와 문화·전시, 레포츠 등 다양한 프로그램이 마련된 한강을 시민들이 편리하게 즐길 수 있도록 한강...",
-          "publishedAt": "2026-12-16T02:15:00.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216069000004_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 2.9
+          "score": 4.1
         }
       ]
     }
