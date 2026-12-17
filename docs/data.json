@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-17T01:40:47.326Z",
+  "builtAt": "2026-12-17T09:09:04.170Z",
   "cards": [
     {
       "id": "econ",
@@ -12,14 +12,14 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 338,
+      "poolSize": 337,
       "items": [
         {
-          "title": "대신증권 \"한·미 국채 수익률곡선 평탄화, 경기침체 신호 아냐\"",
-          "link": "https://www.yna.co.kr/view/AKR20261217029100008",
-          "summary": "(서울=연합뉴스) 강수지 기자 = 대신증권은 17일 한국과 미국 국채의 수익률곡선 평탄화(커브 플래트닝)가 빠르게 나타나고 있지만, 이를 경기 ...",
-          "publishedAt": "2026-12-16T23:48:25.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217029100008_01_i_P2.jpg",
+          "title": "원/달러 환율, 이틀간 30원 급등 후 하락…1,344.8원",
+          "link": "https://www.yna.co.kr/view/AKR20261217153300002",
+          "summary": "(서울=연합뉴스) 이도흔 기자 = 지난 이틀간 약 30원 급등했던 원/달러 환율이 17일 3거래일 만에 하락 전환했다.",
+          "publishedAt": "2026-12-17T07:22:58.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121012200001300_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-economy",
           "candidates": [
@@ -28,43 +28,30 @@
           "score": 7.5
         },
         {
-          "title": "수출업체 달러 매도 줄자 이틀 새 30원 오른 환율",
-          "link": "https://www.hankyung.com/article/2026121646031",
-          "summary": "",
-          "publishedAt": "2026-12-16T09:05:24.000Z",
-          "image": "",
-          "sourceName": "한국경제",
-          "sourceId": "hankyung-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.2
-        },
-        {
-          "title": "강달러에 주가 하락 겹치며 원화값 ‘뚝’…이틀새 27.7원 내려",
-          "link": "https://www.mk.co.kr/news/economy/12235673",
-          "summary": "1350원대 다시 진입하며 한 달여 만에 최저 경신해 美 연준 긴축 기조 지속에 잠재적 원화 약세 우려도글로벌 달러 강세와 금융시장 전반에 퍼진 위험회피 심리에 달러당 원화값이 ..",
-          "publishedAt": "2026-12-16T07:07:40.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/16/rcv.NEWS1.NEWS1.20261215.2026-12-15T155329_1008264901_FINANCE-STOCK_I_R.jpg",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.1
-        },
-        {
-          "title": "원/달러 환율 이틀새 30원 가까이 상승…1,350원선 올라",
-          "link": "https://www.yna.co.kr/view/AKR20261216140500002",
-          "summary": "(서울=연합뉴스) 채새롬 기자 = 16일 원/달러 환율이 1,350원대로 오르면서 한 달여 만에 최고치를 기록했다.",
-          "publishedAt": "2026-12-16T06:44:09.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121510510001300_P2.jpg",
+          "title": "[외환] 원/달러 환율 5.2원 내린 1,344.8원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261217139500002",
+          "summary": "(",
+          "publishedAt": "2026-12-17T06:30:48.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217139500002_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.1
+          "score": 7.4
+        },
+        {
+          "title": "美재무 \"백미러 너무 본다\"…연준에 과잉긴축 경계 촉구",
+          "link": "https://www.yna.co.kr/view/AKR20261217124800009",
+          "summary": "(서울=연합뉴스) 박상돈 기자 = 스콧 베선트 미국 재무부 장관은 미국 중앙은행인 연방준비제도(Fed·연준)가 기준금리를 결정하며 미래지향적인 ...",
+          "publishedAt": "2026-12-17T05:48:29.000Z",
+          "image": "https://img.yna.co.kr/photo/etc/af/2026/12/17/PAF20261217076201009_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
         },
         {
           "title": "원-달러 환율 1350원으로 ‘껑충’…코스피는 간신히 5천선",
@@ -78,6 +65,19 @@
             "econ"
           ],
           "score": 6.5
+        },
+        {
+          "title": "환율 높다고 수출기업 유리? 수출업종 65%도 원가 부담 더 커",
+          "link": "https://www.khan.co.kr/article/202612171721001/",
+          "summary": "고환율, 밥상물가까지 위협8일 서울 중구 하나은행 전광판에 환율이 표시돼 있다. 정효진 기자고환율이 수출기업에 유리하다는 통념과 달리 국내 수출산업 10곳 중 6곳은 환율 상승으로 얻는 수출 효과보다 원재료·부품 가격 상승에 따른 비용 부담이 더 큰 것으로 나타났다. 식료품·외식업 등 내수산업은 수입 원재료뿐 아니라 국내서 조달하는 식자재 가격이 함께 올라…",
+          "publishedAt": "2026-12-17T08:21:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 6
         }
       ]
     },
@@ -92,33 +92,20 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 198,
+      "poolSize": 203,
       "items": [
         {
-          "title": "대야성 전투와 반야의 지혜",
-          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445106",
-          "summary": "642년 여름, 신라의 서남쪽 안보 요충지였던 대야성(현 합천)이 백제군의 파상 공세 앞에 함락되었다. 낙동강 서안의 방어 관문이 무너지면서 신라 조정은 순식간에 국가적 존망의 위기에 직면했고, 신라의 실권자 김춘추는 딸 고타소와 사위 김품석을 한날한시에 잃는 극심한 비통함에 빠졌다. 역사는 이 사건을 삼국통일전쟁의 막을 올린 결정적 변곡점으로 기록하고 있…",
-          "publishedAt": "2026-12-14T09:27:01.000Z",
+          "title": "한평생 치열한 정진 통해 한국불교 이끈 간화선 대종장",
+          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445227",
+          "summary": "조계종 제16대 종정예하로 추대된 학산 대원대종사는 한국불교의 조정(祖庭)으로 불리는 해인총림 방장으로, 한평생 치열한 정진과 간화선 대중화에 힘쓴 한국불교 대표 선지식이다.출가 이후 70여 년간 오직 화두 일념으로 한국 선불교의 정통 법맥을 잇고 대중 속에 생활선의 씨앗을 뿌리는데 진력했다. 학산 대원대종사가 종단의 신성을 상징하는 최고 정신적 지도자로…",
+          "publishedAt": "2026-12-17T12:07:52.000Z",
           "image": "",
           "sourceName": "불교신문",
           "sourceId": "ibulgyo",
           "candidates": [
             "buddhism"
           ],
-          "score": 3.2
-        },
-        {
-          "title": "동국대 분당한방병원 12월10일 ‘송년법회’ 봉행",
-          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445105",
-          "summary": "동국대학교 분당한방병원(병원장 김근우)은 12월10일 원내 6층 강당에서 송년법회를 봉행하고, 한 해 동안 애쓴 교직원들의 노고를 격려하며 새해를 준비하는 시간을 가졌다. 이날 법회는 삼귀의례와 반야심경 봉독으로 시작해 QI 경진대회 발표, 시상, 병원장 축사, 지도법사 보경스님의 법문 순으로 진행됐다.올해 QI 경진대회에는 총 6개 팀이 참여해 1차 심사…",
-          "publishedAt": "2026-12-14T09:11:40.000Z",
-          "image": "",
-          "sourceName": "불교신문",
-          "sourceId": "ibulgyo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 3.2
+          "score": 3.1
         },
         {
           "title": "봉은사, 동지 맞아 도심서 팥죽 1만인분 나눈다",
@@ -131,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.8
+          "score": 2.7
         },
         {
           "title": "동국대 분당한방병원 교직원, 자비 실천 다짐",
@@ -144,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.8
+          "score": 2.6
         },
         {
           "title": "전북불교대학 송년법회 \"인재 양성 매진\"",
@@ -157,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.2
+          "score": 2.1
         }
       ]
     },
@@ -174,6 +161,32 @@
       "scoredBy": "keyword",
       "poolSize": 145,
       "items": [
+        {
+          "title": "저성장보다 무서운 건 ‘성장 포기’…한국경제 ‘대둔화’ 진단하는 신간 출간",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213971",
+          "summary": "[신간_『대둔화 : 한국경제, 성숙인가 함정인가』]",
+          "publishedAt": "2026-12-17T16:11:53.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.6
+        },
+        {
+          "title": "AI 답 기다리는 30초, 책상 위 ‘한 쪽 독서’로 채운다...장성두 제이펍 대표의 신간 눈길",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213957",
+          "summary": "[신간_『AI가 생각하는 동안 당신도 한 뼘 자랍니다』]",
+          "publishedAt": "2026-12-17T11:28:51.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.5
+        },
         {
           "title": "A Tenured Trans Philosopher Resigns",
           "link": "https://dailynous.com/2026/12/11/a-tenured-trans-philosopher-resigns/",
@@ -198,7 +211,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.2
+          "score": 4
         },
         {
           "title": "Existentialism",
@@ -211,33 +224,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4
-        },
-        {
-          "title": "‘가짜 번역가’ 파문 글항아리, 이은혜 공동대표 사임…보도 6일 만",
-          "link": "https://www.hani.co.kr/arti/culture/book/1292217.html",
-          "summary": "",
-          "publishedAt": null,
-          "image": "",
-          "sourceName": "한겨레 문화",
-          "sourceId": "hani-culture",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 3.5
-        },
-        {
-          "title": "“AI 번역, 뼈아픈 오만”…글항아리 대표, “실험” 표현도 사과",
-          "link": "https://www.hani.co.kr/arti/culture/book/1291770.html",
-          "summary": "",
-          "publishedAt": null,
-          "image": "",
-          "sourceName": "한겨레 문화",
-          "sourceId": "hani-culture",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 3.5
+          "score": 3.9
         }
       ]
     },
@@ -252,14 +239,14 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 177,
+      "poolSize": 178,
       "items": [
         {
-          "title": "서울시립미술관, 송수련컬렉션 기증기획전 '관조-추상'",
-          "link": "https://www.yna.co.kr/view/AKR20261216174400004",
-          "summary": "(서울=연합뉴스) 김준태 기자 = 서울시립미술관은 송수련컬렉션 기증기획전 '관조-추상'을 17일부터 내년 3월 21일까지 서소문본관 2층에서 개...",
-          "publishedAt": "2026-12-16T21:00:04.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216174400004_01_i_P2.jpg",
+          "title": "국립현대미술관 올해 관람객 400만명 돌파…개관 이래 최다",
+          "link": "https://www.yna.co.kr/view/AKR20261217106100005",
+          "summary": "(서울=연합뉴스) 박의래 기자 = 국립현대미술관이 올해 관람객 400만명을 돌파하며 개관 이래 역대 최다 관람객 기록을 세웠다.",
+          "publishedAt": "2026-12-17T04:55:02.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/01/PYH2026090110060001300_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
@@ -268,43 +255,56 @@
           "score": 7.4
         },
         {
-          "title": "송은미술대상 본선작가 20인 신작 한자리에…내달 대상 발표",
-          "link": "https://www.yna.co.kr/view/AKR20261216160300005",
-          "summary": "(서울=연합뉴스) 박의래 기자 = 송은문화재단은 서울 강남구 청담동에 있는 미술관 '송은'에서 '제26회 송은미술대상전'을 개최한다고 16일 밝...",
-          "publishedAt": "2026-12-16T08:10:43.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216160300005_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
+          "title": "데이미언 허스트, 이대원 흥행 국립현대미술관…올해 방문객 첫 400만명 돌파",
+          "link": "https://www.khan.co.kr/article/202612171307001/",
+          "summary": "데이미언 허스트 전시 관람 모습. 국립현대미술관 제공국립현대미술관 전시장 내 관람 모습. 국립현대미술관 제공국립현대미술관의 올해 방문객이 개관 이래 처음으로 400만명을 넘어섰다.국립현대미술관은 지난 15일까지 서울·과천·덕수궁·청주 4개 관을 찾은 방문객이 400만7585명으로 집계됐다고 17일 밝혔다. 지난해 연간 방문객 약 346만명보다 16%가···",
+          "publishedAt": "2026-12-17T04:07:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
           "candidates": [
             "art"
           ],
-          "score": 5.6
+          "score": 7.4
         },
         {
-          "title": "신동빈 회장, 롯데뮤지엄 '미셸 들라쿠아' 관람…\"따뜻한 전시\"",
-          "link": "https://www.yna.co.kr/view/AKR20261217064200030",
-          "summary": "(서울=연합뉴스) 정수연 기자 = 신동빈 롯데 회장이 최근 롯데뮤지엄에서 열린 '미셸 들라쿠아' 전시회를 관람했다.",
-          "publishedAt": "2026-12-17T01:30:00.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217064200030_01_i_P2.jpg",
+          "title": "잡초·햇빛·해녀복…서울에 펼쳐진 지역작가 16명의 예술세계",
+          "link": "https://www.yna.co.kr/view/AKR20261217161700005",
+          "summary": "(서울=연합뉴스) 박의래 기자 = 지역을 기반으로 독자적 작업 세계를 구축해 온 작가 16명의 창작 성과를 소개하는 통합전시 '2026 아르코 ...",
+          "publishedAt": "2026-12-17T08:23:36.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121719070001300_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.5
+          "score": 6
         },
         {
-          "title": "전남광주시의회 \"대만관 논란 책임…광주비엔날레 대표 사퇴\"(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261216106751054",
-          "summary": "(전남광주=연합뉴스) 장덕종 박철홍 기자 = 전남광주통합특별시의회는 16일 광주비엔날레 '대만관' 명칭 논란이 중국과의 외교 문제로 비화한 것에...",
-          "publishedAt": "2026-12-16T06:21:33.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/04/PYH2026090408450005400_P2.jpg",
+          "title": "크리스마스엔 반값으로 피카소 감상…대구미술관 특별행사",
+          "link": "https://www.yna.co.kr/view/AKR20261217126900053",
+          "summary": "(대구=연합뉴스) 이덕기 기자 = 대구미술관은 연말연시를 맞아 시민들이 따뜻한 연말 분위기를 만끽할 수 있도록 '매일매일 크리스마스' 행사를 선...",
+          "publishedAt": "2026-12-17T05:50:25.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217126900053_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.1
+          "score": 4.4
+        },
+        {
+          "title": "진주실크등, 로마에 '한국의 빛' 밝히다…내년 2월까지 전시",
+          "link": "https://www.yna.co.kr/view/AKR20261217115100052",
+          "summary": "(진주=연합뉴스) 박정헌 기자 = 경남 진주시 대표 문화자산인 진주실크등이 이탈리아 로마에서 '한국의 빛'을 밝히며 유럽 관람객과 만난다.",
+          "publishedAt": "2026-12-17T05:17:35.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217115100052_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.4
         }
       ]
     }
