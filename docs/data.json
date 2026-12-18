@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-17T09:09:04.170Z",
+  "builtAt": "2026-12-18T00:06:47.554Z",
   "cards": [
     {
       "id": "econ",
@@ -12,8 +12,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 337,
+      "poolSize": 341,
       "items": [
+        {
+          "title": "美 이어 유럽도 금리 인상…내년 물가 전망 대폭 상향",
+          "link": "https://www.hankyung.com/article/202612177515i",
+          "summary": "",
+          "publishedAt": "2026-12-17T14:24:46.000Z",
+          "image": "",
+          "sourceName": "한국경제",
+          "sourceId": "hankyung-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.3
+        },
         {
           "title": "원/달러 환율, 이틀간 30원 급등 후 하락…1,344.8원",
           "link": "https://www.yna.co.kr/view/AKR20261217153300002",
@@ -25,7 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.5
+          "score": 7.2
         },
         {
           "title": "[외환] 원/달러 환율 5.2원 내린 1,344.8원(15:30 기준가)",
@@ -38,7 +51,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
           "title": "美재무 \"백미러 너무 본다\"…연준에 과잉긴축 경계 촉구",
@@ -51,20 +64,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
-        },
-        {
-          "title": "원-달러 환율 1350원으로 ‘껑충’…코스피는 간신히 5천선",
-          "link": "https://www.hani.co.kr/arti/economy/finance/1292317.html",
-          "summary": "",
-          "publishedAt": null,
-          "image": "",
-          "sourceName": "한겨레",
-          "sourceId": "hani-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.5
+          "score": 7.1
         },
         {
           "title": "환율 높다고 수출기업 유리? 수출업종 65%도 원가 부담 더 커",
@@ -77,7 +77,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 6
+          "score": 5.7
         }
       ]
     },
@@ -95,6 +95,58 @@
       "poolSize": 203,
       "items": [
         {
+          "title": "외우던 반야심경, 이제는 이해하자",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506974",
+          "summary": "600권에 이르는 방대한 〈대반야경〉의 핵심을 260자로 압축한 〈반야심경〉. 우리나라에서 가장 널리 독송되지만 그 안에 담긴 깊은 가르침은 쉽게 손에 쥐기 어렵다. 자현 스님의 〈마음이 흔들릴 때 반야심경 공부〉는 익숙함에 가려 제대로 들여다보지 못했던 〈반야심경〉을 새롭게 읽도록 이끄는 책이다. 짧은 경문 안에 대승불교의 핵심 사상과 삶의 괴로움에서 벗…",
+          "publishedAt": "2026-12-17T20:12:58.000Z",
+          "image": "",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 5.9
+        },
+        {
+          "title": "[반야 참회로 여는 수행의 첫걸음] 24. 반야 참회의 효과",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506986",
+          "summary": "마지막으로 반야 참회의 효과를 소개하고자 한다. 지금까지 소개한 이 참회법의 이름을 ‘반야 참회’라고 한 이유는 반야 지혜의 체득을 향해 나아가는 바탕이 될 수 있기 때문이다. 반야(般若)란 공성(空性)을 통달해 일체의 고통과 속박에서 벗어남과 동시에 힘과 자비를 갖춰 어떤 상황에서도 흔들림 없는 보살행을 해나갈 수 있는 지혜를 말한다. 그러므로 반야 지혜…",
+          "publishedAt": "2026-12-18T08:36:27.000Z",
+          "image": "",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 4.7
+        },
+        {
+          "title": "[법인 스님의 문자 반야] 69. 일즉일체(一卽一切)",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506988",
+          "summary": "창밖으로 시선을 돌리니 길가에 핀 작은 풀꽃 한 송이가 바람에 흔들리고 있다. 홀로 피어난 여린 생명처럼 보이지만, 그 꽃에는 지난밤 내린 비와 흙의 양분, 햇살과 바람이 지나온 시간이 깃들어 있다. 작은 꽃 한 송이도 수많은 인연이 모여 비로소 피어난 것이다.의상 대사의 〈화엄일승법계도〉에는 화엄사상의 핵심을 담은 게송이 나온다. ‘일중일체다중일 일즉일체…",
+          "publishedAt": "2026-12-18T08:36:11.000Z",
+          "image": "",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 4.7
+        },
+        {
+          "title": "한국 선불교 맥 잇는 대표 ‘선지식’",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506969",
+          "summary": "새롭게 종정으로 추대된 대원 대종사는 간화선 대중화를 위해 평생에 걸쳐 수행정진해 온 한국 선불교의 대표적 선지식이다. 화두 참구에 매진하며 간화선 수행 가풍을 후학과 대중에게 전하는 데 힘써왔다.1942년 경북 상주에서 태어난 대원 대종사는 1956년 14세의 나이에 상주 남장사에서 고암 대종사를 은사로 출가했다. 1958년 사미계를, 1962년 구족계를…",
+          "publishedAt": "2026-12-17T20:02:50.000Z",
+          "image": "",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 4.4
+        },
+        {
           "title": "한평생 치열한 정진 통해 한국불교 이끈 간화선 대종장",
           "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445227",
           "summary": "조계종 제16대 종정예하로 추대된 학산 대원대종사는 한국불교의 조정(祖庭)으로 불리는 해인총림 방장으로, 한평생 치열한 정진과 간화선 대중화에 힘쓴 한국불교 대표 선지식이다.출가 이후 70여 년간 오직 화두 일념으로 한국 선불교의 정통 법맥을 잇고 대중 속에 생활선의 씨앗을 뿌리는데 진력했다. 학산 대원대종사가 종단의 신성을 상징하는 최고 정신적 지도자로…",
@@ -105,46 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.1
-        },
-        {
-          "title": "봉은사, 동지 맞아 도심서 팥죽 1만인분 나눈다",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339714",
-          "summary": "서울 봉은사가 동지를 맞아 지역주민과 직장인, 코엑스 방문객 등에게 팥죽 1만인분을 나누며 새해 무사안녕을 기원한다.봉은사(주지 석산 스님)는 12월 22일 오전 11시 법왕루에서 ‘동지 21일기도 회향법회’를 봉행한다. 이날 주지 석산 스님은 특별법문을 통해 지난 한 해를 돌아보고 새해를 맞이하는 불자들의 마음가짐에 대해 설할 예정이다.법회에 이어 봉은사…",
-          "publishedAt": "2026-12-16T18:21:42.000Z",
-          "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.7
-        },
-        {
-          "title": "동국대 분당한방병원 교직원, 자비 실천 다짐",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506950",
-          "summary": "불교 자비정신으로 환자의 아픔을 보듬어 온 동국대 분당한방병원 교직원들이 한 해의 노고를 서로 격려하고 새해 도약을 다짐했다.동국대학교 분당한방병원(병원장 김근우)은 12월 10일 원내 6층 강당에서 송년법회를 봉행했다. 이날 법회는 지도법사 보경 스님의 법문과 모범 신행 교직원 표창, 의료 질 향상(QI) 경진대회 시상 등으로 진행됐다.지도법사 보경 스님…",
-          "publishedAt": "2026-12-16T16:13:06.000Z",
-          "image": "",
-          "sourceName": "현대불교",
-          "sourceId": "hyunbul",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.6
-        },
-        {
-          "title": "전북불교대학 송년법회 \"인재 양성 매진\"",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506920",
-          "summary": "호남 최초의 불교 인재 양성 도량인 전북불교대학이 한 해를 마무리하며 지역 불교 발전과 전법 활성화를 위한 새로운 도약을 다짐했다.전북불교대학(학장 김윤봉)은 12월 11일 전주 알펜시아 마리아주홀에서 ‘송년법회 및 전북불교대학인의 밤’을 개최했다.1부 송년법회는 이지복 부학장의 사회와 장순금 전법사 회장의 집전으로 진행됐다. 삼귀의와 우리말 반야심경 봉독…",
-          "publishedAt": "2026-12-15T11:33:54.000Z",
-          "image": "",
-          "sourceName": "현대불교",
-          "sourceId": "hyunbul",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.1
+          "score": 2.8
         }
       ]
     },
@@ -162,32 +175,6 @@
       "poolSize": 145,
       "items": [
         {
-          "title": "저성장보다 무서운 건 ‘성장 포기’…한국경제 ‘대둔화’ 진단하는 신간 출간",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213971",
-          "summary": "[신간_『대둔화 : 한국경제, 성숙인가 함정인가』]",
-          "publishedAt": "2026-12-17T16:11:53.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.6
-        },
-        {
-          "title": "AI 답 기다리는 30초, 책상 위 ‘한 쪽 독서’로 채운다...장성두 제이펍 대표의 신간 눈길",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213957",
-          "summary": "[신간_『AI가 생각하는 동안 당신도 한 뼘 자랍니다』]",
-          "publishedAt": "2026-12-17T11:28:51.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.5
-        },
-        {
           "title": "A Tenured Trans Philosopher Resigns",
           "link": "https://dailynous.com/2026/12/11/a-tenured-trans-philosopher-resigns/",
           "summary": "Gwendolyn Marshall yesterday submitted her letter of resignation from her position as associate professor of philosophy (with tenure) at Florida International University. Marshall specializes in […] T…",
@@ -201,6 +188,46 @@
           "score": 4.5
         },
         {
+          "title": "What I learned from rereading Feyerabend’s “Against Method”",
+          "link": "https://3quarksdaily.com/3quarksdaily/2026/12/what-i-learned-from-rereading-feyerabends-against-method.html",
+          "summary": "Matt Lutz at Humean Being: Feyerabend’s Against Knowledge is a classic work of philosophy of science, but one that I was woefully unfamiliar with. I’d read excerpts from it a long time ago, and read s…",
+          "publishedAt": "2026-12-17T18:45:00.000Z",
+          "image": "https://3quarksdaily.com/wp-content/uploads/2026/12/Against-Method-by-Paul-Feyerabend-241x360.jpg",
+          "sourceName": "3 Quarks Daily",
+          "sourceId": "3quarks",
+          "candidates": [
+            "philosophy",
+            "art"
+          ],
+          "score": 4.4
+        },
+        {
+          "title": "저성장보다 무서운 건 ‘성장 포기’…한국경제 ‘대둔화’ 진단하는 신간 출간",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213971",
+          "summary": "[신간_『대둔화 : 한국경제, 성숙인가 함정인가』]",
+          "publishedAt": "2026-12-17T16:11:53.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.3
+        },
+        {
+          "title": "AI 답 기다리는 30초, 책상 위 ‘한 쪽 독서’로 채운다...장성두 제이펍 대표의 신간 눈길",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=213957",
+          "summary": "[신간_『AI가 생각하는 동안 당신도 한 뼘 자랍니다』]",
+          "publishedAt": "2026-12-17T11:28:51.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.2
+        },
+        {
           "title": "Plato’s ship of state",
           "link": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
           "summary": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar? - by Aeon Video Watch on Aeon",
@@ -211,20 +238,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4
-        },
-        {
-          "title": "Existentialism",
-          "link": "https://plato.stanford.edu/entries/existentialism/",
-          "summary": "[Revised entry by Kevin Aho on December 15, 2026. Changes to: Main text, Bibliography, notes.html] As an intellectual movement that exploded on the scene in mid-twentieth-century France, \"existentiali…",
-          "publishedAt": "2026-12-16T03:58:06.000Z",
-          "image": "",
-          "sourceName": "Stanford Encyclopedia",
-          "sourceId": "stanford-sep",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 3.9
+          "score": 3.7
         }
       ]
     },
@@ -239,7 +253,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 178,
+      "poolSize": 192,
       "items": [
         {
           "title": "국립현대미술관 올해 관람객 400만명 돌파…개관 이래 최다",
@@ -252,7 +266,7 @@
           "candidates": [
             "art"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
           "title": "데이미언 허스트, 이대원 흥행 국립현대미술관…올해 방문객 첫 400만명 돌파",
@@ -265,7 +279,7 @@
           "candidates": [
             "art"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
           "title": "잡초·햇빛·해녀복…서울에 펼쳐진 지역작가 16명의 예술세계",
@@ -278,7 +292,20 @@
           "candidates": [
             "art"
           ],
-          "score": 6
+          "score": 5.7
+        },
+        {
+          "title": "[반려동물] 2ｍ 목줄에 갇힌 마당개들…'상시 계류 금지' 촉구 전시회",
+          "link": "https://www.yna.co.kr/view/AKR20261216184700030",
+          "summary": "(서울=연합뉴스) 김세린 기자 = 서울 서초구 구띠갤러리 '2미터 그 끝, 호프(HOPE·희망)' 전시장 곳곳에는 개들이 꽃밭에서 뛰놀고 수영장...",
+          "publishedAt": "2026-12-17T23:00:03.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216184700030_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.5
         },
         {
           "title": "크리스마스엔 반값으로 피카소 감상…대구미술관 특별행사",
@@ -291,20 +318,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.4
-        },
-        {
-          "title": "진주실크등, 로마에 '한국의 빛' 밝히다…내년 2월까지 전시",
-          "link": "https://www.yna.co.kr/view/AKR20261217115100052",
-          "summary": "(진주=연합뉴스) 박정헌 기자 = 경남 진주시 대표 문화자산인 진주실크등이 이탈리아 로마에서 '한국의 빛'을 밝히며 유럽 관람객과 만난다.",
-          "publishedAt": "2026-12-17T05:17:35.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217115100052_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.4
+          "score": 4.1
         }
       ]
     }
