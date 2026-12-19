@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-19T08:51:04.653Z",
+  "builtAt": "2026-12-19T14:50:38.420Z",
   "cards": [
     {
       "id": "econ",
@@ -25,7 +25,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7
+          "score": 6.9
         },
         {
           "title": "원/달러 환율, 달러 약세에 이틀째 하락…1,338.1원",
@@ -38,7 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7
+          "score": 6.8
         },
         {
           "title": "[외환] 원/달러 환율 6.7원 내린 1,338.1원(15:30 기준가)",
@@ -51,7 +51,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7
+          "score": 6.8
         },
         {
           "title": "글로벌 재긴축…미국 이어 유로존·일본도 금리인상",
@@ -64,7 +64,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7
+          "score": 6.8
         },
         {
           "title": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
@@ -77,7 +77,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 6
+          "score": 5.8
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 200,
+      "poolSize": 201,
       "items": [
         {
           "title": "외우던 반야심경, 이제는 이해하자",
@@ -105,7 +105,20 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 5.2
+          "score": 5.1
+        },
+        {
+          "title": "세종시 영평사, 올해 마지막 호국연무사 장병 수계법회 봉행",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125941",
+          "summary": "세종시 영평사가 오늘(19일) 육군훈련소 호국연무사 큰법당에서 올해 마지막 장병 수계법회를 봉행했습니다. 법회에 동참한 천여 명의 훈련장병은 환성스님을 증명법사로 모시고 삼귀의와 오계를 받으며 참된 불자로 거듭날 것을 서원했습니다. 수계법회는 삼귀의와 반야심경 봉독, 청성과 청법가, 청사와 개도와 법문, 참회와 연비의식, 법회 후원금 전달, 사홍서원, 기념…",
+          "publishedAt": "2026-12-19T22:01:23.000Z",
+          "image": "",
+          "sourceName": "BBS 불교방송",
+          "sourceId": "bbs-news",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 4.6
         },
         {
           "title": "대행 선사 문답 법문, AI 분석하니… 77% ‘주인공’으로 귀결",
@@ -118,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.7
+          "score": 4.6
         },
         {
           "title": "엄두 못 냈던 연구도 도전…AI로 깊어지는 불교학",
@@ -131,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4
+          "score": 3.9
         },
         {
           "title": "[반야 참회로 여는 수행의 첫걸음] 24. 반야 참회의 효과",
@@ -144,20 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4
-        },
-        {
-          "title": "[법인 스님의 문자 반야] 69. 일즉일체(一卽一切)",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506988",
-          "summary": "창밖으로 시선을 돌리니 길가에 핀 작은 풀꽃 한 송이가 바람에 흔들리고 있다. 홀로 피어난 여린 생명처럼 보이지만, 그 꽃에는 지난밤 내린 비와 흙의 양분, 햇살과 바람이 지나온 시간이 깃들어 있다. 작은 꽃 한 송이도 수많은 인연이 모여 비로소 피어난 것이다.의상 대사의 〈화엄일승법계도〉에는 화엄사상의 핵심을 담은 게송이 나온다. ‘일중일체다중일 일즉일체…",
-          "publishedAt": "2026-12-18T08:36:11.000Z",
-          "image": "",
-          "sourceName": "현대불교",
-          "sourceId": "hyunbul",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 4
+          "score": 3.9
         }
       ]
     },
@@ -185,7 +185,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 7.1
+          "score": 7
         },
         {
           "title": "미셸 푸코 입문",
@@ -198,7 +198,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 7.1
+          "score": 6.9
         },
         {
           "title": "칸트: 사고의 혁명",
@@ -211,7 +211,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.1
+          "score": 4.9
         },
         {
           "title": "A Tenured Trans Philosopher Resigns",
@@ -238,7 +238,7 @@
             "philosophy",
             "art"
           ],
-          "score": 3.7
+          "score": 3.6
         }
       ]
     },
@@ -253,7 +253,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 190,
+      "poolSize": 186,
       "items": [
         {
           "title": "'한 발 앞으로'…용산구, 발달장애 청년작가 그림 전시회",
@@ -266,7 +266,7 @@
           "candidates": [
             "art"
           ],
-          "score": 6.9
+          "score": 6.8
         },
         {
           "title": "데이미언 허스트, 이대원 흥행 국립현대미술관…올해 방문객 첫 400만명 돌파",
@@ -279,7 +279,7 @@
           "candidates": [
             "art"
           ],
-          "score": 6.4
+          "score": 6.3
         },
         {
           "title": "충남역사박물관서 일본 반출 충남 불상 복제본 상설 전시",
@@ -292,7 +292,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.3
+          "score": 4.2
         },
         {
           "title": "부산근현대역사관, 비전문 업체에 전시공간 조성공사 맡겨",
@@ -305,7 +305,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4
+          "score": 3.9
         },
         {
           "title": "6층 규모 대전 숙박시설 불…소방 \"1명 심정지·5명 중상\"(종합)",
@@ -318,7 +318,7 @@
           "candidates": [
             "art"
           ],
-          "score": 2.8
+          "score": 2.7
         }
       ]
     }
