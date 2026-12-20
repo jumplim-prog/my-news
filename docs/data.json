@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-19T23:41:11.824Z",
+  "builtAt": "2026-12-20T08:56:33.140Z",
   "cards": [
     {
       "id": "econ",
@@ -12,59 +12,20 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 339,
+      "poolSize": 332,
       "items": [
         {
-          "title": "국고채 금리 일제히 상승…외인 국채선물 매도 지속(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261218142551008",
-          "summary": "(서울=연합뉴스) 강수지 기자 = 18일 국고채 금리는 일제히 상승했다.",
-          "publishedAt": "2026-12-18T07:45:16.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218142551008_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
+          "title": "한은 \"고물가 국면 진입 기로…긴축기조 유지해야\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901505",
+          "summary": "▲ 한국은행현재 국내 물가 흐름이 물가안정 국면과 고물가 국면의 경계에 놓여 있어 긴축적인 통화정책 기조를 유지할 필요가 있다는 한국…",
+          "publishedAt": "2026-12-20T04:06:00.000Z",
+          "image": "https://img.sbs.co.kr/newimg/news/20260930/202227309_1280.jpg",
+          "sourceName": "SBS",
+          "sourceId": "sbs-economy",
           "candidates": [
             "econ"
           ],
-          "score": 6.7
-        },
-        {
-          "title": "원/달러 환율, 달러 약세에 이틀째 하락…1,338.1원",
-          "link": "https://www.yna.co.kr/view/AKR20261218132100002",
-          "summary": "(서울=연합뉴스) 이도흔 기자 = 원/달러 환율이 18일 유럽과 일본의 금리 인상에 따른 달러화 약세 영향으로 이틀 연속 하락해 1,330원대로...",
-          "publishedAt": "2026-12-18T07:06:54.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121510420001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.7
-        },
-        {
-          "title": "[외환] 원/달러 환율 6.7원 내린 1,338.1원(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261218123500002",
-          "summary": "(",
-          "publishedAt": "2026-12-18T06:32:51.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218123500002_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.6
-        },
-        {
-          "title": "글로벌 재긴축…미국 이어 유로존·일본도 금리인상",
-          "link": "https://www.yna.co.kr/view/AKR20261218120400009",
-          "summary": "(서울=연합뉴스) 박상돈 기자 = 미국에 이어 유로존과 일본 중앙은행이 기준금리를 잇달아 인상하면서 글로벌 재긴축 시대가 도래했다.",
-          "publishedAt": "2026-12-18T06:27:24.000Z",
-          "image": "https://img.yna.co.kr/photo/reuters/2026/12/17/PRU20261217214001009_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.6
+          "score": 7.4
         },
         {
           "title": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
@@ -77,7 +38,46 @@
           "candidates": [
             "econ"
           ],
-          "score": 5.6
+          "score": 5.5
+        },
+        {
+          "title": "‘세계의 중앙은행’ BIS, 한은 이전 논란에 “개별 지역 논평 않지만···독립성이 통화정책 보호”",
+          "link": "https://www.khan.co.kr/article/202612191521001/",
+          "summary": "한국은행 노동조합 조합원들이 지난 18일 서울 종로구 청와대 사랑채 인근에서 본점 지방 이전 반대 집회를 하고 있다. 권도현 기자‘중앙은행의 중앙은행’이라 불리는 국제결제은행(BIS)이 한국은행 사옥 지방 이전과 관련해 “중앙은행의 독립성은 통화정책을 부당한 영향력으로부터 보호하기 위해 마련된 것”이라고 밝혔다.BIS는 19일 한국은행 본점 지방 이전 논란…",
+          "publishedAt": "2026-12-19T06:21:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 5.4
+        },
+        {
+          "title": "[표] 외국환율고시표",
+          "link": "https://www.mk.co.kr/news/economy/12238746",
+          "summary": "",
+          "publishedAt": "2026-12-20T08:30:52.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01110112000007_L00.jpg",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "이마트24 ‘올라잇택배’ 인기 “고물가 시대, 택배비도 아낀다”",
+          "link": "https://www.khan.co.kr/article/202612201458001/",
+          "summary": "이마트24 제공이마트24는 이달 1일 새롭게 선보인 초저가 택배 서비스 ‘올라잇택배’가 인기를 끌고 있다. 고물가시대 알뜰하게 택배를 이용하려는 소비자들이 늘고 있어서다.20일 이마트24에 따르면 올라잇택배 출시 2주차(8~14일) 이용 건수가 1주차(1~7일)보다 약 38% 증가하고 매출도 약 35% 신장했다.가장 큰 경쟁력은 예측 가능한 초저가 요금에…",
+          "publishedAt": "2026-12-20T05:58:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 4.4
         }
       ]
     },
@@ -105,20 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.9
-        },
-        {
-          "title": "세종시 영평사, 올해 마지막 호국연무사 장병 수계법회 봉행",
-          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125941",
-          "summary": "세종시 영평사가 오늘(19일) 육군훈련소 호국연무사 큰법당에서 올해 마지막 장병 수계법회를 봉행했습니다. 법회에 동참한 천여 명의 훈련장병은 환성스님을 수계법사로 모시고 삼귀의와 오계를 받으며 참된 불자로 거듭날 것을 서원했습니다. 수계법회는 삼귀의와 반야심경 봉독, 청성과 청법가, 청사와 개도와 법문, 참회와 연비의식, 법회 후원금 전달, 사홍서원, 기념…",
-          "publishedAt": "2026-12-19T22:01:23.000Z",
-          "image": "",
-          "sourceName": "BBS 불교방송",
-          "sourceId": "bbs-news",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 4.5
+          "score": 4.7
         },
         {
           "title": "대행 선사 문답 법문, AI 분석하니… 77% ‘주인공’으로 귀결",
@@ -131,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.4
+          "score": 4.2
         },
         {
           "title": "엄두 못 냈던 연구도 도전…AI로 깊어지는 불교학",
@@ -144,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.7
+          "score": 3.5
         },
         {
           "title": "[반야 참회로 여는 수행의 첫걸음] 24. 반야 참회의 효과",
@@ -157,7 +144,20 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.7
+          "score": 3.5
+        },
+        {
+          "title": "[법인 스님의 문자 반야] 69. 일즉일체(一卽一切)",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506988",
+          "summary": "창밖으로 시선을 돌리니 길가에 핀 작은 풀꽃 한 송이가 바람에 흔들리고 있다. 홀로 피어난 여린 생명처럼 보이지만, 그 꽃에는 지난밤 내린 비와 흙의 양분, 햇살과 바람이 지나온 시간이 깃들어 있다. 작은 꽃 한 송이도 수많은 인연이 모여 비로소 피어난 것이다.의상 대사의 〈화엄일승법계도〉에는 화엄사상의 핵심을 담은 게송이 나온다. ‘일중일체다중일 일즉일체…",
+          "publishedAt": "2026-12-18T08:36:11.000Z",
+          "image": "",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3.5
         }
       ]
     },
@@ -172,7 +172,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 146,
+      "poolSize": 147,
       "items": [
         {
           "title": "Philosophers’ Imprint Adopts Ethical Guidelines for Authors and Reviewers",
@@ -185,7 +185,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 6.8
+          "score": 6.6
         },
         {
           "title": "미셸 푸코 입문",
@@ -198,7 +198,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 6.8
+          "score": 6.6
         },
         {
           "title": "칸트: 사고의 혁명",
@@ -211,7 +211,20 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.8
+          "score": 4.6
+        },
+        {
+          "title": "18th Century British Aesthetics",
+          "link": "https://plato.stanford.edu/entries/aesthetics-18th-british/",
+          "summary": "[Revised entry by James Shelley on December 20, 2026. Changes to: Main text, Bibliography] 18th-century British aesthetics addressed itself to a variety of questions: What is taste? What is beauty? Is…",
+          "publishedAt": "2026-12-20T10:33:34.000Z",
+          "image": "",
+          "sourceName": "Stanford Encyclopedia",
+          "sourceId": "stanford-sep",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.5
         },
         {
           "title": "A Tenured Trans Philosopher Resigns",
@@ -225,19 +238,6 @@
             "philosophy"
           ],
           "score": 4.5
-        },
-        {
-          "title": "검증된 고전에 ‘예쁜 옷’만…‘클래식 대전’ 이대로 괜찮나 [.txt]",
-          "link": "https://www.hani.co.kr/arti/culture/book/1292570.html",
-          "summary": "",
-          "publishedAt": null,
-          "image": "",
-          "sourceName": "한겨레 문화",
-          "sourceId": "hani-culture",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 3.5
         }
       ]
     },
@@ -255,32 +255,6 @@
       "poolSize": 185,
       "items": [
         {
-          "title": "'한 발 앞으로'…용산구, 발달장애 청년작가 그림 전시회",
-          "link": "https://www.yna.co.kr/view/AKR20261218109500004",
-          "summary": "(서울=연합뉴스) 정준영 기자 = 서울 용산구(구청장 김경대)는 발달장애인 작가들의 그림 전시회 '한 발 앞으로, 세 번째 이야기'가 용산구장애...",
-          "publishedAt": "2026-12-18T05:34:30.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218109500004_02_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 6.6
-        },
-        {
-          "title": "데이미언 허스트, 이대원 흥행 국립현대미술관…올해 방문객 첫 400만명 돌파",
-          "link": "https://www.khan.co.kr/article/202612171307001/",
-          "summary": "데이미언 허스트 전시 관람 모습. 국립현대미술관 제공국립현대미술관 전시장 내 관람 모습. 국립현대미술관 제공국립현대미술관의 올해 방문객이 개관 이래 처음으로 400만명을 넘어섰다.국립현대미술관은 지난 15일까지 서울·과천·덕수궁·청주 4개 관을 찾은 방문객이 400만7585명으로 집계됐다고 17일 밝혔다. 지난해 연간 방문객 약 346만명보다 16%가···",
-          "publishedAt": "2026-12-17T04:07:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 6.1
-        },
-        {
           "title": "충남역사박물관서 일본 반출 충남 불상 복제본 상설 전시",
           "link": "https://www.yna.co.kr/view/AKR20261219023300063",
           "summary": "(공주=연합뉴스) 정윤덕 기자 = 충남역사문화연구원은 충남역사박물관(공주)에서 일본 소재 충남 반출 불상 복제본을 상설 전시한다고 19일 밝혔다...",
@@ -291,7 +265,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4
+          "score": 3.8
         },
         {
           "title": "부산근현대역사관, 비전문 업체에 전시공간 조성공사 맡겨",
@@ -304,7 +278,33 @@
           "candidates": [
             "art"
           ],
-          "score": 3.7
+          "score": 3.5
+        },
+        {
+          "title": "“100년 뒤에도 한국문학을 대표할 소설”…한강 ‘소년이 온다’ 21세기 최고의 한국소설에",
+          "link": "https://www.khan.co.kr/article/202612201144001/",
+          "summary": "황정은은 5편으로 최다 선정한강·김애란·황정은 작가(왼쪽부터). 경향신문 자료사진한강의 <소년이 온다>가 ‘21세기 최고의 한국소설’로 선정됐다.EBS는 문학평론가, 소설가, 편집자, 출판인 등 현장 전문가 101명의 의견을 바탕으로 ‘21세기 최고의 한국소설 50’을 선정했다. 2001~2025년 국내에서 출간된 한국소설 단행본(장편소설 및 소···",
+          "publishedAt": "2026-12-20T02:44:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 2.9
+        },
+        {
+          "title": "노무현의 ‘김해 화포천 살리기’ 조명···‘노공과 화포천’ 기획전 개막",
+          "link": "https://www.khan.co.kr/article/202612200957001/",
+          "summary": "‘노공과 화포천’ 기획전 포스터. 깨어있는시민 문화체험전시관 제공경남 김해 ‘깨어있는시민 문화체험전시관’은 김해시 진영읍 봉하마을 본관 2층 기획전시실에서 ‘노공과 화포천’ 기획전을 개막했다고 20일 밝혔다.내년 4월4일까지 열리는 이번 전시는 2026년을 마무리하고 정미년 새해를 맞아 마련했다. 이번 전시는 퇴임 후 시민으로 돌아간 노무현 전 대통령과 화…",
+          "publishedAt": "2026-12-20T00:57:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 2.8
         },
         {
           "title": "6층 규모 대전 숙박시설 불…소방 \"1명 심정지·5명 중상\"(종합)",
@@ -317,7 +317,7 @@
           "candidates": [
             "art"
           ],
-          "score": 2.5
+          "score": 2.3
         }
       ]
     }
