@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-21T00:04:46.717Z",
+  "builtAt": "2026-12-21T09:58:55.476Z",
   "cards": [
     {
       "id": "econ",
@@ -12,8 +12,47 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 333,
+      "poolSize": 337,
       "items": [
+        {
+          "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
+          "link": "https://www.yna.co.kr/view/AKR20261221130000002",
+          "summary": "(서울=연합뉴스) 이도흔 기자 = 원/달러 환율이 21일 반도체 수출 호조와 국내 증시 반등에 힘입어 3거래일 연속 하락했다.",
+          "publishedAt": "2026-12-21T07:04:51.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120713090001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "[외환] 원/달러 환율 5.7원 내린 1,332.4원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261221121400002",
+          "summary": "(",
+          "publishedAt": "2026-12-21T06:30:52.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221121400002_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "SC제일銀 “내년 달러당 원화값 1270원…주식·채권 늘리고 현금 줄여라”",
+          "link": "https://www.mk.co.kr/news/economy/12239263",
+          "summary": "반도체 수출 호조에 경상수지 흑자 확대 韓경제 3% 성장 예상 세계 주식 상승세 지속 채권 투자 매력도 커져SC제일은행이 21일 ‘2027년 글로벌 금융시장 전망 및 투자전략 보..",
+          "publishedAt": "2026-12-21T06:14:08.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.713e4b8bbfcd4555ad614e854ca0aae6_R.png",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
         {
           "title": "한은 \"고물가 국면 진입 기로…긴축기조 유지해야\"",
           "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901505",
@@ -25,55 +64,16 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.1
+          "score": 6.9
         },
         {
-          "title": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
-          "link": "https://www.mk.co.kr/news/politics/12238380",
-          "summary": "국제결제은행(BIS)은 19일 연합뉴스에 “중앙은행의 독립성은 통화정책을 부당한 영향력으로부터 보호하기 위해 마련된 것”이라고 밝혔다. 이날 ‘중앙은행의 중앙은행’이라 불리는 BI..",
-          "publishedAt": "2026-12-19T06:46:26.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/19/rcv.YNA.20261217.PYH2026121704720001300_R.jpg",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 5.1
-        },
-        {
-          "title": "‘세계의 중앙은행’ BIS, 한은 이전 논란에 “개별 지역 논평 않지만···독립성이 통화정책 보호”",
-          "link": "https://www.khan.co.kr/article/202612191521001/",
-          "summary": "한국은행 노동조합 조합원들이 지난 18일 서울 종로구 청와대 사랑채 인근에서 본점 지방 이전 반대 집회를 하고 있다. 권도현 기자‘중앙은행의 중앙은행’이라 불리는 국제결제은행(BIS)이 한국은행 사옥 지방 이전과 관련해 “중앙은행의 독립성은 통화정책을 부당한 영향력으로부터 보호하기 위해 마련된 것”이라고 밝혔다.BIS는 19일 한국은행 본점 지방 이전 논란…",
-          "publishedAt": "2026-12-19T06:21:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 5.1
-        },
-        {
-          "title": "LS증권 \"양극재 3사, 추가 금리인상 기조속 이자비용 증가 유의\"",
-          "link": "https://www.yna.co.kr/view/AKR20261221022500008",
-          "summary": "(서울=연합뉴스) 조현영 기자 = LS증권[078020]은 내년에 한국과 미국에서 추가적인 금리 인상이 이뤄질 가능성이 커진 데 따라 국내 양극...",
-          "publishedAt": "2026-12-20T23:48:44.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221022500008_01_i_P2.jpg",
+          "title": "아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약",
+          "link": "https://www.yna.co.kr/view/AKR20261221156000017",
+          "summary": "(서울=연합뉴스) 신선미 기자 = 아리바이오는 중국 푸싱제약과 경구용 알츠하이머병 치료제 후보물질(AR1001)의 글로벌 독점 판권을 확정하는 ...",
+          "publishedAt": "2026-12-21T09:30:21.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221156000017_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 4.5
-        },
-        {
-          "title": "[밤 사이 해외 뉴스 영상] 올해 손실만 450억달러…오픈AI '빨간불'",
-          "link": "https://www.hankyung.com/article/202612211729i",
-          "summary": "",
-          "publishedAt": "2026-12-20T23:14:47.000Z",
-          "image": "",
-          "sourceName": "한국경제",
-          "sourceId": "hankyung-economy",
           "candidates": [
             "econ"
           ],
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 190,
+      "poolSize": 193,
       "items": [
         {
           "title": "대행 선사 문답 법문, AI 분석하니… 77% ‘주인공’으로 귀결",
@@ -105,7 +105,20 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.9
+          "score": 3.7
+        },
+        {
+          "title": "고려대 불자교우회, 창립 20주년 송년법회",
+          "link": "https://www.beopbo.com/news/articleView.html?idxno=339810",
+          "summary": "고려대 불자교우회(회장 이건식)는 12월 19일 서울 흥천사에서 법우 50여 명이 참석한 가운데 창립 20주년 기념 송년법회를 봉행했다.김선우(신문방송학과 84학번) 법우의 사회로 진행된 이날 법회는 이건식 회장의 경과보고와 이기수 전 고려대 총장의 축사, 흥천사 회주 정념 스님의 법문, 장학증서 수여, 흥천사 주지 각밀 스님의 감사 인사 순으로 진행됐다.…",
+          "publishedAt": "2026-12-21T12:44:45.000Z",
+          "image": "",
+          "sourceName": "법보신문",
+          "sourceId": "beopbo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3.1
         },
         {
           "title": "포교사단 대전세종충남지역단 동부총괄팀, 송년법회",
@@ -118,46 +131,20 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.2
+          "score": 3
         },
         {
-          "title": "엄두 못 냈던 연구도 도전…AI로 깊어지는 불교학",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339765",
-          "summary": "6세기 인도에서 첨예하게 대립했던 중관학과 유식학은 어떻게 8세기에 이르러 유가행중관학이라는 접점을 찾을 수 있었을까. 이 200년간의 사상 변화를 추적하는 것은 함형석 전남대 교수의 오랜 숙원이다. 하지만 티베트대장경에 충분히 연구되지 않은 문헌이 방대해 생전에 마치기 어려운 연구라고 여겼다. 인공지능의 등장으로 함 교수는 이 연구에 도전할 가능성을 발견…",
-          "publishedAt": "2026-12-18T10:53:22.000Z",
-          "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 3.2
-        },
-        {
-          "title": "[반야 참회로 여는 수행의 첫걸음] 24. 반야 참회의 효과",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506986",
-          "summary": "마지막으로 반야 참회의 효과를 소개하고자 한다. 지금까지 소개한 이 참회법의 이름을 ‘반야 참회’라고 한 이유는 반야 지혜의 체득을 향해 나아가는 바탕이 될 수 있기 때문이다. 반야(般若)란 공성(空性)을 통달해 일체의 고통과 속박에서 벗어남과 동시에 힘과 자비를 갖춰 어떤 상황에서도 흔들림 없는 보살행을 해나갈 수 있는 지혜를 말한다. 그러므로 반야 지혜…",
-          "publishedAt": "2026-12-18T08:36:27.000Z",
+          "title": "영평사, 육군훈련소 장병 1000여 명 수계법회 봉행",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507024",
+          "summary": "군복을 입은 훈련장병 1000여 명이 자세를 가다듬고 들숨과 날숨에 마음을 모았다. 환성 스님의 안내에 따라 ‘나무아미타불’을 염송하며 번뇌를 내려놓고 자신의 내면을 들여다보는 시간도 가졌다.세종 영평사(주지 환성 스님)는 12월 19일 논산 육군훈련소 호국연무사(주지 혜총 스님) 큰법당에서 올해 마지막 장병 수계법회를 봉행했다.이날 장병 1000여 명은…",
+          "publishedAt": "2026-12-20T11:47:42.000Z",
           "image": "",
           "sourceName": "현대불교",
           "sourceId": "hyunbul",
           "candidates": [
             "buddhism"
           ],
-          "score": 3.2
-        },
-        {
-          "title": "[법인 스님의 문자 반야] 69. 일즉일체(一卽一切)",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506988",
-          "summary": "창밖으로 시선을 돌리니 길가에 핀 작은 풀꽃 한 송이가 바람에 흔들리고 있다. 홀로 피어난 여린 생명처럼 보이지만, 그 꽃에는 지난밤 내린 비와 흙의 양분, 햇살과 바람이 지나온 시간이 깃들어 있다. 작은 꽃 한 송이도 수많은 인연이 모여 비로소 피어난 것이다.의상 대사의 〈화엄일승법계도〉에는 화엄사상의 핵심을 담은 게송이 나온다. ‘일중일체다중일 일즉일체…",
-          "publishedAt": "2026-12-18T08:36:11.000Z",
-          "image": "",
-          "sourceName": "현대불교",
-          "sourceId": "hyunbul",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 3.2
+          "score": 2.5
         }
       ]
     },
@@ -175,6 +162,19 @@
       "poolSize": 147,
       "items": [
         {
+          "title": "내 앞의 낯선 얼굴에서 철학이 시작된다...'레비나스와 철학의 근본 문제' 출간",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=214071",
+          "summary": "[신간_『레비나스와 철학의 근본 문제』]",
+          "publishedAt": "2026-12-21T17:38:02.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 6.2
+        },
+        {
           "title": "Philosophers’ Imprint Adopts Ethical Guidelines for Authors and Reviewers",
           "link": "https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/",
           "summary": "The journal, Philosophers’ Imprint, has made public on its website a set of ethical guidelines for authors and reviewers that, among other things, includes rules […] The post Philosophers’ Imprint Ado…",
@@ -185,7 +185,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 6.3
+          "score": 6.1
         },
         {
           "title": "미셸 푸코 입문",
@@ -198,7 +198,20 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 6.2
+          "score": 6
+        },
+        {
+          "title": "(사)한국법이론실무학회, 원광대학교 법학연구소 주최 2026년도 동계 공동학술대회 성료",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=214065",
+          "summary": "(사)한국법이론실무학회(회장 홍태석)와 원광대학교 법학연구소(법학전문대학원장 윤상민)는 2026년 12월 18일(금) 원광대학교 법학전문대학원에서 ‘변화하는 사회, 변화가 필요한 법률: 이론과 실무를 論(논)하다’를 주제로 동계 공동학술대회를 개최하였다.홍태석 (사)한국법이론실무학회회장은 개회사를 통해 “우리 사회는 디지털 전환과 인공지능의 확산, 주거와…",
+          "publishedAt": "2026-12-21T14:17:56.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.6
         },
         {
           "title": "A Tenured Trans Philosopher Resigns",
@@ -212,32 +225,6 @@
             "philosophy"
           ],
           "score": 4.5
-        },
-        {
-          "title": "18th Century British Aesthetics",
-          "link": "https://plato.stanford.edu/entries/aesthetics-18th-british/",
-          "summary": "[Revised entry by James Shelley on December 20, 2026. Changes to: Main text, Bibliography] 18th-century British aesthetics addressed itself to a variety of questions: What is taste? What is beauty? Is…",
-          "publishedAt": "2026-12-20T10:33:34.000Z",
-          "image": "",
-          "sourceName": "Stanford Encyclopedia",
-          "sourceId": "stanford-sep",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.2
-        },
-        {
-          "title": "칸트: 사고의 혁명",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213998",
-          "summary": "칸트 학술원판 편찬을 이끄는 독일 괴테대학 교수의 칸트 입문서로, 2024년 독일 논픽션상 최종 후보에 올랐고 영문판은 『뉴요커』 올해의 책에 선정됐다. 난해한 인식론 대신 영구평화·계몽·교육 등 정치에서 출발해 도덕, 법, 자연, 형이상학까지 30개 장으로 칸트 사상을 주제별로 풀어낸다. 인간적 일화와 함께 인종차별 같은 어두운 면도 숨기지 않으며, 전쟁…",
-          "publishedAt": "2026-12-18T11:47:24.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.2
         }
       ]
     },
@@ -252,72 +239,72 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 169,
+      "poolSize": 170,
       "items": [
         {
-          "title": "충남역사박물관서 일본 반출 충남 불상 복제본 상설 전시",
-          "link": "https://www.yna.co.kr/view/AKR20261219023300063",
-          "summary": "(공주=연합뉴스) 정윤덕 기자 = 충남역사문화연구원은 충남역사박물관(공주)에서 일본 소재 충남 반출 불상 복제본을 상설 전시한다고 19일 밝혔다...",
-          "publishedAt": "2026-12-18T23:48:41.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/19/AKR20261219023300063_01_i_P2.jpg",
+          "title": "강유정, '400만 돌파' 국립현대미술관 방문…\"더 큰 역할 해주길\"",
+          "link": "https://www.yna.co.kr/view/AKR20261221072600005",
+          "summary": "(서울=연합뉴스) 신창용 기자 = 강유정 문화체육관광부 장관이 21일 국립현대미술관 서울관을 찾아 직원들을 격려하고 전시 관람 여건을 점검했다.",
+          "publishedAt": "2026-12-21T02:33:58.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122108690001300_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 3.5
+          "score": 7.3
         },
         {
-          "title": "부산근현대역사관, 비전문 업체에 전시공간 조성공사 맡겨",
-          "link": "https://www.yna.co.kr/view/AKR20261218157600051",
-          "summary": "(부산=연합뉴스) 민영규 기자 = 부산근현대역사관이 일부 전시 공간 조성 공사를 전문건설업 등록을 하지 않은 업체에 맡긴 사실이 부산시 감사에서...",
-          "publishedAt": "2026-12-18T09:06:10.000Z",
-          "image": "https://img.yna.co.kr/photo/cms/2023/10/11/76/PCM20231011000076051_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 3.2
-        },
-        {
-          "title": "“100년 뒤에도 한국문학을 대표할 소설”…한강 ‘소년이 온다’ 21세기 최고의 한국소설에",
-          "link": "https://www.khan.co.kr/article/202612201144001/",
-          "summary": "황정은은 5편으로 최다 선정한강·김애란·황정은 작가(왼쪽부터). 경향신문 자료사진한강의 <소년이 온다>가 ‘21세기 최고의 한국소설’로 선정됐다.EBS는 문학평론가, 소설가, 편집자, 출판인 등 현장 전문가 101명의 의견을 바탕으로 ‘21세기 최고의 한국소설 50’을 선정했다. 2001~2025년 국내에서 출간된 한국소설 단행본(장편소설 및 소···",
-          "publishedAt": "2026-12-20T02:44:00.000Z",
+          "title": "천으로 지은 아파트를 걷는다?···국립현대미술관에 들어선 서도호 대표작 ‘뉴욕 아파트’",
+          "link": "https://www.khan.co.kr/article/202612211043001/",
+          "summary": "국립현대미술관 서울관 서울박스에 설치된 서도호의 ‘아파트 A, 복도와 계단, 미국 뉴욕 웨스트 22번가 348번지, NY 10011’. 국립현대미술관 제공로스앤젤레스카운티 미술관 소장품높이 14m 대형작 한자리에 첫 설치연결된 복도·계단·방 사이 걸으며 서도호 작가가 살았던 공간 경험국립현대미술관 서울에서 열리고 있는 서도호 개인전 ‘서도호’에 작가의···",
+          "publishedAt": "2026-12-21T01:43:00.000Z",
           "image": "",
           "sourceName": "경향신문",
           "sourceId": "khan-culture",
           "candidates": [
             "art"
           ],
-          "score": 2.6
+          "score": 7.3
         },
         {
-          "title": "노무현의 ‘김해 화포천 살리기’ 조명···‘노공과 화포천’ 기획전 개막",
-          "link": "https://www.khan.co.kr/article/202612200957001/",
-          "summary": "‘노공과 화포천’ 기획전 포스터. 깨어있는시민 문화체험전시관 제공경남 김해 ‘깨어있는시민 문화체험전시관’은 김해시 진영읍 봉하마을 본관 2층 기획전시실에서 ‘노공과 화포천’ 기획전을 개막했다고 20일 밝혔다.내년 4월4일까지 열리는 이번 전시는 2026년을 마무리하고 정미년 새해를 맞아 마련했다. 이번 전시는 퇴임 후 시민으로 돌아간 노무현 전 대통령과 화…",
-          "publishedAt": "2026-12-20T00:57:00.000Z",
+          "title": "레이저 빛줄기를 건드리자 경보음이…당신은 지금 미술관을 연주하고 있다",
+          "link": "https://www.khan.co.kr/article/202612211532011/",
+          "summary": "북서울미술관 ‘사운드는 언제나 살아있다’냉전기 폴란드 전자음악 실험부터 청각장애인 66명의 한숨까지19팀 110여점으로 만나는 사운드아트서울시립 북서울미술관 ‘사운드는 언제나 살아있다’의 ‘다리Ⅱ’(2026). 붉은 레이저 빔이 작은 거울에 반사되어 어두운 공간으로 퍼지고, 관객이 걷거나 뛰고 춤추며 빛을 가로막으면 센서가 이를 감지해 소리를 변화시킨다.…",
+          "publishedAt": "2026-12-21T06:32:01.000Z",
           "image": "",
           "sourceName": "경향신문",
           "sourceId": "khan-culture",
           "candidates": [
             "art"
           ],
-          "score": 2.5
+          "score": 4.4
         },
         {
-          "title": "6층 규모 대전 숙박시설 불…소방 \"1명 심정지·5명 중상\"(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261219027751063",
-          "summary": "(대전=연합뉴스) 정윤덕 기자 = 19일 오전 8시 28분께 대전시 대덕구 중리동의 지하 1층, 지상 6층 규모 숙박시설에서 불이 났다.",
-          "publishedAt": "2026-12-19T01:35:19.000Z",
-          "image": "https://img.yna.co.kr/photo/cms/2026/12/19/04/PCM20261219000004990_P2.jpg",
+          "title": "옛 충남도청사 공짜로 쓴다…대전시, 법안 적극 해석해 '성과'",
+          "link": "https://www.yna.co.kr/view/AKR20261221054200063",
+          "summary": "(대전=연합뉴스) 박주영 기자 = 대전시가 기존 법안을 적극 해석해 옛 충남도청사에 대해 무상 사용 계약을 체결하는 성과를 냈다.",
+          "publishedAt": "2026-12-21T01:29:30.000Z",
+          "image": "https://img.yna.co.kr/photo/cms/2025/06/01/47/PCM20250601000047990_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 2
+          "score": 4.3
+        },
+        {
+          "title": "올해의 출판만화에 '발화'·'여름엔 늘 좋은 일이 생긴다'",
+          "link": "https://www.yna.co.kr/view/AKR20261221137300005",
+          "summary": "(서울=연합뉴스) 고가혜 기자 = 한국만화가협회 부설 만화문화연구소는 '2026 올해의 출판만화' 작가상에 '발화'의 영재영 작가를, 출판상에 ...",
+          "publishedAt": "2026-12-21T07:45:38.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221137300005_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 3
         }
       ]
     }
