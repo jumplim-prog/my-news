@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-20T15:02:06.714Z",
+  "builtAt": "2026-12-21T00:04:46.717Z",
   "cards": [
     {
       "id": "econ",
@@ -12,7 +12,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 331,
+      "poolSize": 333,
       "items": [
         {
           "title": "한은 \"고물가 국면 진입 기로…긴축기조 유지해야\"",
@@ -25,7 +25,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.3
+          "score": 7.1
         },
         {
           "title": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
@@ -38,7 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 5.3
+          "score": 5.1
         },
         {
           "title": "‘세계의 중앙은행’ BIS, 한은 이전 논란에 “개별 지역 논평 않지만···독립성이 통화정책 보호”",
@@ -51,33 +51,33 @@
           "candidates": [
             "econ"
           ],
-          "score": 5.3
+          "score": 5.1
         },
         {
-          "title": "세종 경제단체 \"한국은행 세종 이전 논의 환영…적극 추진 필요\"",
-          "link": "https://www.yna.co.kr/view/AKR20261220045900063",
-          "summary": "(세종=연합뉴스) 양영석 기자 = 한국은행의 세종 이전 가능성을 두고 내부 반발이 격화하는 상황에서 세종지역 경제·사회 단체에서 국가 균형 발전...",
-          "publishedAt": "2026-12-20T08:54:52.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/13/PYH2026101318620001300_P2.jpg",
+          "title": "LS증권 \"양극재 3사, 추가 금리인상 기조속 이자비용 증가 유의\"",
+          "link": "https://www.yna.co.kr/view/AKR20261221022500008",
+          "summary": "(서울=연합뉴스) 조현영 기자 = LS증권[078020]은 내년에 한국과 미국에서 추가적인 금리 인상이 이뤄질 가능성이 커진 데 따라 국내 양극...",
+          "publishedAt": "2026-12-20T23:48:44.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221022500008_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
-          "score": 4.4
+          "score": 4.5
         },
         {
-          "title": "[표] 외국환율고시표",
-          "link": "https://www.mk.co.kr/news/economy/12238746",
+          "title": "[밤 사이 해외 뉴스 영상] 올해 손실만 450억달러…오픈AI '빨간불'",
+          "link": "https://www.hankyung.com/article/202612211729i",
           "summary": "",
-          "publishedAt": "2026-12-20T08:30:52.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01110112000007_L00.jpg",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
+          "publishedAt": "2026-12-20T23:14:47.000Z",
+          "image": "",
+          "sourceName": "한국경제",
+          "sourceId": "hankyung-economy",
           "candidates": [
             "econ"
           ],
-          "score": 4.4
+          "score": 4.5
         }
       ]
     },
@@ -92,21 +92,8 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 201,
+      "poolSize": 190,
       "items": [
-        {
-          "title": "외우던 반야심경, 이제는 이해하자",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=506974",
-          "summary": "600권에 이르는 방대한 〈대반야경〉의 핵심을 260자로 압축한 〈반야심경〉. 우리나라에서 가장 널리 독송되지만 그 안에 담긴 깊은 가르침은 쉽게 손에 쥐기 어렵다. 자현 스님의 〈마음이 흔들릴 때 반야심경 공부〉는 익숙함에 가려 제대로 들여다보지 못했던 〈반야심경〉을 새롭게 읽도록 이끄는 책이다. 짧은 경문 안에 대승불교의 핵심 사상과 삶의 괴로움에서 벗…",
-          "publishedAt": "2026-12-17T20:12:58.000Z",
-          "image": "",
-          "sourceName": "현대불교",
-          "sourceId": "hyunbul",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 4.6
-        },
         {
           "title": "대행 선사 문답 법문, AI 분석하니… 77% ‘주인공’으로 귀결",
           "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507019",
@@ -118,7 +105,20 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4
+          "score": 3.9
+        },
+        {
+          "title": "포교사단 대전세종충남지역단 동부총괄팀, 송년법회",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507030",
+          "summary": "“바로 여러분들이 살아 있는 불교요, 살아 있는 부처님이 아닌가 싶습니다.”한 해 동안 군부대와 교정시설, 지역사회 곳곳에서 부처님의 가르침을 전해 온 포교사들의 활동 보고를 들은 동부총괄팀 지도법사 각원사 주지 대원 스님은 이들의 실천 자체가 법문이라며 포교사들의 노고를 격려했다.조계종 포교사단 대전세종충남지역단 동부총괄팀(팀장 정효숙)은 12월 20일…",
+          "publishedAt": "2026-12-21T08:45:24.000Z",
+          "image": "",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3.2
         },
         {
           "title": "엄두 못 냈던 연구도 도전…AI로 깊어지는 불교학",
@@ -131,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.4
+          "score": 3.2
         },
         {
           "title": "[반야 참회로 여는 수행의 첫걸음] 24. 반야 참회의 효과",
@@ -144,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.4
+          "score": 3.2
         },
         {
           "title": "[법인 스님의 문자 반야] 69. 일즉일체(一卽一切)",
@@ -157,7 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.4
+          "score": 3.2
         }
       ]
     },
@@ -185,7 +185,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 6.5
+          "score": 6.3
         },
         {
           "title": "미셸 푸코 입문",
@@ -198,7 +198,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 6.4
+          "score": 6.2
         },
         {
           "title": "A Tenured Trans Philosopher Resigns",
@@ -224,7 +224,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.4
+          "score": 4.2
         },
         {
           "title": "칸트: 사고의 혁명",
@@ -237,7 +237,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.4
+          "score": 4.2
         }
       ]
     },
@@ -252,7 +252,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 172,
+      "poolSize": 169,
       "items": [
         {
           "title": "충남역사박물관서 일본 반출 충남 불상 복제본 상설 전시",
@@ -265,7 +265,7 @@
           "candidates": [
             "art"
           ],
-          "score": 3.7
+          "score": 3.5
         },
         {
           "title": "부산근현대역사관, 비전문 업체에 전시공간 조성공사 맡겨",
@@ -278,7 +278,7 @@
           "candidates": [
             "art"
           ],
-          "score": 3.4
+          "score": 3.2
         },
         {
           "title": "“100년 뒤에도 한국문학을 대표할 소설”…한강 ‘소년이 온다’ 21세기 최고의 한국소설에",
@@ -291,7 +291,7 @@
           "candidates": [
             "art"
           ],
-          "score": 2.7
+          "score": 2.6
         },
         {
           "title": "노무현의 ‘김해 화포천 살리기’ 조명···‘노공과 화포천’ 기획전 개막",
@@ -304,7 +304,7 @@
           "candidates": [
             "art"
           ],
-          "score": 2.7
+          "score": 2.5
         },
         {
           "title": "6층 규모 대전 숙박시설 불…소방 \"1명 심정지·5명 중상\"(종합)",
@@ -317,7 +317,7 @@
           "candidates": [
             "art"
           ],
-          "score": 2.2
+          "score": 2
         }
       ]
     }
