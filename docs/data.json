@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-22T02:31:29.237Z",
+  "builtAt": "2026-12-22T09:46:08.167Z",
   "cards": [
     {
       "id": "econ",
@@ -12,68 +12,68 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 288,
+      "poolSize": 289,
       "items": [
         {
-          "title": "SC제일銀 “내년 달러당 원화값 1270원…주식·채권 늘리고 현금 줄여라”",
-          "link": "https://www.mk.co.kr/news/economy/12239263",
-          "summary": "반도체 수출 호조에 경상수지 흑자 확대 韓경제 3% 성장 예상 세계 주식 상승세 지속 채권 투자 매력도 커져SC제일은행이 21일 ‘2027년 글로벌 금융시장 전망 및 투자전략 보..",
-          "publishedAt": "2026-12-21T06:14:08.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.713e4b8bbfcd4555ad614e854ca0aae6_R.png",
+          "title": "코스피 약세 속 원/달러 환율 올라…1,330원대 후반",
+          "link": "https://www.yna.co.kr/view/AKR20261222141000002",
+          "summary": "(서울=연합뉴스) 채새롬 기자 = 22일 원/달러 환율이 달러 강세와 국내 증시 하락 등 영향으로 상승했다.",
+          "publishedAt": "2026-12-22T06:49:37.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121510510001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "[외환] 원/달러 환율 6.9원 오른 1,339.3원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261222136500002",
+          "summary": "(",
+          "publishedAt": "2026-12-22T06:34:54.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222136500002_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "KDI \"녹색채권 금리 혜택 2023년 이후 미확인…수요 확대해야\"",
+          "link": "https://www.yna.co.kr/view/AKR20261222092000002",
+          "summary": "(세종=연합뉴스) 안채원 기자 = 친환경 사업에 필요한 자금을 조달하는 녹색채권이 일반채권보다 낮은 금리로 발행되는 이른바 '그리니엄' 효과가 ...",
+          "publishedAt": "2026-12-22T03:00:02.000Z",
+          "image": "https://img.yna.co.kr/photo/cms/2019/11/27/85/PCM20191127000185990_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "내년 공적채권 발행 확대 전망…정부 \"시기·물량 조율\"",
+          "link": "https://www.yna.co.kr/view/AKR20261222169100002",
+          "summary": "(세종=연합뉴스) 안채원 기자 = 정부가 내년 정책자금 수요 증가 등으로 국고채를 제외한 주요 공적채권 발행 규모가 올해보다 늘어날 것으로 전망...",
+          "publishedAt": "2026-12-22T08:50:03.000Z",
+          "image": "https://img.yna.co.kr/photo/cms/2026/09/15/18/PCM20260915000218990_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "[표] 외국환율고시표",
+          "link": "https://www.mk.co.kr/news/economy/12240585",
+          "summary": "",
+          "publishedAt": "2026-12-22T08:39:18.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/23/20261223_01110110000008_L00.jpg",
           "sourceName": "매일경제",
           "sourceId": "mk-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.1
-        },
-        {
-          "title": "산업부, 지역순회 카라반으로 40억달러 외국인 투자수요 발굴",
-          "link": "https://www.yna.co.kr/view/AKR20261222050100003",
-          "summary": "(서울=연합뉴스) 장보인 기자 = 산업통상부는 올해 지역순회형 현장 방문 프로그램인 '외국인 투자유지 현장 카라반'을 통해 총 39억9천만달러의...",
-          "publishedAt": "2026-12-22T02:00:06.000Z",
-          "image": "https://img.yna.co.kr/photo/cms/2026/01/06/17/PCM20260106000117990_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 4.5
-        },
-        {
-          "title": "농축산용 미생물 기업 누적 수출 2천만달러 돌파",
-          "link": "https://www.yna.co.kr/view/AKR20261222051600030",
-          "summary": "(서울=연합뉴스) 한주홍 기자 = 농림축산식품부는 농축산용 미생물 기업의 2017∼2026년 누적 수출액이 2천217만 달러(약 295억원)로 ...",
-          "publishedAt": "2026-12-22T02:00:03.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222051600030_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 4.5
-        },
-        {
-          "title": "[2027 경제정책] 산업별 탈탄소 가속…'녹색국채' 세부계획 마련",
-          "link": "https://www.yna.co.kr/view/AKR20261221165200530",
-          "summary": "(서울=연합뉴스) 한혜원 기자 = 정부는 내년 '한국형 녹색대전환(K-GX)'에 박차를 가한다는 계획이다.",
-          "publishedAt": "2026-12-22T01:34:34.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/07/PYH2026100723650001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 4.5
-        },
-        {
-          "title": "[2027 경제정책] 반도체 내년에도 호황…고금리는 내수 복병",
-          "link": "https://www.yna.co.kr/view/AKR20261221134000002",
-          "summary": "(세종=연합뉴스) 안채원 기자 = 정부는 인공지능(AI) 투자 확대에 힘입어 내년에도 글로벌 반도체 업황이 견조한 흐름을 이어갈 것으로 전망했다...",
-          "publishedAt": "2026-12-22T01:29:57.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122103630001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
@@ -92,20 +92,20 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 165,
+      "poolSize": 184,
       "items": [
         {
-          "title": "대구 반야사, 동지 맞아 지역 소외계층에 자비나눔",
-          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126408",
-          "summary": "대구 도덕산 반야사가 동지를 맞아 이웃을 위한 자비나눔을 실천했습니다.반야사는 오늘(22일) 경내 대웅전 앞에서 대구 북구 무태조야동 행정복지센터에 후원금 100만 원과 백미 10kg 54포, 라면 33박스를 전달했습니다.이번 후원금과 물품은 연말을 맞아 반야사 신도들이 십시일반 정성을 모아 마련됐으며, 지역의 저소득청과 소외계층 청소년들의 학비로 지원될…",
-          "publishedAt": "2026-12-22T10:54:33.000Z",
+          "title": "목포 반야사 진각 스님, 국민훈장 석류장 수훈",
+          "link": "https://www.beopbo.com/news/articleView.html?idxno=339830",
+          "summary": "목포 반야사 주지 진각 스님이 평화통일 기반 조성과 국가·사회 발전에 기여한 공로로 국민훈장 석류장을 수훈했다.진각 스님은 12월 17일 서울 백범김구기념관에서 열린 정부포상식에서 국민훈장 석류장을 받았다. 스님은 민주평화통일자문회의 상임위원으로 활동하며 국민적 통일 공감대 확산과 지역사회 화합에 기여한 공로를 인정받았다.진각 스님은 현재 민주평화통일자문회…",
+          "publishedAt": "2026-12-22T12:11:29.000Z",
           "image": "",
-          "sourceName": "BBS 불교방송",
-          "sourceId": "bbs-news",
+          "sourceName": "법보신문",
+          "sourceId": "beopbo",
           "candidates": [
             "buddhism"
           ],
-          "score": 4.7
+          "score": 4.6
         },
         {
           "title": "대행 선사 문답 법문, AI 분석하니… 77% ‘주인공’으로 귀결",
@@ -118,7 +118,20 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.3
+          "score": 3.2
+        },
+        {
+          "title": "봉은사 동지법회…“팥 죽 한 그릇으로 행복 피어나길”",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507057",
+          "summary": "“행복 담은 팥 죽 드시고 모두 행복하세요.”서울 봉은사(주지 석산 스님)가 동지를 맞아 올 한 해를 돌아보고 새해의 소원성취를 발원하는 자리를 마련했다.봉은사는 12월 22일 법왕루에서 ‘동지 21일 기도 회향 및 동지 법회’를 봉행했다.법문에 나선 석산 스님은 일상에서 마주한 어려움을 대하는 마음 가짐으로 용서와 감사를 강조했다.스님은 “마음에 어려움이…",
+          "publishedAt": "2026-12-22T15:39:54.000Z",
+          "image": "",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3.1
         },
         {
           "title": "고려대 불자교우회, 창립 20주년 송년법회",
@@ -131,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.7
+          "score": 2.6
         },
         {
           "title": "포교사단 대전세종충남지역단 동부총괄팀, 송년법회",
@@ -144,20 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.6
-        },
-        {
-          "title": "영평사, 육군훈련소 장병 1000여 명 수계법회 봉행",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507024",
-          "summary": "군복을 입은 훈련장병 1000여 명이 자세를 가다듬고 들숨과 날숨에 마음을 모았다. 환성 스님의 안내에 따라 ‘나무아미타불’을 염송하며 번뇌를 내려놓고 자신의 내면을 들여다보는 시간도 가졌다.세종 영평사(주지 환성 스님)는 12월 19일 논산 육군훈련소 호국연무사(주지 혜총 스님) 큰법당에서 올해 마지막 장병 수계법회를 봉행했다.이날 장병 1000여 명은…",
-          "publishedAt": "2026-12-20T11:47:42.000Z",
-          "image": "",
-          "sourceName": "현대불교",
-          "sourceId": "hyunbul",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.2
+          "score": 2.5
         }
       ]
     },
@@ -198,7 +198,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.8
+          "score": 5.7
         },
         {
           "title": "Stanley on Philosophy Today",
@@ -211,7 +211,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.7
+          "score": 5.5
         },
         {
           "title": "The philosophy of Virginia Woolf’s ‘To the Lighthouse’",
@@ -225,7 +225,7 @@
             "philosophy",
             "art"
           ],
-          "score": 4.2
+          "score": 4.1
         },
         {
           "title": "(사)한국법이론실무학회, 원광대학교 법학연구소 주최 2026년도 동계 공동학술대회 성료",
@@ -238,7 +238,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.2
+          "score": 4.1
         }
       ]
     },
@@ -253,8 +253,34 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 173,
+      "poolSize": 175,
       "items": [
+        {
+          "title": "조각작품에 크리스마스 장식까지…서울주문화센터 야외경관 전시",
+          "link": "https://www.yna.co.kr/view/AKR20261222134200057",
+          "summary": "(울산=연합뉴스) 장영은 기자 = 울산 울주문화재단은 서(西)울주문화센터 주관으로 연말을 맞아 크리스마스 분위기를 더한 '야외 경관 전시'를 겨...",
+          "publishedAt": "2026-12-22T06:56:28.000Z",
+          "image": "https://img.yna.co.kr/photo/cms/2025/05/27/95/PCM20250527000095990_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "거제시 옥포동에 내년 '경남도립미술관 남부전시관' 개관",
+          "link": "https://www.yna.co.kr/view/AKR20261222035300052",
+          "summary": "(거제=연합뉴스) 이정훈 기자 = 경남 거제시에 복합문화예술 공간을 갖춘 경남도립미술관 남부전시관이 2027년 문을 연다.",
+          "publishedAt": "2026-12-22T05:05:00.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222035300052_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 7.4
+        },
         {
           "title": "천으로 지은 아파트를 걷는다?···국립현대미술관에 들어선 서도호 대표작 ‘뉴욕 아파트’",
           "link": "https://www.khan.co.kr/article/202612211043001/",
@@ -266,7 +292,7 @@
           "candidates": [
             "art"
           ],
-          "score": 7
+          "score": 6.8
         },
         {
           "title": "듣고, 들리고, 생각하고…소리가 주인공인 전시 ‘사운드는 언제나 살아있다’",
@@ -279,46 +305,20 @@
           "candidates": [
             "art"
           ],
-          "score": 5.7
+          "score": 5.5
         },
         {
-          "title": "한성백제박물관 상설전시실 전면 개편…서울 2천년 역사 한눈에",
-          "link": "https://www.yna.co.kr/view/AKR20261222084700004",
-          "summary": "(서울=연합뉴스) 김준태 기자 = 서울시 한성백제박물관은 2012년 개관 이후 14년 만에 상설전시실을 전면 개편해 22일 공개했다.",
-          "publishedAt": "2026-12-22T02:19:56.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222084700004_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.5
-        },
-        {
-          "title": "화가 이미영, 뉴욕 개인전 '홀로움'…AI시대에 묻는 '느린 회화'",
-          "link": "https://www.yna.co.kr/view/AKR20261221171800072",
-          "summary": "(뉴욕=연합뉴스) 김연숙 특파원 = 화가 이미영이 오는 23∼29일(현지시간) 미국 뉴욕 코스모스 갤러리에서 개인전 '홀로움'을 연다.",
-          "publishedAt": "2026-12-21T14:57:58.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221171800072_02_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.3
-        },
-        {
-          "title": "레이저 빛줄기를 건드리자 경보음이…당신은 지금 미술관을 연주하고 있다",
-          "link": "https://www.khan.co.kr/article/202612211532011/",
-          "summary": "북서울미술관 ‘사운드는 언제나 살아있다’냉전기 폴란드 전자음악 실험부터 청각장애인 66명의 한숨까지19팀 110여점으로 만나는 사운드아트서울시립 북서울미술관 ‘사운드는 언제나 살아있다’의 ‘다리Ⅱ’(2026). 붉은 레이저 빔이 작은 거울에 반사되어 어두운 공간으로 퍼지고, 관객이 걷거나 뛰고 춤추며 빛을 가로막으면 센서가 이를 감지해 소리를 변화시킨다.…",
-          "publishedAt": "2026-12-21T06:32:01.000Z",
+          "title": "“무당 되기 싫어 뭍으로 도망쳤다”…어르신 50명의 삶, 청년 작가 50명의 문장이 되다",
+          "link": "https://www.khan.co.kr/article/202612221554001/",
+          "summary": "‘삶을 건네는 회고록’ 50책. 작가회의 제공청년 작가들이 지역 어르신들을 만나 그들의 삶을 기록하는 작업이 50권의 ‘회고록’으로 완성됐다.22일 한국작가회의에 따르면 어르신이 자신의 삶을 말하고 이를 청년 작가가 글로 풀어낸 ‘삶을 건네는 회고록’ 사업이 50권의 책을 출간하며 마무리됐다.회고록 사업은 발화자로 참여한 어르신의 생생한 삶의 기억을 청년…",
+          "publishedAt": "2026-12-22T06:54:00.000Z",
           "image": "",
           "sourceName": "경향신문",
           "sourceId": "khan-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.1
+          "score": 4.4
         }
       ]
     }
