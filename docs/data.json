@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-21T09:58:55.476Z",
+  "builtAt": "2026-12-22T02:31:29.237Z",
   "cards": [
     {
       "id": "econ",
@@ -12,34 +12,8 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 337,
+      "poolSize": 288,
       "items": [
-        {
-          "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
-          "link": "https://www.yna.co.kr/view/AKR20261221130000002",
-          "summary": "(서울=연합뉴스) 이도흔 기자 = 원/달러 환율이 21일 반도체 수출 호조와 국내 증시 반등에 힘입어 3거래일 연속 하락했다.",
-          "publishedAt": "2026-12-21T07:04:51.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120713090001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.4
-        },
-        {
-          "title": "[외환] 원/달러 환율 5.7원 내린 1,332.4원(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261221121400002",
-          "summary": "(",
-          "publishedAt": "2026-12-21T06:30:52.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221121400002_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.4
-        },
         {
           "title": "SC제일銀 “내년 달러당 원화값 1270원…주식·채권 늘리고 현금 줄여라”",
           "link": "https://www.mk.co.kr/news/economy/12239263",
@@ -51,27 +25,53 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
-          "title": "한은 \"고물가 국면 진입 기로…긴축기조 유지해야\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901505",
-          "summary": "▲ 한국은행현재 국내 물가 흐름이 물가안정 국면과 고물가 국면의 경계에 놓여 있어 긴축적인 통화정책 기조를 유지할 필요가 있다는 한국…",
-          "publishedAt": "2026-12-20T04:06:00.000Z",
-          "image": "https://img.sbs.co.kr/newimg/news/20260930/202227309_1280.jpg",
-          "sourceName": "SBS",
-          "sourceId": "sbs-economy",
+          "title": "산업부, 지역순회 카라반으로 40억달러 외국인 투자수요 발굴",
+          "link": "https://www.yna.co.kr/view/AKR20261222050100003",
+          "summary": "(서울=연합뉴스) 장보인 기자 = 산업통상부는 올해 지역순회형 현장 방문 프로그램인 '외국인 투자유지 현장 카라반'을 통해 총 39억9천만달러의...",
+          "publishedAt": "2026-12-22T02:00:06.000Z",
+          "image": "https://img.yna.co.kr/photo/cms/2026/01/06/17/PCM20260106000117990_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
-          "score": 6.9
+          "score": 4.5
         },
         {
-          "title": "아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약",
-          "link": "https://www.yna.co.kr/view/AKR20261221156000017",
-          "summary": "(서울=연합뉴스) 신선미 기자 = 아리바이오는 중국 푸싱제약과 경구용 알츠하이머병 치료제 후보물질(AR1001)의 글로벌 독점 판권을 확정하는 ...",
-          "publishedAt": "2026-12-21T09:30:21.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221156000017_01_i_P2.jpg",
+          "title": "농축산용 미생물 기업 누적 수출 2천만달러 돌파",
+          "link": "https://www.yna.co.kr/view/AKR20261222051600030",
+          "summary": "(서울=연합뉴스) 한주홍 기자 = 농림축산식품부는 농축산용 미생물 기업의 2017∼2026년 누적 수출액이 2천217만 달러(약 295억원)로 ...",
+          "publishedAt": "2026-12-22T02:00:03.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222051600030_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "[2027 경제정책] 산업별 탈탄소 가속…'녹색국채' 세부계획 마련",
+          "link": "https://www.yna.co.kr/view/AKR20261221165200530",
+          "summary": "(서울=연합뉴스) 한혜원 기자 = 정부는 내년 '한국형 녹색대전환(K-GX)'에 박차를 가한다는 계획이다.",
+          "publishedAt": "2026-12-22T01:34:34.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/07/PYH2026100723650001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "[2027 경제정책] 반도체 내년에도 호황…고금리는 내수 복병",
+          "link": "https://www.yna.co.kr/view/AKR20261221134000002",
+          "summary": "(세종=연합뉴스) 안채원 기자 = 정부는 인공지능(AI) 투자 확대에 힘입어 내년에도 글로벌 반도체 업황이 견조한 흐름을 이어갈 것으로 전망했다...",
+          "publishedAt": "2026-12-22T01:29:57.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122103630001300_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-economy",
           "candidates": [
@@ -92,8 +92,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 193,
+      "poolSize": 165,
       "items": [
+        {
+          "title": "대구 반야사, 동지 맞아 지역 소외계층에 자비나눔",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126408",
+          "summary": "대구 도덕산 반야사가 동지를 맞아 이웃을 위한 자비나눔을 실천했습니다.반야사는 오늘(22일) 경내 대웅전 앞에서 대구 북구 무태조야동 행정복지센터에 후원금 100만 원과 백미 10kg 54포, 라면 33박스를 전달했습니다.이번 후원금과 물품은 연말을 맞아 반야사 신도들이 십시일반 정성을 모아 마련됐으며, 지역의 저소득청과 소외계층 청소년들의 학비로 지원될…",
+          "publishedAt": "2026-12-22T10:54:33.000Z",
+          "image": "",
+          "sourceName": "BBS 불교방송",
+          "sourceId": "bbs-news",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 4.7
+        },
         {
           "title": "대행 선사 문답 법문, AI 분석하니… 77% ‘주인공’으로 귀결",
           "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507019",
@@ -105,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.7
+          "score": 3.3
         },
         {
           "title": "고려대 불자교우회, 창립 20주년 송년법회",
@@ -118,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.1
+          "score": 2.7
         },
         {
           "title": "포교사단 대전세종충남지역단 동부총괄팀, 송년법회",
@@ -131,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3
+          "score": 2.6
         },
         {
           "title": "영평사, 육군훈련소 장병 1000여 명 수계법회 봉행",
@@ -144,7 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.5
+          "score": 2.2
         }
       ]
     },
@@ -162,19 +175,6 @@
       "poolSize": 147,
       "items": [
         {
-          "title": "내 앞의 낯선 얼굴에서 철학이 시작된다...'레비나스와 철학의 근본 문제' 출간",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=214071",
-          "summary": "[신간_『레비나스와 철학의 근본 문제』]",
-          "publishedAt": "2026-12-21T17:38:02.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 6.2
-        },
-        {
           "title": "Philosophers’ Imprint Adopts Ethical Guidelines for Authors and Reviewers",
           "link": "https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/",
           "summary": "The journal, Philosophers’ Imprint, has made public on its website a set of ethical guidelines for authors and reviewers that, among other things, includes rules […] The post Philosophers’ Imprint Ado…",
@@ -185,20 +185,47 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 6.1
+          "score": 6
         },
         {
-          "title": "미셸 푸코 입문",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=213997",
-          "summary": "푸코 탄생 100주년을 맞아 정치철학자이자 푸코 번역자인 저자가 푸코 사유 전반을 여덟 차례의 강의 형식으로 안내한다. 지식, 권력, 자기와의 관계를 하나로 잇는 '푸코의 삼각형'을 제시하고, 초기·중기·후기 푸코를 단절이 아닌 연속성 속에서 읽는다. 판옵티콘, 담론, 생명권력, 주체 등 핵심 개념을 열한 가지 주제로 정리하며 푸코 철학을 '현행성의 철학'…",
-          "publishedAt": "2026-12-18T11:47:24.000Z",
+          "title": "내 앞의 낯선 얼굴에서 철학이 시작된다...'레비나스와 철학의 근본 문제' 출간",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=214071",
+          "summary": "[신간_『레비나스와 철학의 근본 문제』]",
+          "publishedAt": "2026-12-21T17:38:02.000Z",
           "image": "",
           "sourceName": "교수신문",
           "sourceId": "kyosu",
           "candidates": [
             "philosophy"
           ],
-          "score": 6
+          "score": 5.8
+        },
+        {
+          "title": "Stanley on Philosophy Today",
+          "link": "https://dailynous.com/2026/12/21/stanley-on-philosophy-today/",
+          "summary": "Jason Stanley (Toronto), interviewed by Clifford Sosis (Coastal Carolina) at What Is It Like to Be a Philosopher? , discusses his life, his education, his […] The post Stanley on Philosophy Today appe…",
+          "publishedAt": "2026-12-21T11:30:00.000Z",
+          "image": "https://dailynous.com/wp-content/uploads/2026/12/stanley-AI-analytic-philosophers.png",
+          "sourceName": "Daily Nous",
+          "sourceId": "dailynous",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 5.7
+        },
+        {
+          "title": "The philosophy of Virginia Woolf’s ‘To the Lighthouse’",
+          "link": "https://3quarksdaily.com/3quarksdaily/2026/12/the-philosophy-of-virginia-woolfs-to-the-lighthouse-3.html",
+          "summary": "",
+          "publishedAt": "2026-12-21T14:20:50.000Z",
+          "image": "",
+          "sourceName": "3 Quarks Daily",
+          "sourceId": "3quarks",
+          "candidates": [
+            "philosophy",
+            "art"
+          ],
+          "score": 4.2
         },
         {
           "title": "(사)한국법이론실무학회, 원광대학교 법학연구소 주최 2026년도 동계 공동학술대회 성료",
@@ -211,20 +238,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.6
-        },
-        {
-          "title": "A Tenured Trans Philosopher Resigns",
-          "link": "https://dailynous.com/2026/12/11/a-tenured-trans-philosopher-resigns/",
-          "summary": "Gwendolyn Marshall yesterday submitted her letter of resignation from her position as associate professor of philosophy (with tenure) at Florida International University. Marshall specializes in […] T…",
-          "publishedAt": "2026-12-11T22:41:53.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/12/florida-flag-anti-trans-1024x683.png",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.5
+          "score": 4.2
         }
       ]
     },
@@ -239,21 +253,8 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 170,
+      "poolSize": 173,
       "items": [
-        {
-          "title": "강유정, '400만 돌파' 국립현대미술관 방문…\"더 큰 역할 해주길\"",
-          "link": "https://www.yna.co.kr/view/AKR20261221072600005",
-          "summary": "(서울=연합뉴스) 신창용 기자 = 강유정 문화체육관광부 장관이 21일 국립현대미술관 서울관을 찾아 직원들을 격려하고 전시 관람 여건을 점검했다.",
-          "publishedAt": "2026-12-21T02:33:58.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122108690001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 7.3
-        },
         {
           "title": "천으로 지은 아파트를 걷는다?···국립현대미술관에 들어선 서도호 대표작 ‘뉴욕 아파트’",
           "link": "https://www.khan.co.kr/article/202612211043001/",
@@ -265,7 +266,46 @@
           "candidates": [
             "art"
           ],
-          "score": 7.3
+          "score": 7
+        },
+        {
+          "title": "듣고, 들리고, 생각하고…소리가 주인공인 전시 ‘사운드는 언제나 살아있다’",
+          "link": "https://www.khan.co.kr/article/202612211953015/",
+          "summary": "서울시립 북서울미술관 ‘사운드는 언제나 살아있다’의 ‘다리Ⅱ’(2026). 붉은 레이저 빔이 작은 거울에 반사되어 어두운 공간으로 퍼지고, 관객이 걷거나 뛰고 춤추며 빛을 가로막으면 센서가 이를 감지해 소리를 변화시킨다. 북서울미술관 제공캄캄한 전시장에 붉은 빛줄기가 부챗살처럼 펼쳐진다. 몸을 비틀어 레이저 사이를 빠져나가는 첩보영화의 한 장면이 떠오른다.…",
+          "publishedAt": "2026-12-21T10:53:01.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 5.7
+        },
+        {
+          "title": "한성백제박물관 상설전시실 전면 개편…서울 2천년 역사 한눈에",
+          "link": "https://www.yna.co.kr/view/AKR20261222084700004",
+          "summary": "(서울=연합뉴스) 김준태 기자 = 서울시 한성백제박물관은 2012년 개관 이후 14년 만에 상설전시실을 전면 개편해 22일 공개했다.",
+          "publishedAt": "2026-12-22T02:19:56.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222084700004_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "화가 이미영, 뉴욕 개인전 '홀로움'…AI시대에 묻는 '느린 회화'",
+          "link": "https://www.yna.co.kr/view/AKR20261221171800072",
+          "summary": "(뉴욕=연합뉴스) 김연숙 특파원 = 화가 이미영이 오는 23∼29일(현지시간) 미국 뉴욕 코스모스 갤러리에서 개인전 '홀로움'을 연다.",
+          "publishedAt": "2026-12-21T14:57:58.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221171800072_02_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.3
         },
         {
           "title": "레이저 빛줄기를 건드리자 경보음이…당신은 지금 미술관을 연주하고 있다",
@@ -278,33 +318,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.4
-        },
-        {
-          "title": "옛 충남도청사 공짜로 쓴다…대전시, 법안 적극 해석해 '성과'",
-          "link": "https://www.yna.co.kr/view/AKR20261221054200063",
-          "summary": "(대전=연합뉴스) 박주영 기자 = 대전시가 기존 법안을 적극 해석해 옛 충남도청사에 대해 무상 사용 계약을 체결하는 성과를 냈다.",
-          "publishedAt": "2026-12-21T01:29:30.000Z",
-          "image": "https://img.yna.co.kr/photo/cms/2025/06/01/47/PCM20250601000047990_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.3
-        },
-        {
-          "title": "올해의 출판만화에 '발화'·'여름엔 늘 좋은 일이 생긴다'",
-          "link": "https://www.yna.co.kr/view/AKR20261221137300005",
-          "summary": "(서울=연합뉴스) 고가혜 기자 = 한국만화가협회 부설 만화문화연구소는 '2026 올해의 출판만화' 작가상에 '발화'의 영재영 작가를, 출판상에 ...",
-          "publishedAt": "2026-12-21T07:45:38.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221137300005_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 3
+          "score": 4.1
         }
       ]
     }
