@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-22T09:46:08.167Z",
+  "builtAt": "2026-12-23T00:57:15.762Z",
   "cards": [
     {
       "id": "econ",
@@ -15,6 +15,32 @@
       "poolSize": 289,
       "items": [
         {
+          "title": "국민소득 5만달러 시대 열리나…환율 1388.7원 밑돌면 돌파",
+          "link": "https://www.mk.co.kr/news/economy/12240877",
+          "summary": "올해 사상 첫 4만4619달러 기록 성장 과실 편중에 K자 양극화 우려도한국의 1인당 국내총생산(GDP)이 올해 사상 처음 4만달러를 넘어선 데 이어 내년에는 5만달러를 돌파할 가..",
+          "publishedAt": "2026-12-22T21:52:25.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/23/rcv.YNA.20261215.PYH2026121512620001300_R.jpg",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "내년 1인당 GDP 5만달러 보인다…환율 1,388.7원 밑돌면 달성",
+          "link": "https://www.yna.co.kr/view/AKR20261222163900002",
+          "summary": "(세종·서울=연합뉴스) 이대희 한지훈 기자 = 한국의 1인당 국내총생산(GDP)이 올해 처음 4만달러를 돌파하고 내년에는 5만달러 시대를 열 가...",
+          "publishedAt": "2026-12-22T20:15:25.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2025/02/02/PYH2025020204120001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
           "title": "코스피 약세 속 원/달러 환율 올라…1,330원대 후반",
           "link": "https://www.yna.co.kr/view/AKR20261222141000002",
           "summary": "(서울=연합뉴스) 채새롬 기자 = 22일 원/달러 환율이 달러 강세와 국내 증시 하락 등 영향으로 상승했다.",
@@ -25,7 +51,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
           "title": "[외환] 원/달러 환율 6.9원 오른 1,339.3원(15:30 기준가)",
@@ -38,46 +64,20 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
-          "title": "KDI \"녹색채권 금리 혜택 2023년 이후 미확인…수요 확대해야\"",
-          "link": "https://www.yna.co.kr/view/AKR20261222092000002",
-          "summary": "(세종=연합뉴스) 안채원 기자 = 친환경 사업에 필요한 자금을 조달하는 녹색채권이 일반채권보다 낮은 금리로 발행되는 이른바 '그리니엄' 효과가 ...",
-          "publishedAt": "2026-12-22T03:00:02.000Z",
-          "image": "https://img.yna.co.kr/photo/cms/2019/11/27/85/PCM20191127000185990_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
+          "title": "서민 저금리 대출 확대…임대주택 문턱도 낮춘다",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905646",
+          "summary": "정부가 내년도 경제 정책의 큰 방향을 제시하면서 내년 경제 성장률을 올해 예상치보다 0.1%p 높은 3.9%로 전망했습니다. 반도체 덕분에 성장률은 좋을 것으로 예상되지만, 높은 금리 때문에 서민들의 삶이 팍팍해질 수 있다는 진단에 저금리 대출을 늘리고 임대주택 입주 문턱도 낮추기로 했습니다.민경호 기자입니다.",
+          "publishedAt": "2026-12-22T21:23:00.000Z",
+          "image": "https://img.sbs.co.kr/newimg/news/20261223/202252622_1280.jpg",
+          "sourceName": "SBS",
+          "sourceId": "sbs-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.4
-        },
-        {
-          "title": "내년 공적채권 발행 확대 전망…정부 \"시기·물량 조율\"",
-          "link": "https://www.yna.co.kr/view/AKR20261222169100002",
-          "summary": "(세종=연합뉴스) 안채원 기자 = 정부가 내년 정책자금 수요 증가 등으로 국고채를 제외한 주요 공적채권 발행 규모가 올해보다 늘어날 것으로 전망...",
-          "publishedAt": "2026-12-22T08:50:03.000Z",
-          "image": "https://img.yna.co.kr/photo/cms/2026/09/15/18/PCM20260915000218990_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 4.5
-        },
-        {
-          "title": "[표] 외국환율고시표",
-          "link": "https://www.mk.co.kr/news/economy/12240585",
-          "summary": "",
-          "publishedAt": "2026-12-22T08:39:18.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/23/20261223_01110110000008_L00.jpg",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 4.5
+          "score": 4.4
         }
       ]
     },
@@ -92,8 +92,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 184,
+      "poolSize": 180,
       "items": [
+        {
+          "title": "동국대 불교대학, 첫 월례 발표회...'반야심경' 한글화 검토",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126059",
+          "summary": "동국대 불교대학이 불교학과 분야 연구자 간의 학술 교류를 확대하기 위해 매월 한 차례 진행하는 월례 발표회를 신설했습니다.첫 발표에서는 조계종이 제정하고 보급한 '한글 표준 반야심경'을 학술적으로 검토했습니다.박민진 기자입니다. 종립대학 동국대의 불교학 연구를 이끌어 온 불교대학.동국대 불교대학이 연구자 간 학술 교류의 폭을 넓힐 월례 발표회를 신설했습니다…",
+          "publishedAt": "2026-12-23T07:00:00.000Z",
+          "image": "",
+          "sourceName": "BBS 불교방송",
+          "sourceId": "bbs-news",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 4.6
+        },
         {
           "title": "목포 반야사 진각 스님, 국민훈장 석류장 수훈",
           "link": "https://www.beopbo.com/news/articleView.html?idxno=339830",
@@ -105,20 +118,20 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.6
+          "score": 4.2
         },
         {
-          "title": "대행 선사 문답 법문, AI 분석하니… 77% ‘주인공’으로 귀결",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507019",
-          "summary": "인공지능(AI)을 활용해 대행 선사의 법형제법회 문답 239건을 분석한 결과, 184건(77%)의 답변이 직·간접적으로 주인공(主人空)에 귀결된 것으로 나타났다. 대행 선사가 병고와 가족 문제, 수행 등에 대한 대중의 물음에 질문자의 근기와 처지에 따라 달리 답하면서도 주인공을 믿고 관(觀)하며 맡기는 수행으로 이끌었다는 것이다.한마음선원 부설 대행선연구원…",
-          "publishedAt": "2026-12-19T17:17:13.000Z",
+          "title": "12/23 (수) BBS TV 뉴스 전체 영상",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126593",
+          "summary": "R1. “새해에는모두행복하길”...전국사찰동지팥죽나눔R2. 가장긴밤,따뜻한자비...봉은사,나눔으로한파녹여ST1. 고창선운사도솔암,동지팥죽천인분나눔ST2. 산청왕복사, 20년째이어온자비나눔R3. [기획③]보리가람서맺은불연…아프리카전법의길을묻다ST3. 대학생우수불자에게장학금...진우스님“마음건강세상평화로”R4. 동국대불교대학,첫월례발표회...'반야심경'한글화검…",
+          "publishedAt": "2026-12-23T07:00:00.000Z",
           "image": "",
-          "sourceName": "현대불교",
-          "sourceId": "hyunbul",
+          "sourceName": "BBS 불교방송",
+          "sourceId": "bbs-news",
           "candidates": [
             "buddhism"
           ],
-          "score": 3.2
+          "score": 3.1
         },
         {
           "title": "봉은사 동지법회…“팥 죽 한 그릇으로 행복 피어나길”",
@@ -131,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.1
+          "score": 2.8
         },
         {
           "title": "고려대 불자교우회, 창립 20주년 송년법회",
@@ -144,20 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.6
-        },
-        {
-          "title": "포교사단 대전세종충남지역단 동부총괄팀, 송년법회",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507030",
-          "summary": "“바로 여러분들이 살아 있는 불교요, 살아 있는 부처님이 아닌가 싶습니다.”한 해 동안 군부대와 교정시설, 지역사회 곳곳에서 부처님의 가르침을 전해 온 포교사들의 활동 보고를 들은 동부총괄팀 지도법사 각원사 주지 대원 스님은 이들의 실천 자체가 법문이라며 포교사들의 노고를 격려했다.조계종 포교사단 대전세종충남지역단 동부총괄팀(팀장 정효숙)은 12월 20일…",
-          "publishedAt": "2026-12-21T08:45:24.000Z",
-          "image": "",
-          "sourceName": "현대불교",
-          "sourceId": "hyunbul",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.5
+          "score": 2.2
         }
       ]
     },
@@ -198,7 +198,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.7
+          "score": 5.3
         },
         {
           "title": "Stanley on Philosophy Today",
@@ -211,34 +211,33 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.5
+          "score": 5.2
         },
         {
-          "title": "The philosophy of Virginia Woolf’s ‘To the Lighthouse’",
-          "link": "https://3quarksdaily.com/3quarksdaily/2026/12/the-philosophy-of-virginia-woolfs-to-the-lighthouse-3.html",
-          "summary": "",
-          "publishedAt": "2026-12-21T14:20:50.000Z",
-          "image": "",
-          "sourceName": "3 Quarks Daily",
-          "sourceId": "3quarks",
-          "candidates": [
-            "philosophy",
-            "art"
-          ],
-          "score": 4.1
-        },
-        {
-          "title": "(사)한국법이론실무학회, 원광대학교 법학연구소 주최 2026년도 동계 공동학술대회 성료",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=214065",
-          "summary": "(사)한국법이론실무학회(회장 홍태석)와 원광대학교 법학연구소(법학전문대학원장 윤상민)는 2026년 12월 18일(금) 원광대학교 법학전문대학원에서 ‘변화하는 사회, 변화가 필요한 법률: 이론과 실무를 論(논)하다’를 주제로 동계 공동학술대회를 개최하였다.홍태석 (사)한국법이론실무학회회장은 개회사를 통해 “우리 사회는 디지털 전환과 인공지능의 확산, 주거와…",
-          "publishedAt": "2026-12-21T14:17:56.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
+          "title": "Alvin Plantinga (1932-2026)",
+          "link": "https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/",
+          "summary": "Alvin Carl Plantinga, professor emeritus of philosophy at the University of Notre Dame and one of the most influential philosophers of religion of his time, […] The post Alvin Plantinga (1932-2026) ap…",
+          "publishedAt": "2026-12-22T17:36:29.000Z",
+          "image": "https://dailynous.com/wp-content/uploads/2026/12/plantinga-alvin.jpg",
+          "sourceName": "Daily Nous",
+          "sourceId": "dailynous",
           "candidates": [
             "philosophy"
           ],
-          "score": 4.1
+          "score": 4.3
+        },
+        {
+          "title": "Two Philosophers In Inaugural Class of Humboldt Research Professors",
+          "link": "https://dailynous.com/2026/12/22/two-philosophers-in-inaugural-class-of-humboldt-research-professors/",
+          "summary": "The Alexander von Humboldt Foundation has established a new research award, the Humboldt Research Professorship, and announced its inaugural class of 24 professors. Humboldt Research […] The post Two…",
+          "publishedAt": "2026-12-22T14:07:58.000Z",
+          "image": "https://dailynous.com/wp-content/uploads/2026/12/graham-staffel.png",
+          "sourceName": "Daily Nous",
+          "sourceId": "dailynous",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.3
         }
       ]
     },
@@ -253,7 +252,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 175,
+      "poolSize": 182,
       "items": [
         {
           "title": "조각작품에 크리스마스 장식까지…서울주문화센터 야외경관 전시",
@@ -266,7 +265,7 @@
           "candidates": [
             "art"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
           "title": "거제시 옥포동에 내년 '경남도립미술관 남부전시관' 개관",
@@ -279,7 +278,7 @@
           "candidates": [
             "art"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
           "title": "천으로 지은 아파트를 걷는다?···국립현대미술관에 들어선 서도호 대표작 ‘뉴욕 아파트’",
@@ -292,7 +291,7 @@
           "candidates": [
             "art"
           ],
-          "score": 6.8
+          "score": 6.5
         },
         {
           "title": "듣고, 들리고, 생각하고…소리가 주인공인 전시 ‘사운드는 언제나 살아있다’",
@@ -305,7 +304,7 @@
           "candidates": [
             "art"
           ],
-          "score": 5.5
+          "score": 5.2
         },
         {
           "title": "“무당 되기 싫어 뭍으로 도망쳤다”…어르신 50명의 삶, 청년 작가 50명의 문장이 되다",
@@ -318,7 +317,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.4
+          "score": 4.1
         }
       ]
     }
