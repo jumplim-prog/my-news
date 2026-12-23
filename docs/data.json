@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T00:57:15.762Z",
+  "builtAt": "2026-12-23T09:28:29.174Z",
   "cards": [
     {
       "id": "econ",
@@ -12,8 +12,34 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 289,
+      "poolSize": 330,
       "items": [
+        {
+          "title": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원",
+          "link": "https://www.yna.co.kr/view/AKR20261223136000002",
+          "summary": "(서울=연합뉴스) 채새롬 기자 = 23일 원/달러 환율이 국내 증시 반등 속 소폭 하락했다.",
+          "publishedAt": "2026-12-23T06:58:32.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302670001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "[외환] 원/달러 환율 0.4원 내린 1,338.9원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261223131100002",
+          "summary": "(",
+          "publishedAt": "2026-12-23T06:31:23.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223131100002_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
         {
           "title": "국민소득 5만달러 시대 열리나…환율 1388.7원 밑돌면 돌파",
           "link": "https://www.mk.co.kr/news/economy/12240877",
@@ -25,59 +51,33 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.3
         },
         {
-          "title": "내년 1인당 GDP 5만달러 보인다…환율 1,388.7원 밑돌면 달성",
-          "link": "https://www.yna.co.kr/view/AKR20261222163900002",
-          "summary": "(세종·서울=연합뉴스) 이대희 한지훈 기자 = 한국의 1인당 국내총생산(GDP)이 올해 처음 4만달러를 돌파하고 내년에는 5만달러 시대를 열 가...",
-          "publishedAt": "2026-12-22T20:15:25.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2025/02/02/PYH2025020204120001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
+          "title": "\"금리 0.75%P 오를땐 서울 집값 11% 뚝\"",
+          "link": "https://www.mk.co.kr/news/economy/12241478",
+          "summary": "한국은행이 기준금리를 0.75%포인트 올리면 2년 뒤 서울 아파트 실거래 가격이 11.3% 낮아지는 효과가 있다는 분석이 나왔다. 금리 인상이 부동산 가격과 가계부채 상승세를 억눌..",
+          "publishedAt": "2026-12-23T08:33:36.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/24/20261224_01110110000001_L00.jpg",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 6
         },
         {
-          "title": "코스피 약세 속 원/달러 환율 올라…1,330원대 후반",
-          "link": "https://www.yna.co.kr/view/AKR20261222141000002",
-          "summary": "(서울=연합뉴스) 채새롬 기자 = 22일 원/달러 환율이 달러 강세와 국내 증시 하락 등 영향으로 상승했다.",
-          "publishedAt": "2026-12-22T06:49:37.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121510510001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
+          "title": "한은 “금리 0.75%p 인상시 1년 후 서울 아파트값 10% 하락 효과”",
+          "link": "https://www.khan.co.kr/article/202612231427001/",
+          "summary": "2026년 하반기 금융안정보고서서울 강남 일대 아파트 단지 모습. 연합뉴스기준금리를 0.75%포인트 올리면 1년 후 서울 아파트 실거래 가격을 10% 낮추는 효과가 있다는 한국은행 분석이 나왔다.한은이 23일 공개한 ‘2026 하반기 금융안정보고서’를 보면, 기준금리를 0.75%포인트 인상할 경우 수도권 아파트 실거래가는 3개월 후부터 하락하기 시작해 1년…",
+          "publishedAt": "2026-12-23T05:27:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.1
-        },
-        {
-          "title": "[외환] 원/달러 환율 6.9원 오른 1,339.3원(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261222136500002",
-          "summary": "(",
-          "publishedAt": "2026-12-22T06:34:54.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222136500002_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.1
-        },
-        {
-          "title": "서민 저금리 대출 확대…임대주택 문턱도 낮춘다",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905646",
-          "summary": "정부가 내년도 경제 정책의 큰 방향을 제시하면서 내년 경제 성장률을 올해 예상치보다 0.1%p 높은 3.9%로 전망했습니다. 반도체 덕분에 성장률은 좋을 것으로 예상되지만, 높은 금리 때문에 서민들의 삶이 팍팍해질 수 있다는 진단에 저금리 대출을 늘리고 임대주택 입주 문턱도 낮추기로 했습니다.민경호 기자입니다.",
-          "publishedAt": "2026-12-22T21:23:00.000Z",
-          "image": "https://img.sbs.co.kr/newimg/news/20261223/202252622_1280.jpg",
-          "sourceName": "SBS",
-          "sourceId": "sbs-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 4.4
+          "score": 5.9
         }
       ]
     },
@@ -92,21 +92,8 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 180,
+      "poolSize": 192,
       "items": [
-        {
-          "title": "동국대 불교대학, 첫 월례 발표회...'반야심경' 한글화 검토",
-          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126059",
-          "summary": "동국대 불교대학이 불교학과 분야 연구자 간의 학술 교류를 확대하기 위해 매월 한 차례 진행하는 월례 발표회를 신설했습니다.첫 발표에서는 조계종이 제정하고 보급한 '한글 표준 반야심경'을 학술적으로 검토했습니다.박민진 기자입니다. 종립대학 동국대의 불교학 연구를 이끌어 온 불교대학.동국대 불교대학이 연구자 간 학술 교류의 폭을 넓힐 월례 발표회를 신설했습니다…",
-          "publishedAt": "2026-12-23T07:00:00.000Z",
-          "image": "",
-          "sourceName": "BBS 불교방송",
-          "sourceId": "bbs-news",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 4.6
-        },
         {
           "title": "목포 반야사 진각 스님, 국민훈장 석류장 수훈",
           "link": "https://www.beopbo.com/news/articleView.html?idxno=339830",
@@ -118,20 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.2
-        },
-        {
-          "title": "12/23 (수) BBS TV 뉴스 전체 영상",
-          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126593",
-          "summary": "R1. “새해에는모두행복하길”...전국사찰동지팥죽나눔R2. 가장긴밤,따뜻한자비...봉은사,나눔으로한파녹여ST1. 고창선운사도솔암,동지팥죽천인분나눔ST2. 산청왕복사, 20년째이어온자비나눔R3. [기획③]보리가람서맺은불연…아프리카전법의길을묻다ST3. 대학생우수불자에게장학금...진우스님“마음건강세상평화로”R4. 동국대불교대학,첫월례발표회...'반야심경'한글화검…",
-          "publishedAt": "2026-12-23T07:00:00.000Z",
-          "image": "",
-          "sourceName": "BBS 불교방송",
-          "sourceId": "bbs-news",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 3.1
+          "score": 4.1
         },
         {
           "title": "봉은사 동지법회…“팥 죽 한 그릇으로 행복 피어나길”",
@@ -144,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.8
+          "score": 2.6
         },
         {
           "title": "고려대 불자교우회, 창립 20주년 송년법회",
@@ -157,7 +131,20 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.2
+          "score": 2.1
+        },
+        {
+          "title": "포교사단 대전세종충남지역단 동부총괄팀, 송년법회",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507030",
+          "summary": "“바로 여러분들이 살아 있는 불교요, 살아 있는 부처님이 아닌가 싶습니다.”한 해 동안 군부대와 교정시설, 지역사회 곳곳에서 부처님의 가르침을 전해 온 포교사들의 활동 보고를 들은 동부총괄팀 지도법사 각원사 주지 대원 스님은 이들의 실천 자체가 법문이라며 포교사들의 노고를 격려했다.조계종 포교사단 대전세종충남지역단 동부총괄팀(팀장 정효숙)은 12월 20일…",
+          "publishedAt": "2026-12-21T08:45:24.000Z",
+          "image": "",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 2
         }
       ]
     },
@@ -188,19 +175,6 @@
           "score": 6
         },
         {
-          "title": "내 앞의 낯선 얼굴에서 철학이 시작된다...'레비나스와 철학의 근본 문제' 출간",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=214071",
-          "summary": "[신간_『레비나스와 철학의 근본 문제』]",
-          "publishedAt": "2026-12-21T17:38:02.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 5.3
-        },
-        {
           "title": "Stanley on Philosophy Today",
           "link": "https://dailynous.com/2026/12/21/stanley-on-philosophy-today/",
           "summary": "Jason Stanley (Toronto), interviewed by Clifford Sosis (Coastal Carolina) at What Is It Like to Be a Philosopher? , discusses his life, his education, his […] The post Stanley on Philosophy Today appe…",
@@ -211,7 +185,20 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.2
+          "score": 5
+        },
+        {
+          "title": "한국학중앙연구원, 통폐합·지방 이전 재고 호소...교직원 공식 입장문 발표",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=214134",
+          "summary": "△ Q&A로 기사 한눈에 보기Q1. 한국학중앙연구원은 어디로 이전하나요?A. 전남광주입니다. 통합이 추진되고 있는 한국고전번역원과 동북아역사재단도 함께 옮겨 갑니다. 정부가 2026년 12월 23일 발표한 '제2차 공공기관 지방이전 계획'에 담긴 내용입니다. fnnewsQ2. 한국학중앙연구원은 왜 통합과 이전에 반대하나요?A. 순수 학문 기관을 외교 분쟁에…",
+          "publishedAt": "2026-12-23T15:03:13.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.6
         },
         {
           "title": "Alvin Plantinga (1932-2026)",
@@ -224,7 +211,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.3
+          "score": 4.2
         },
         {
           "title": "Two Philosophers In Inaugural Class of Humboldt Research Professors",
@@ -237,7 +224,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.3
+          "score": 4.1
         }
       ]
     },
@@ -255,32 +242,6 @@
       "poolSize": 182,
       "items": [
         {
-          "title": "조각작품에 크리스마스 장식까지…서울주문화센터 야외경관 전시",
-          "link": "https://www.yna.co.kr/view/AKR20261222134200057",
-          "summary": "(울산=연합뉴스) 장영은 기자 = 울산 울주문화재단은 서(西)울주문화센터 주관으로 연말을 맞아 크리스마스 분위기를 더한 '야외 경관 전시'를 겨...",
-          "publishedAt": "2026-12-22T06:56:28.000Z",
-          "image": "https://img.yna.co.kr/photo/cms/2025/05/27/95/PCM20250527000095990_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 7.1
-        },
-        {
-          "title": "거제시 옥포동에 내년 '경남도립미술관 남부전시관' 개관",
-          "link": "https://www.yna.co.kr/view/AKR20261222035300052",
-          "summary": "(거제=연합뉴스) 이정훈 기자 = 경남 거제시에 복합문화예술 공간을 갖춘 경남도립미술관 남부전시관이 2027년 문을 연다.",
-          "publishedAt": "2026-12-22T05:05:00.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222035300052_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 7.1
-        },
-        {
           "title": "천으로 지은 아파트를 걷는다?···국립현대미술관에 들어선 서도호 대표작 ‘뉴욕 아파트’",
           "link": "https://www.khan.co.kr/article/202612211043001/",
           "summary": "국립현대미술관 서울관 서울박스에 설치된 서도호의 ‘아파트 A, 복도와 계단, 미국 뉴욕 웨스트 22번가 348번지, NY 10011’. 국립현대미술관 제공로스앤젤레스카운티 미술관 소장품높이 14m 대형작 한자리에 첫 설치연결된 복도·계단·방 사이 걸으며 서도호 작가가 살았던 공간 경험국립현대미술관 서울에서 열리고 있는 서도호 개인전 ‘서도호’에 작가의···",
@@ -291,7 +252,7 @@
           "candidates": [
             "art"
           ],
-          "score": 6.5
+          "score": 6.3
         },
         {
           "title": "듣고, 들리고, 생각하고…소리가 주인공인 전시 ‘사운드는 언제나 살아있다’",
@@ -304,20 +265,46 @@
           "candidates": [
             "art"
           ],
-          "score": 5.2
+          "score": 5
         },
         {
-          "title": "“무당 되기 싫어 뭍으로 도망쳤다”…어르신 50명의 삶, 청년 작가 50명의 문장이 되다",
-          "link": "https://www.khan.co.kr/article/202612221554001/",
-          "summary": "‘삶을 건네는 회고록’ 50책. 작가회의 제공청년 작가들이 지역 어르신들을 만나 그들의 삶을 기록하는 작업이 50권의 ‘회고록’으로 완성됐다.22일 한국작가회의에 따르면 어르신이 자신의 삶을 말하고 이를 청년 작가가 글로 풀어낸 ‘삶을 건네는 회고록’ 사업이 50권의 책을 출간하며 마무리됐다.회고록 사업은 발화자로 참여한 어르신의 생생한 삶의 기억을 청년…",
-          "publishedAt": "2026-12-22T06:54:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-culture",
+          "title": "[과학스냅] 과천과학관, NST-출연연 로봇연구실 상설전시",
+          "link": "https://www.yna.co.kr/view/AKR20261223161100017",
+          "summary": "(서울=연합뉴스) 조승한 기자 = 국립과천과학관에 정부출연연구기관 로봇 연구성과를 볼 수 있는 상설전시가 마련된다.",
+          "publishedAt": "2026-12-23T08:55:30.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223161100017_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.1
+          "score": 4.5
+        },
+        {
+          "title": "울주세계산악영화제, 노벨문학상 작가·영화 거장 작품 특별전",
+          "link": "https://www.yna.co.kr/view/AKR20261223125800057",
+          "summary": "(울산=연합뉴스) 장영은 기자 = 울산울주세계산악영화제(집행위원장 엄홍길)는 연말연시를 맞아 12월과 내년 1월 '월간 움프살롱'에서 '벨라 타...",
+          "publishedAt": "2026-12-23T07:07:10.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/18/PYH2026091824240005700_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "민형배, 대만관 명칭 논란에 \"비엔날레재단이 책임져야\"(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261223057351054",
+          "summary": "(전남광주=연합뉴스) 박철홍 기자 = 광주비엔날레 대만관 명칭 논란과 관련해 민형배 전남광주통합특별시장이 광주비엔날레 재단 책임자의 사과와 사태...",
+          "publishedAt": "2026-12-23T06:20:32.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223057351054_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.4
         }
       ]
     }
