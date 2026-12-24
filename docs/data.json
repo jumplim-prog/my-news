@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-24T01:04:13.707Z",
+  "builtAt": "2026-12-24T09:44:56.138Z",
   "cards": [
     {
       "id": "econ",
@@ -12,46 +12,33 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 334,
+      "poolSize": 331,
       "items": [
         {
-          "title": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원",
-          "link": "https://www.yna.co.kr/view/AKR20261223136000002",
-          "summary": "(서울=연합뉴스) 채새롬 기자 = 23일 원/달러 환율이 국내 증시 반등 속 소폭 하락했다.",
-          "publishedAt": "2026-12-23T06:58:32.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302670001300_P2.jpg",
+          "title": "원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
+          "link": "https://www.yna.co.kr/view/AKR20261224128000002",
+          "summary": "(서울=연합뉴스) 채새롬 기자 = 24일 원/달러 환율이 크리스마스 연휴를 앞두고 1,330원대 중반으로 하락했다.",
+          "publishedAt": "2026-12-24T06:51:38.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121510420001300_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.1
+          "score": 7.4
         },
         {
-          "title": "[외환] 원/달러 환율 0.4원 내린 1,338.9원(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261223131100002",
+          "title": "[외환] 원/달러 환율 3.5원 내린 1,335.4원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261224121500002",
           "summary": "(",
-          "publishedAt": "2026-12-23T06:31:23.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223131100002_01_i_P2.jpg",
+          "publishedAt": "2026-12-24T06:46:55.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224121500002_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.1
-        },
-        {
-          "title": "국민소득 5만달러 시대 열리나…환율 1388.7원 밑돌면 돌파",
-          "link": "https://www.mk.co.kr/news/economy/12240877",
-          "summary": "올해 사상 첫 4만4619달러 기록 성장 과실 편중에 K자 양극화 우려도한국의 1인당 국내총생산(GDP)이 올해 사상 처음 4만달러를 넘어선 데 이어 내년에는 5만달러를 돌파할 가..",
-          "publishedAt": "2026-12-22T21:52:25.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/23/rcv.YNA.20261215.PYH2026121512620001300_R.jpg",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.9
+          "score": 7.4
         },
         {
           "title": "“소득 60%가 이자로 빠져”…집값 낮추는 금리인상, 취약 자영업자는 비명",
@@ -64,7 +51,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 5.9
+          "score": 5.7
         },
         {
           "title": "“금리 0.75%P 올리면 서울 아파트 10% 내린다”",
@@ -77,7 +64,20 @@
           "candidates": [
             "econ"
           ],
-          "score": 5.7
+          "score": 5.5
+        },
+        {
+          "title": "\"금리 0.75%P 오를땐 서울 집값 11% 뚝\"",
+          "link": "https://www.mk.co.kr/news/economy/12241478",
+          "summary": "한국은행이 기준금리를 0.75%포인트 올리면 2년 뒤 서울 아파트 실거래 가격이 11.3% 낮아지는 효과가 있다는 분석이 나왔다. 금리 인상이 부동산 가격과 가계부채 상승세를 억눌..",
+          "publishedAt": "2026-12-23T08:33:36.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/24/20261224_01160110000005_L00.jpg",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 5.5
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 195,
+      "poolSize": 199,
       "items": [
         {
           "title": "목포 반야사 진각 스님, 국민훈장 석류장 수훈",
@@ -105,20 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.7
-        },
-        {
-          "title": "진옥스님 선시 180여 편, AI로 만나다…디지털 포교 새 지평",
-          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126897",
-          "summary": "2001년 첫 시집을 펴낸 여수 석천사 주지 진옥스님의 선시가 인공지능(AI) 기술과 만나 유튜브 쇼츠로 재탄생했습니다.긴 법문보다 짧은 영상에 익숙한 현대인들에게 선(禪)의 지혜와 불교 가르침을 친숙하게 전하려는 새로운 포교 시도로 풀이됩니다. 진옥스님은 포토그래퍼 박연식 감독과 함께 자신의 시를 AI 기술로 영상화해 유튜브 쇼츠 형식으로 선보이고 있습니…",
-          "publishedAt": "2026-12-24T08:42:15.000Z",
-          "image": "",
-          "sourceName": "BBS 불교방송",
-          "sourceId": "bbs-news",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 3.2
+          "score": 3.6
         },
         {
           "title": "봉은사 동지법회…“팥 죽 한 그릇으로 행복 피어나길”",
@@ -131,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.3
+          "score": 2.1
         }
       ]
     },
@@ -149,6 +136,19 @@
       "poolSize": 148,
       "items": [
         {
+          "title": "[신간] ‘AI에게 던진 철학자의 질문: AI와 나눈 아주 불편한 대화’ 출간",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=214154",
+          "summary": "대화형 AI(인공지능)와의 문답을 통해 AI의 정체성과 미래 사회의 변화를 조명한 김영숙 작가 겸 교수의 신간 ‘AI에게 던진 철학자의 질문: AI와 나눈 아주 불편한 대화’가 지난 21일 출간됐다. AI와 저자 간 대화 내용을 그대로 담고 해당 문답에 대한 탐구와 저자의 식견을 풀어내는 독특한 방식으로 구성된 책이다.영화 ‘터미네이터’, ‘매트릭스’ 시리…",
+          "publishedAt": "2026-12-24T10:11:45.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 7.5
+        },
+        {
           "title": "The Methods of Ethics: The Poem",
           "link": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/",
           "summary": "While Derek Parfit seems to have thought Henry Sidwick’s The Methods of Ethics was the greatest book in the history of moral philosophy, as Aaron […] The post The Methods of Ethics: The Poem appeared…",
@@ -159,7 +159,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 7.3
+          "score": 7.2
         },
         {
           "title": "“남들과 비교는 숙명, 저는 니체·머스크와 해요”…철학 유튜버의 생존법",
@@ -175,19 +175,6 @@
           "score": 6.5
         },
         {
-          "title": "Nietzsche’s Life and Works",
-          "link": "https://plato.stanford.edu/entries/nietzsche-life-works/",
-          "summary": "[Revised entry by Robert Wicks on December 23, 2026. Changes to: Main text, Bibliography] Friedrich Nietzsche (1844 - 1900) was a German philosopher of the late 19th century who challenged the foundat…",
-          "publishedAt": "2026-12-24T05:44:35.000Z",
-          "image": "",
-          "sourceName": "Stanford Encyclopedia",
-          "sourceId": "stanford-sep",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 6.1
-        },
-        {
           "title": "Philosophers’ Imprint Adopts Ethical Guidelines for Authors and Reviewers",
           "link": "https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/",
           "summary": "The journal, Philosophers’ Imprint, has made public on its website a set of ethical guidelines for authors and reviewers that, among other things, includes rules […] The post Philosophers’ Imprint Ado…",
@@ -201,17 +188,17 @@
           "score": 6
         },
         {
-          "title": "Stanley on Philosophy Today",
-          "link": "https://dailynous.com/2026/12/21/stanley-on-philosophy-today/",
-          "summary": "Jason Stanley (Toronto), interviewed by Clifford Sosis (Coastal Carolina) at What Is It Like to Be a Philosopher? , discusses his life, his education, his […] The post Stanley on Philosophy Today appe…",
-          "publishedAt": "2026-12-21T11:30:00.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/12/stanley-AI-analytic-philosophers.png",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
+          "title": "Nietzsche’s Life and Works",
+          "link": "https://plato.stanford.edu/entries/nietzsche-life-works/",
+          "summary": "[Revised entry by Robert Wicks on December 23, 2026. Changes to: Main text, Bibliography] Friedrich Nietzsche (1844 - 1900) was a German philosopher of the late 19th century who challenged the foundat…",
+          "publishedAt": "2026-12-24T05:44:35.000Z",
+          "image": "",
+          "sourceName": "Stanford Encyclopedia",
+          "sourceId": "stanford-sep",
           "candidates": [
             "philosophy"
           ],
-          "score": 4.7
+          "score": 5.9
         }
       ]
     },
@@ -229,19 +216,6 @@
       "poolSize": 188,
       "items": [
         {
-          "title": "천으로 지은 아파트를 걷는다?···국립현대미술관에 들어선 서도호 대표작 ‘뉴욕 아파트’",
-          "link": "https://www.khan.co.kr/article/202612211043001/",
-          "summary": "국립현대미술관 서울관 서울박스에 설치된 서도호의 ‘아파트 A, 복도와 계단, 미국 뉴욕 웨스트 22번가 348번지, NY 10011’. 국립현대미술관 제공로스앤젤레스카운티 미술관 소장품높이 14m 대형작 한자리에 첫 설치연결된 복도·계단·방 사이 걸으며 서도호 작가가 살았던 공간 경험국립현대미술관 서울에서 열리고 있는 서도호 개인전 ‘서도호’에 작가의···",
-          "publishedAt": "2026-12-21T01:43:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 6
-        },
-        {
           "title": "듣고, 들리고, 생각하고…소리가 주인공인 전시 ‘사운드는 언제나 살아있다’",
           "link": "https://www.khan.co.kr/article/202612211953015/",
           "summary": "서울시립 북서울미술관 ‘사운드는 언제나 살아있다’의 ‘다리Ⅱ’(2026). 붉은 레이저 빔이 작은 거울에 반사되어 어두운 공간으로 퍼지고, 관객이 걷거나 뛰고 춤추며 빛을 가로막으면 센서가 이를 감지해 소리를 변화시킨다. 북서울미술관 제공캄캄한 전시장에 붉은 빛줄기가 부챗살처럼 펼쳐진다. 몸을 비틀어 레이저 사이를 빠져나가는 첩보영화의 한 장면이 떠오른다.…",
@@ -252,46 +226,59 @@
           "candidates": [
             "art"
           ],
-          "score": 4.7
+          "score": 4.5
         },
         {
-          "title": "[과학스냅] 과천과학관, NST-출연연 로봇연구실 상설전시",
-          "link": "https://www.yna.co.kr/view/AKR20261223161100017",
-          "summary": "(서울=연합뉴스) 조승한 기자 = 국립과천과학관에 정부출연연구기관 로봇 연구성과를 볼 수 있는 상설전시가 마련된다.",
-          "publishedAt": "2026-12-23T08:55:30.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223161100017_01_i_P2.jpg",
+          "title": "[과학스냅] 과천과학관, 첨단기술관 재개관…수소에너지·AI 전시",
+          "link": "https://www.yna.co.kr/view/AKR20261224101100017",
+          "summary": "▲ 과천과학관은 24일부터 수소에너지 관련 전시 '아스코우, 그리고 삼척'과 인공지능(AI) 관련 전시 '역전파'를 진행한다. 이번 전시는 첨단...",
+          "publishedAt": "2026-12-24T05:24:41.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224101100017_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.2
+          "score": 4.4
         },
         {
-          "title": "울주세계산악영화제, 노벨문학상 작가·영화 거장 작품 특별전",
-          "link": "https://www.yna.co.kr/view/AKR20261223125800057",
-          "summary": "(울산=연합뉴스) 장영은 기자 = 울산울주세계산악영화제(집행위원장 엄홍길)는 연말연시를 맞아 12월과 내년 1월 '월간 움프살롱'에서 '벨라 타...",
-          "publishedAt": "2026-12-23T07:07:10.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/18/PYH2026091824240005700_P2.jpg",
+          "title": "간절곶 밤하늘이 미술관으로…1천800대 드론이 만드는 세계명화",
+          "link": "https://www.yna.co.kr/view/AKR20261224091200057",
+          "summary": "(울산=연합뉴스) 장영은 기자 = 2027년 새해 첫날 전국적 해맞이 명소인 울산 간절곶의 밤하늘이 거대한 미술관으로 변신한다.",
+          "publishedAt": "2026-12-24T04:49:32.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224091200057_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.1
+          "score": 4.4
         },
         {
-          "title": "민형배, 대만관 명칭 논란에 \"비엔날레재단이 책임져야\"(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261223057351054",
-          "summary": "(전남광주=연합뉴스) 박철홍 기자 = 광주비엔날레 대만관 명칭 논란과 관련해 민형배 전남광주통합특별시장이 광주비엔날레 재단 책임자의 사과와 사태...",
-          "publishedAt": "2026-12-23T06:20:32.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223057351054_01_i_P2.jpg",
+          "title": "'지방이전시 34개 기관 내줄 위기' 서울 중구…\"이전계획 반대\"",
+          "link": "https://www.yna.co.kr/view/AKR20261224086900004",
+          "summary": "(서울=연합뉴스) 정준영 기자 = 서울 중구(구청장 김길성)는 24일 성명서에서 정부의 제2차 공공기관 지방이전 계획이 구의 상권 위축과 재정 ...",
+          "publishedAt": "2026-12-24T04:20:45.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224086900004_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.1
+          "score": 4.4
+        },
+        {
+          "title": "“무당 되기 싫어 뭍으로 도망쳤다”…어르신 50명의 삶, 청년 작가 50명의 문장이 되다",
+          "link": "https://www.khan.co.kr/article/202612221554001/",
+          "summary": "‘삶을 건네는 회고록’ 50책. 작가회의 제공청년 작가들이 지역 어르신들을 만나 그들의 삶을 기록하는 작업이 50권의 ‘회고록’으로 완성됐다.22일 한국작가회의에 따르면 어르신이 자신의 삶을 말하고 이를 청년 작가가 글로 풀어낸 ‘삶을 건네는 회고록’ 사업이 50권의 책을 출간하며 마무리됐다.회고록 사업은 발화자로 참여한 어르신의 생생한 삶의 기억을 청년…",
+          "publishedAt": "2026-12-22T06:54:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 3.4
         }
       ]
     }
