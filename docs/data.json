@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T09:28:29.174Z",
+  "builtAt": "2026-12-24T01:04:13.707Z",
   "cards": [
     {
       "id": "econ",
@@ -12,7 +12,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 330,
+      "poolSize": 334,
       "items": [
         {
           "title": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원",
@@ -25,7 +25,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
           "title": "[외환] 원/달러 환율 0.4원 내린 1,338.9원(15:30 기준가)",
@@ -38,7 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
           "title": "국민소득 5만달러 시대 열리나…환율 1388.7원 밑돌면 돌파",
@@ -51,33 +51,33 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.3
+          "score": 6.9
         },
         {
-          "title": "\"금리 0.75%P 오를땐 서울 집값 11% 뚝\"",
-          "link": "https://www.mk.co.kr/news/economy/12241478",
-          "summary": "한국은행이 기준금리를 0.75%포인트 올리면 2년 뒤 서울 아파트 실거래 가격이 11.3% 낮아지는 효과가 있다는 분석이 나왔다. 금리 인상이 부동산 가격과 가계부채 상승세를 억눌..",
-          "publishedAt": "2026-12-23T08:33:36.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/24/20261224_01110110000001_L00.jpg",
+          "title": "“소득 60%가 이자로 빠져”…집값 낮추는 금리인상, 취약 자영업자는 비명",
+          "link": "https://www.mk.co.kr/news/economy/12241817",
+          "summary": "한국은행 금융안정보고서 올해 세차례 금리 올린 한은 “전국 집값 5.4% 하락 추정” 자영업자 부실 위험도 커져 年이자부담 1700만원 달해한국은행이 기준금리를 0.75%포인트 올..",
+          "publishedAt": "2026-12-23T21:06:00.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261223.2d8c1b35f0b9403596fb4ab93e09bffb_R.jpg",
           "sourceName": "매일경제",
           "sourceId": "mk-economy",
           "candidates": [
             "econ"
           ],
-          "score": 6
+          "score": 5.9
         },
         {
-          "title": "한은 “금리 0.75%p 인상시 1년 후 서울 아파트값 10% 하락 효과”",
-          "link": "https://www.khan.co.kr/article/202612231427001/",
-          "summary": "2026년 하반기 금융안정보고서서울 강남 일대 아파트 단지 모습. 연합뉴스기준금리를 0.75%포인트 올리면 1년 후 서울 아파트 실거래 가격을 10% 낮추는 효과가 있다는 한국은행 분석이 나왔다.한은이 23일 공개한 ‘2026 하반기 금융안정보고서’를 보면, 기준금리를 0.75%포인트 인상할 경우 수도권 아파트 실거래가는 3개월 후부터 하락하기 시작해 1년…",
-          "publishedAt": "2026-12-23T05:27:00.000Z",
+          "title": "“금리 0.75%P 올리면 서울 아파트 10% 내린다”",
+          "link": "https://www.khan.co.kr/article/202612232021005/",
+          "summary": "한은 ‘하반기 금융안정보고서’3개월 후 하락 시작해 1년째에3년차 초반 하락 폭 가장 커져금리 ‘거품 완화 효과’ 설득력기준금리를 0.75%포인트 올리면 1년 후 서울 아파트 실거래 가격을 10% 낮추는 효과가 있다는 한국은행 분석이 나왔다. 한은이 23일 공개한 ‘2026 하반기 금융안정보고서’를 보면, 기준금리를 0.75%포인트 인상할 경우 수도권 아파…",
+          "publishedAt": "2026-12-23T11:21:00.000Z",
           "image": "",
           "sourceName": "경향신문",
           "sourceId": "khan-economy",
           "candidates": [
             "econ"
           ],
-          "score": 5.9
+          "score": 5.7
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 192,
+      "poolSize": 195,
       "items": [
         {
           "title": "목포 반야사 진각 스님, 국민훈장 석류장 수훈",
@@ -105,7 +105,20 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.1
+          "score": 3.7
+        },
+        {
+          "title": "진옥스님 선시 180여 편, AI로 만나다…디지털 포교 새 지평",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126897",
+          "summary": "2001년 첫 시집을 펴낸 여수 석천사 주지 진옥스님의 선시가 인공지능(AI) 기술과 만나 유튜브 쇼츠로 재탄생했습니다.긴 법문보다 짧은 영상에 익숙한 현대인들에게 선(禪)의 지혜와 불교 가르침을 친숙하게 전하려는 새로운 포교 시도로 풀이됩니다. 진옥스님은 포토그래퍼 박연식 감독과 함께 자신의 시를 AI 기술로 영상화해 유튜브 쇼츠 형식으로 선보이고 있습니…",
+          "publishedAt": "2026-12-24T08:42:15.000Z",
+          "image": "",
+          "sourceName": "BBS 불교방송",
+          "sourceId": "bbs-news",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3.2
         },
         {
           "title": "봉은사 동지법회…“팥 죽 한 그릇으로 행복 피어나길”",
@@ -118,33 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.6
-        },
-        {
-          "title": "고려대 불자교우회, 창립 20주년 송년법회",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339810",
-          "summary": "고려대 불자교우회(회장 이건식)는 12월 19일 서울 흥천사에서 법우 50여 명이 참석한 가운데 창립 20주년 기념 송년법회를 봉행했다.김선우(신문방송학과 84학번) 법우의 사회로 진행된 이날 법회는 이건식 회장의 경과보고와 이기수 전 고려대 총장의 축사, 흥천사 회주 정념 스님의 법문, 장학증서 수여, 흥천사 주지 각밀 스님의 감사 인사 순으로 진행됐다.…",
-          "publishedAt": "2026-12-21T12:44:45.000Z",
-          "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.1
-        },
-        {
-          "title": "포교사단 대전세종충남지역단 동부총괄팀, 송년법회",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507030",
-          "summary": "“바로 여러분들이 살아 있는 불교요, 살아 있는 부처님이 아닌가 싶습니다.”한 해 동안 군부대와 교정시설, 지역사회 곳곳에서 부처님의 가르침을 전해 온 포교사들의 활동 보고를 들은 동부총괄팀 지도법사 각원사 주지 대원 스님은 이들의 실천 자체가 법문이라며 포교사들의 노고를 격려했다.조계종 포교사단 대전세종충남지역단 동부총괄팀(팀장 정효숙)은 12월 20일…",
-          "publishedAt": "2026-12-21T08:45:24.000Z",
-          "image": "",
-          "sourceName": "현대불교",
-          "sourceId": "hyunbul",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2
+          "score": 2.3
         }
       ]
     },
@@ -159,8 +146,47 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 147,
+      "poolSize": 148,
       "items": [
+        {
+          "title": "The Methods of Ethics: The Poem",
+          "link": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/",
+          "summary": "While Derek Parfit seems to have thought Henry Sidwick’s The Methods of Ethics was the greatest book in the history of moral philosophy, as Aaron […] The post The Methods of Ethics: The Poem appeared…",
+          "publishedAt": "2026-12-23T17:41:21.000Z",
+          "image": "https://dailynous.com/wp-content/uploads/2026/12/Sidgwick-Henry-smiling.jpg",
+          "sourceName": "Daily Nous",
+          "sourceId": "dailynous",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 7.3
+        },
+        {
+          "title": "“남들과 비교는 숙명, 저는 니체·머스크와 해요”…철학 유튜버의 생존법",
+          "link": "https://www.hani.co.kr/arti/culture/culture_general/1293456.html",
+          "summary": "",
+          "publishedAt": null,
+          "image": "",
+          "sourceName": "한겨레 문화",
+          "sourceId": "hani-culture",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 6.5
+        },
+        {
+          "title": "Nietzsche’s Life and Works",
+          "link": "https://plato.stanford.edu/entries/nietzsche-life-works/",
+          "summary": "[Revised entry by Robert Wicks on December 23, 2026. Changes to: Main text, Bibliography] Friedrich Nietzsche (1844 - 1900) was a German philosopher of the late 19th century who challenged the foundat…",
+          "publishedAt": "2026-12-24T05:44:35.000Z",
+          "image": "",
+          "sourceName": "Stanford Encyclopedia",
+          "sourceId": "stanford-sep",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 6.1
+        },
         {
           "title": "Philosophers’ Imprint Adopts Ethical Guidelines for Authors and Reviewers",
           "link": "https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/",
@@ -185,46 +211,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5
-        },
-        {
-          "title": "한국학중앙연구원, 통폐합·지방 이전 재고 호소...교직원 공식 입장문 발표",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=214134",
-          "summary": "△ Q&A로 기사 한눈에 보기Q1. 한국학중앙연구원은 어디로 이전하나요?A. 전남광주입니다. 통합이 추진되고 있는 한국고전번역원과 동북아역사재단도 함께 옮겨 갑니다. 정부가 2026년 12월 23일 발표한 '제2차 공공기관 지방이전 계획'에 담긴 내용입니다. fnnewsQ2. 한국학중앙연구원은 왜 통합과 이전에 반대하나요?A. 순수 학문 기관을 외교 분쟁에…",
-          "publishedAt": "2026-12-23T15:03:13.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.6
-        },
-        {
-          "title": "Alvin Plantinga (1932-2026)",
-          "link": "https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/",
-          "summary": "Alvin Carl Plantinga, professor emeritus of philosophy at the University of Notre Dame and one of the most influential philosophers of religion of his time, […] The post Alvin Plantinga (1932-2026) ap…",
-          "publishedAt": "2026-12-22T17:36:29.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/12/plantinga-alvin.jpg",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.2
-        },
-        {
-          "title": "Two Philosophers In Inaugural Class of Humboldt Research Professors",
-          "link": "https://dailynous.com/2026/12/22/two-philosophers-in-inaugural-class-of-humboldt-research-professors/",
-          "summary": "The Alexander von Humboldt Foundation has established a new research award, the Humboldt Research Professorship, and announced its inaugural class of 24 professors. Humboldt Research […] The post Two…",
-          "publishedAt": "2026-12-22T14:07:58.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/12/graham-staffel.png",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.1
+          "score": 4.7
         }
       ]
     },
@@ -239,7 +226,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 182,
+      "poolSize": 188,
       "items": [
         {
           "title": "천으로 지은 아파트를 걷는다?···국립현대미술관에 들어선 서도호 대표작 ‘뉴욕 아파트’",
@@ -252,7 +239,7 @@
           "candidates": [
             "art"
           ],
-          "score": 6.3
+          "score": 6
         },
         {
           "title": "듣고, 들리고, 생각하고…소리가 주인공인 전시 ‘사운드는 언제나 살아있다’",
@@ -265,7 +252,7 @@
           "candidates": [
             "art"
           ],
-          "score": 5
+          "score": 4.7
         },
         {
           "title": "[과학스냅] 과천과학관, NST-출연연 로봇연구실 상설전시",
@@ -278,7 +265,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.5
+          "score": 4.2
         },
         {
           "title": "울주세계산악영화제, 노벨문학상 작가·영화 거장 작품 특별전",
@@ -291,7 +278,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.5
+          "score": 4.1
         },
         {
           "title": "민형배, 대만관 명칭 논란에 \"비엔날레재단이 책임져야\"(종합)",
@@ -304,7 +291,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.4
+          "score": 4.1
         }
       ]
     }
