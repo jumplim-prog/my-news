@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-25T01:00:24.287Z",
+  "builtAt": "2026-12-25T09:47:01.103Z",
   "cards": [
     {
       "id": "econ",
@@ -12,8 +12,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 280,
+      "poolSize": 328,
       "items": [
+        {
+          "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261225043000002",
+          "summary": "(",
+          "publishedAt": "2026-12-25T06:44:45.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225043000002_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
         {
           "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
           "link": "https://www.yna.co.kr/view/AKR20261225016900009",
@@ -25,7 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.5
+          "score": 7.3
         },
         {
           "title": "원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
@@ -38,20 +51,20 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.1
+          "score": 6.9
         },
         {
-          "title": "[외환] 원/달러 환율 3.5원 내린 1,335.4원(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261224121500002",
-          "summary": "(",
-          "publishedAt": "2026-12-24T06:46:55.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224121500002_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
+          "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
+          "link": "https://www.hani.co.kr/arti/economy/economy_general/1293668.html",
+          "summary": "",
+          "publishedAt": null,
+          "image": "",
+          "sourceName": "한겨레",
+          "sourceId": "hani-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.1
+          "score": 6.5
         },
         {
           "title": "“소득 60%가 이자로 빠져”…집값 낮추는 금리인상, 취약 자영업자는 비명",
@@ -64,20 +77,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 5.4
-        },
-        {
-          "title": "‘우수 대부업’ 3곳, 5000억대 대출채권 ‘중복담보’…서민 자금줄 막히나",
-          "link": "https://www.khan.co.kr/article/202612250600051/",
-          "summary": "자사 대출채권, 복수 금융회사에 담보로 제공대부업체 차입 사실상 막혀…만기연장 거부도금융감독원. 경향신문 자료사진우수 대부업체 3곳이 5000억원대 대출채권을 여러 금융회사에 동시에 담보를 제공한 사실이 드러나 파장이 커지고 있다. 저축은행 등 금융회사들은 대부업체에 대출을 사실상 중단했고, 이미 나간 대출의 만기 연장을 거부하는 분위기가 감지된다. 대부업…",
-          "publishedAt": "2026-12-24T21:00:05.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 4.4
+          "score": 5.2
         }
       ]
     },
@@ -92,21 +92,8 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 191,
+      "poolSize": 184,
       "items": [
-        {
-          "title": "쿠무다 개원 13주년·대운사 16주년 기념법회 봉행…“도심 도량은 세상 잇는 징검다리”",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339892",
-          "summary": "부산 송정 바닷가의 하얀 연꽃 쿠무다가 경주와 명지로 뿌리를 뻗기 위한 원력을 세웠다.부산 대운사(주지 주석 스님) 개원 16주년과 문화예술명상도량 쿠무다 개원 13주년 기념법회가 12월 24일 부산 해운대구 송정동 쿠무다 명상문화센터 지하 1층 콘서트홀에서 봉행됐다.이날 법회에서는 법문과 치사를 한 조계종 전계대화상 범석수불 대종사를 비롯해 금정총림 범어…",
-          "publishedAt": "2026-12-25T08:13:51.000Z",
-          "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 3.2
-        },
         {
           "title": "목포 반야사 진각 스님, 국민훈장 석류장 수훈",
           "link": "https://www.beopbo.com/news/articleView.html?idxno=339830",
@@ -118,7 +105,20 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.2
+          "score": 3.1
+        },
+        {
+          "title": "쿠무다 개원 13주년·대운사 16주년 기념법회 봉행…“도심 도량은 세상 잇는 징검다리”",
+          "link": "https://www.beopbo.com/news/articleView.html?idxno=339892",
+          "summary": "부산 송정 바닷가의 하얀 연꽃 쿠무다가 경주와 명지로 뿌리를 뻗기 위한 원력을 세웠다.부산 대운사(주지 주석 스님) 개원 16주년과 문화예술명상도량 쿠무다 개원 13주년 기념법회가 12월 24일 부산 해운대구 송정동 쿠무다 명상문화센터 지하 1층 콘서트홀에서 봉행됐다.이날 법회에서는 법문과 치사를 한 조계종 전계대화상 범석수불 대종사를 비롯해 금정총림 범어…",
+          "publishedAt": "2026-12-25T08:13:51.000Z",
+          "image": "",
+          "sourceName": "법보신문",
+          "sourceId": "beopbo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3
         }
       ]
     },
@@ -146,7 +146,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 7.2
+          "score": 7
         },
         {
           "title": "The Methods of Ethics: The Poem",
@@ -159,7 +159,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 6.8
+          "score": 6.7
         },
         {
           "title": "“남들과 비교는 숙명, 저는 니체·머스크와 해요”…철학 유튜버의 생존법",
@@ -198,7 +198,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.6
+          "score": 5.4
         }
       ]
     },
@@ -213,7 +213,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 197,
+      "poolSize": 194,
       "items": [
         {
           "title": "마흔 넘어 그림 팔아 ‘빠리’로···거장들은 왜 그토록 파리를 꿈꿨나",
@@ -226,7 +226,33 @@
           "candidates": [
             "art"
           ],
-          "score": 7.4
+          "score": 7.2
+        },
+        {
+          "title": "해방 이후, ‘한국 사진예술’의 길을 갈고닦은 6인[카메라 워크 K]",
+          "link": "https://www.khan.co.kr/article/202612251454001/",
+          "summary": "‘확산의 물결’ 기획전 정희섭 등 작품 158점 선봬성탄절인 25일 서울 도봉구 창동 서울시립 사진미술관에서 시민들이 <확산의 물결> 사진전을 관람하고 있다. 전시는 정희섭(1917-1971), 문선호(1923-1998), 이경모(1926-2001), 홍순태(1934-2016), 장진필(1936), 이은주(1945)까지 한국 사진예술의 제도적 ···",
+          "publishedAt": "2026-12-25T05:54:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.4
+        },
+        {
+          "title": "서울시, 올해 장애학생 등 5천902명에 박물관·미술관 관람 지원",
+          "link": "https://www.yna.co.kr/view/AKR20261225023800004",
+          "summary": "(서울=연합뉴스) 김동규 기자 = 서울시는 올해 장애학생의 박물관·미술관 관람을 지원하는 '서울시와 함께하는 특별한 동행' 사업에 서울 지역 특...",
+          "publishedAt": "2026-12-25T02:15:01.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225023800004_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.3
         },
         {
           "title": "접골원 운영하다 다시 붓 든 이영일…수원시립미술관서 만나다",
@@ -239,7 +265,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.5
+          "score": 4.3
         },
         {
           "title": "[과학스냅] 과천과학관, 첨단기술관 재개관…수소에너지·AI 전시",
@@ -252,33 +278,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.1
-        },
-        {
-          "title": "간절곶 밤하늘이 미술관으로…1천800대 드론이 만드는 세계명화",
-          "link": "https://www.yna.co.kr/view/AKR20261224091200057",
-          "summary": "(울산=연합뉴스) 장영은 기자 = 2027년 새해 첫날 전국적 해맞이 명소인 울산 간절곶의 밤하늘이 거대한 미술관으로 변신한다.",
-          "publishedAt": "2026-12-24T04:49:32.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224091200057_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.1
-        },
-        {
-          "title": "'지방이전시 34개 기관 내줄 위기' 서울 중구…\"이전계획 반대\"",
-          "link": "https://www.yna.co.kr/view/AKR20261224086900004",
-          "summary": "(서울=연합뉴스) 정준영 기자 = 서울 중구(구청장 김길성)는 24일 성명서에서 정부의 제2차 공공기관 지방이전 계획이 구의 상권 위축과 재정 ...",
-          "publishedAt": "2026-12-24T04:20:45.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224086900004_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.1
+          "score": 3.9
         }
       ]
     }
