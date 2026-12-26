@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T00:48:41.279Z",
+  "builtAt": "2026-12-26T09:19:29.301Z",
   "cards": [
     {
       "id": "econ",
@@ -12,7 +12,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 330,
+      "poolSize": 329,
       "items": [
         {
           "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
@@ -25,7 +25,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.1
+          "score": 6.9
         },
         {
           "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
@@ -38,20 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7
-        },
-        {
-          "title": "원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
-          "link": "https://www.yna.co.kr/view/AKR20261224128000002",
-          "summary": "(서울=연합뉴스) 채새롬 기자 = 24일 원/달러 환율이 크리스마스 연휴를 앞두고 1,330원대 중반으로 하락했다.",
-          "publishedAt": "2026-12-24T06:51:38.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121510420001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.6
+          "score": 6.8
         },
         {
           "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
@@ -67,6 +54,19 @@
           "score": 6.5
         },
         {
+          "title": "원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
+          "link": "https://www.yna.co.kr/view/AKR20261224128000002",
+          "summary": "(서울=연합뉴스) 채새롬 기자 = 24일 원/달러 환율이 크리스마스 연휴를 앞두고 1,330원대 중반으로 하락했다.",
+          "publishedAt": "2026-12-24T06:51:38.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121510420001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 6.4
+        },
+        {
           "title": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
           "link": "https://www.mk.co.kr/news/economy/12243112",
           "summary": "예대 금리차, 1998년 이후 최저 연체율은 4년 만에 두 배 껑충은행들의 실적 악화 우려가 커지고 있다. 예대 금리 차이가 28년 만에 가장 낮은 수준으로 줄어든 영향이다. 26..",
@@ -77,7 +77,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 4.5
+          "score": 4.3
         }
       ]
     },
@@ -105,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.7
+          "score": 2.5
         }
       ]
     },
@@ -133,7 +133,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 6.7
+          "score": 6.5
         },
         {
           "title": "“남들과 비교는 숙명, 저는 니체·머스크와 해요”…철학 유튜버의 생존법",
@@ -159,7 +159,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 6.4
+          "score": 6.2
         },
         {
           "title": "Philosophers’ Imprint Adopts Ethical Guidelines for Authors and Reviewers",
@@ -185,7 +185,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.1
+          "score": 4.9
         }
       ]
     },
@@ -200,8 +200,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 187,
+      "poolSize": 183,
       "items": [
+        {
+          "title": "그라타주 회화 전시 '조종숙 초대전'…2026 울주아트 대미 장식",
+          "link": "https://www.yna.co.kr/view/AKR20261224054800057",
+          "summary": "(울산=연합뉴스) 장영은 기자 = 울주문화재단은 울주문화예술회관에서 올해 마지막 '2026 울주아트 지역작가 초대전'으로 '조종숙 초대전'을 개...",
+          "publishedAt": "2026-12-26T02:10:01.000Z",
+          "image": "https://img.yna.co.kr/photo/cms/2025/06/13/72/PCM20250613000072990_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 7.4
+        },
         {
           "title": "마흔 넘어 그림 팔아 ‘빠리’로···거장들은 왜 그토록 파리를 꿈꿨나",
           "link": "https://www.khan.co.kr/article/202612250600021/",
@@ -213,7 +226,7 @@
           "candidates": [
             "art"
           ],
-          "score": 6.9
+          "score": 6.7
         },
         {
           "title": "해방 이후, ‘한국 사진예술’의 길을 갈고닦은 6인[카메라 워크 K]",
@@ -226,7 +239,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.1
+          "score": 3.9
         },
         {
           "title": "서울시, 올해 장애학생 등 5천902명에 박물관·미술관 관람 지원",
@@ -239,7 +252,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4
+          "score": 3.9
         },
         {
           "title": "접골원 운영하다 다시 붓 든 이영일…수원시립미술관서 만나다",
@@ -252,20 +265,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4
-        },
-        {
-          "title": "[과학스냅] 과천과학관, 첨단기술관 재개관…수소에너지·AI 전시",
-          "link": "https://www.yna.co.kr/view/AKR20261224101100017",
-          "summary": "▲ 과천과학관은 24일부터 수소에너지 관련 전시 '아스코우, 그리고 삼척'과 인공지능(AI) 관련 전시 '역전파'를 진행한다. 이번 전시는 첨단...",
-          "publishedAt": "2026-12-24T05:24:41.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224101100017_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 3.6
+          "score": 3.8
         }
       ]
     }
