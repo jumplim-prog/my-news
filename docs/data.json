@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-25T09:47:01.103Z",
+  "builtAt": "2026-12-26T00:48:41.279Z",
   "cards": [
     {
       "id": "econ",
@@ -12,7 +12,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 328,
+      "poolSize": 330,
       "items": [
         {
           "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
@@ -25,7 +25,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.1
         },
         {
           "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
@@ -38,7 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.3
+          "score": 7
         },
         {
           "title": "원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
@@ -51,7 +51,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 6.9
+          "score": 6.6
         },
         {
           "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
@@ -67,17 +67,17 @@
           "score": 6.5
         },
         {
-          "title": "“소득 60%가 이자로 빠져”…집값 낮추는 금리인상, 취약 자영업자는 비명",
-          "link": "https://www.mk.co.kr/news/economy/12241817",
-          "summary": "한국은행 금융안정보고서 올해 세차례 금리 올린 한은 “전국 집값 5.4% 하락 추정” 자영업자 부실 위험도 커져 年이자부담 1700만원 달해한국은행이 기준금리를 0.75%포인트 올..",
-          "publishedAt": "2026-12-23T21:06:00.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261223.2d8c1b35f0b9403596fb4ab93e09bffb_R.jpg",
+          "title": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
+          "link": "https://www.mk.co.kr/news/economy/12243112",
+          "summary": "예대 금리차, 1998년 이후 최저 연체율은 4년 만에 두 배 껑충은행들의 실적 악화 우려가 커지고 있다. 예대 금리 차이가 28년 만에 가장 낮은 수준으로 줄어든 영향이다. 26..",
+          "publishedAt": "2026-12-26T00:05:45.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.fa0e271955e449a1b5fe7bb0b89486b5_R.jpg",
           "sourceName": "매일경제",
           "sourceId": "mk-economy",
           "candidates": [
             "econ"
           ],
-          "score": 5.2
+          "score": 4.5
         }
       ]
     },
@@ -92,21 +92,8 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 184,
+      "poolSize": 168,
       "items": [
-        {
-          "title": "목포 반야사 진각 스님, 국민훈장 석류장 수훈",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339830",
-          "summary": "목포 반야사 주지 진각 스님이 평화통일 기반 조성과 국가·사회 발전에 기여한 공로로 국민훈장 석류장을 수훈했다.진각 스님은 12월 17일 서울 백범김구기념관에서 열린 정부포상식에서 국민훈장 석류장을 받았다. 스님은 민주평화통일자문회의 상임위원으로 활동하며 국민적 통일 공감대 확산과 지역사회 화합에 기여한 공로를 인정받았다.진각 스님은 현재 민주평화통일자문회…",
-          "publishedAt": "2026-12-22T12:11:29.000Z",
-          "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 3.1
-        },
         {
           "title": "쿠무다 개원 13주년·대운사 16주년 기념법회 봉행…“도심 도량은 세상 잇는 징검다리”",
           "link": "https://www.beopbo.com/news/articleView.html?idxno=339892",
@@ -118,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3
+          "score": 2.7
         }
       ]
     },
@@ -133,7 +120,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 146,
+      "poolSize": 147,
       "items": [
         {
           "title": "[신간] ‘AI에게 던진 철학자의 질문: AI와 나눈 아주 불편한 대화’ 출간",
@@ -143,19 +130,6 @@
           "image": "",
           "sourceName": "교수신문",
           "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 7
-        },
-        {
-          "title": "The Methods of Ethics: The Poem",
-          "link": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/",
-          "summary": "While Derek Parfit seems to have thought Henry Sidwick’s The Methods of Ethics was the greatest book in the history of moral philosophy, as Aaron […] The post The Methods of Ethics: The Poem appeared…",
-          "publishedAt": "2026-12-23T17:41:21.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/12/Sidgwick-Henry-smiling.jpg",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
           "candidates": [
             "philosophy"
           ],
@@ -173,6 +147,19 @@
             "philosophy"
           ],
           "score": 6.5
+        },
+        {
+          "title": "The Methods of Ethics: The Poem",
+          "link": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/",
+          "summary": "While Derek Parfit seems to have thought Henry Sidwick’s The Methods of Ethics was the greatest book in the history of moral philosophy, as Aaron […] The post The Methods of Ethics: The Poem appeared…",
+          "publishedAt": "2026-12-23T17:41:21.000Z",
+          "image": "https://dailynous.com/wp-content/uploads/2026/12/Sidgwick-Henry-smiling.jpg",
+          "sourceName": "Daily Nous",
+          "sourceId": "dailynous",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 6.4
         },
         {
           "title": "Philosophers’ Imprint Adopts Ethical Guidelines for Authors and Reviewers",
@@ -198,7 +185,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.4
+          "score": 5.1
         }
       ]
     },
@@ -213,7 +200,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 194,
+      "poolSize": 187,
       "items": [
         {
           "title": "마흔 넘어 그림 팔아 ‘빠리’로···거장들은 왜 그토록 파리를 꿈꿨나",
@@ -226,7 +213,7 @@
           "candidates": [
             "art"
           ],
-          "score": 7.2
+          "score": 6.9
         },
         {
           "title": "해방 이후, ‘한국 사진예술’의 길을 갈고닦은 6인[카메라 워크 K]",
@@ -239,7 +226,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.4
+          "score": 4.1
         },
         {
           "title": "서울시, 올해 장애학생 등 5천902명에 박물관·미술관 관람 지원",
@@ -252,7 +239,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.3
+          "score": 4
         },
         {
           "title": "접골원 운영하다 다시 붓 든 이영일…수원시립미술관서 만나다",
@@ -265,7 +252,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.3
+          "score": 4
         },
         {
           "title": "[과학스냅] 과천과학관, 첨단기술관 재개관…수소에너지·AI 전시",
@@ -278,7 +265,7 @@
           "candidates": [
             "art"
           ],
-          "score": 3.9
+          "score": 3.6
         }
       ]
     }
