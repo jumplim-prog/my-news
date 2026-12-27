@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-27T00:18:04.915Z",
+  "builtAt": "2026-12-27T09:44:09.520Z",
   "cards": [
     {
       "id": "econ",
@@ -12,8 +12,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 331,
+      "poolSize": 325,
       "items": [
+        {
+          "title": "한은 \"내년 물가 상당기간 2% 웃돌것\"",
+          "link": "https://www.mk.co.kr/news/economy/12243735",
+          "summary": "한국은행이 내년 물가상승률이 상당 기간 목표치인 2%를 웃돌 것으로 내다봤다. 물가 상승 압력이 지속되면서 추가 금리 인상 가능성을 열어둔 것으로 해석된다. 한은은 27일 내놓은 ..",
+          "publishedAt": "2026-12-27T08:17:58.000Z",
+          "image": "",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.5
+        },
         {
           "title": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(끝)",
           "link": "https://www.yna.co.kr/view/AKR20261225024700008",
@@ -25,7 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.5
+          "score": 7.3
         },
         {
           "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
@@ -38,37 +51,24 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.2
         },
         {
-          "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261225043000002",
-          "summary": "(",
-          "publishedAt": "2026-12-25T06:44:45.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225043000002_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.6
-        },
-        {
-          "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
-          "link": "https://www.yna.co.kr/view/AKR20261225016900009",
-          "summary": "(서울=연합뉴스) 정주호 기자 = 미국 달러화가 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 2022년 이후 최대 연간 상승률 기...",
-          "publishedAt": "2026-12-24T23:59:42.000Z",
-          "image": "https://img.yna.co.kr/photo/reuters/2026/12/22/PRU20261222029601009_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
+          "title": "고금리에 고전했던 채권시장, 내년 미래대응기금이 매수세 불붙일까?",
+          "link": "https://www.hani.co.kr/arti/economy/finance/1293807.html",
+          "summary": "",
+          "publishedAt": null,
+          "image": "",
+          "sourceName": "한겨레",
+          "sourceId": "hani-economy",
           "candidates": [
             "econ"
           ],
           "score": 6.5
         },
         {
-          "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
-          "link": "https://www.hani.co.kr/arti/economy/economy_general/1293668.html",
+          "title": "한은, 새해도 통화 긴축 유지…기준금리 추가 인상 시사",
+          "link": "https://www.hani.co.kr/arti/economy/economy_general/1293801.html",
           "summary": "",
           "publishedAt": null,
           "image": "",
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 151,
+      "poolSize": 145,
       "items": [
         {
           "title": "동서양 철학과 현대 뇌과학으로 무아 조명",
@@ -105,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.7
+          "score": 4.5
         },
         {
           "title": "14. 구법의 내비게이션 ‘반야심경’",
@@ -118,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.7
+          "score": 4.5
         },
         {
           "title": "225.나말여초 사회변화와 불교(20) (1) ‘사산비명’과 선종사연구(20)",
@@ -131,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.2
+          "score": 3
         },
         {
           "title": "쿠무다 개원 13주년·대운사 16주년 기념법회 봉행…“도심 도량은 세상 잇는 징검다리”",
@@ -144,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.2
+          "score": 2
         }
       ]
     },
@@ -172,7 +172,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 6.2
+          "score": 6
         },
         {
           "title": "The Methods of Ethics: The Poem",
@@ -211,7 +211,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.6
+          "score": 4.5
         },
         {
           "title": "Stanley on Philosophy Today",
@@ -239,7 +239,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 171,
+      "poolSize": 154,
       "items": [
         {
           "title": "그라타주 회화 전시 '조종숙 초대전'…2026 울주아트 대미 장식",
@@ -252,7 +252,7 @@
           "candidates": [
             "art"
           ],
-          "score": 7
+          "score": 6.8
         },
         {
           "title": "마흔 넘어 그림 팔아 ‘빠리’로···거장들은 왜 그토록 파리를 꿈꿨나",
@@ -265,7 +265,7 @@
           "candidates": [
             "art"
           ],
-          "score": 6.4
+          "score": 6.2
         },
         {
           "title": "화천산천어축제 서막 '선등거리'·실내얼음조각광장 개장",
@@ -278,7 +278,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.2
+          "score": 4
         },
         {
           "title": "해방 이후, ‘한국 사진예술’의 길을 갈고닦은 6인[카메라 워크 K]",
@@ -291,7 +291,7 @@
           "candidates": [
             "art"
           ],
-          "score": 3.6
+          "score": 3.4
         },
         {
           "title": "서울시, 올해 장애학생 등 5천902명에 박물관·미술관 관람 지원",
@@ -304,7 +304,7 @@
           "candidates": [
             "art"
           ],
-          "score": 3.5
+          "score": 3.3
         }
       ]
     }
