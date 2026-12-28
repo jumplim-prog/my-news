@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-28T00:29:51.288Z",
+  "builtAt": "2026-12-28T10:44:35.961Z",
   "cards": [
     {
       "id": "econ",
@@ -12,8 +12,60 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 327,
+      "poolSize": 289,
       "items": [
+        {
+          "title": "쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고",
+          "link": "https://www.yna.co.kr/view/AKR20261228144600073",
+          "summary": "(도쿄=연합뉴스) 조성미 특파원 = 엔/달러 환율이 28일 미국의 쿠바 공습 소식이 전해지면서 5개월 만에 가장 높은 수준으로 상승했다.",
+          "publishedAt": "2026-12-28T08:41:54.000Z",
+          "image": "https://img.yna.co.kr/photo/cms/2023/01/19/83/PCM20230119000083990_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.5
+        },
+        {
+          "title": "“쿠바 공습 영향”…원·달러 환율 1340원 돌파",
+          "link": "https://www.mk.co.kr/news/economy/12244321",
+          "summary": "1330원대 후반 등락하던 환율 美 쿠바 공습 소식에 상승세원·달러 환율이 28일 미국의 쿠바 공습 소식에 1340원 선을 넘었다. 연합뉴스에 따르면 이날 서울 외환시장에서 미국 ..",
+          "publishedAt": "2026-12-28T08:07:07.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/28/news-p.v1.20261228.09b11e481f8b4859afb8cb25660c213a_R.jpeg",
+          "sourceName": "매일경제",
+          "sourceId": "mk-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "원/달러 환율 1.7원 상승…장중 1,340원선 근접",
+          "link": "https://www.yna.co.kr/view/AKR20261228125600002",
+          "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율이 28일 미중 반도체 갈등 재점화 우려 속에 상승해 장중 한때 1,340원선에 육박했다.",
+          "publishedAt": "2026-12-28T07:16:55.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122814220001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "[외환] 원/달러 환율 1.7원 오른 1,335.8원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261228117300002",
+          "summary": "(",
+          "publishedAt": "2026-12-28T06:30:45.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228117300002_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
         {
           "title": "한은 \"내년 물가 상당기간 2% 웃돌것\"",
           "link": "https://www.mk.co.kr/news/economy/12243735",
@@ -25,59 +77,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.2
-        },
-        {
-          "title": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(끝)",
-          "link": "https://www.yna.co.kr/view/AKR20261225024700008",
-          "summary": "(서울=연합뉴스) 강수지 기자 = 올해 채권시장은 기준금리 인하 기대가 인상으로 뒤집히며 큰 진폭을 겪었다.",
-          "publishedAt": "2026-12-26T22:02:10.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225024700008_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
           "score": 6.9
-        },
-        {
-          "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
-          "link": "https://www.yna.co.kr/view/AKR20261226045500002",
-          "summary": "(세종=연합뉴스) 정책팀 = 국내 주요 경제연구기관장들은 내년 미국과 한국의 기준금리가 추가로 오르는 반면 원/달러 환율은 1,300원대 초반으...",
-          "publishedAt": "2026-12-26T20:47:05.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502220001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.9
-        },
-        {
-          "title": "고금리에 고전했던 채권시장, 내년 미래대응기금이 매수세 불붙일까?",
-          "link": "https://www.hani.co.kr/arti/economy/finance/1293807.html",
-          "summary": "",
-          "publishedAt": null,
-          "image": "",
-          "sourceName": "한겨레",
-          "sourceId": "hani-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.5
-        },
-        {
-          "title": "한은, 새해도 통화 긴축 유지…기준금리 추가 인상 시사",
-          "link": "https://www.hani.co.kr/arti/economy/economy_general/1293801.html",
-          "summary": "",
-          "publishedAt": null,
-          "image": "",
-          "sourceName": "한겨레",
-          "sourceId": "hani-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.5
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 109,
+      "poolSize": 129,
       "items": [
         {
           "title": "동서양 철학과 현대 뇌과학으로 무아 조명",
@@ -105,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.2
+          "score": 3.9
         },
         {
           "title": "14. 구법의 내비게이션 ‘반야심경’",
@@ -118,20 +118,20 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.2
+          "score": 3.9
         },
         {
-          "title": "도심 포교도량 불광사 송년 법회...“모든 인연이 우리의 선지식”",
-          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127225",
-          "summary": "연말을 맞아 한 해를 마무리하는 송년 행사들이 곳곳에서 이어지는 가운데 도심 포교도량 서울 잠실 불광사 사부대중도 병오년 한 해를 되돌아보고 새해 각오를 다지는 자리를 마련했습니다.불광사 창건주 광덕스님의 전법 원력을 잇는 ‘마하반야바라밀 릴레이 대법회’도 1년간의 대장정을 마무리했습니다.전경윤 기잡니다. 법당 안에서 스님과 불자들이 두 손을 가지런히 모은…",
-          "publishedAt": "2026-12-28T07:00:00.000Z",
+          "title": "대한불자가수회, 새해 음성포교 원력 다져",
+          "link": "https://www.beopbo.com/news/articleView.html?idxno=339935",
+          "summary": "대한불자가수회가 한 해의 활동을 돌아보고 새해 음성포교에 더욱 매진할 것을 다짐했다.대한불자가수회(회장 나운하)는 12월 28일 서울 강동구 천호동 오즈라이브카페에서 송년법회를 봉행했다. 법회에는 나운하 회장과 탤런트 김경애, 김하림 홍보대사, 총괄단장 가인화, 박현진 후원회장 등 회원과 불자들이 참석했으며 선선호 사무총장의 사회로 삼귀의례, 반야심경, 회…",
+          "publishedAt": "2026-12-28T13:00:08.000Z",
           "image": "",
-          "sourceName": "BBS 불교방송",
-          "sourceId": "bbs-news",
+          "sourceName": "법보신문",
+          "sourceId": "beopbo",
           "candidates": [
             "buddhism"
           ],
-          "score": 3.1
+          "score": 3
         },
         {
           "title": "부산 복천사 아난다불교대학, 제2회 졸업 및 수료식",
@@ -144,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.7
+          "score": 2.5
         },
         {
           "title": "225.나말여초 사회변화와 불교(20) (1) ‘사산비명’과 선종사연구(20)",
@@ -157,7 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.7
+          "score": 2.4
         }
       ]
     },
@@ -174,19 +174,6 @@
       "scoredBy": "keyword",
       "poolSize": 149,
       "items": [
-        {
-          "title": "[신간] ‘AI에게 던진 철학자의 질문: AI와 나눈 아주 불편한 대화’ 출간",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=214154",
-          "summary": "대화형 AI(인공지능)와의 문답을 통해 AI의 정체성과 미래 사회의 변화를 조명한 김영숙 작가 겸 교수의 신간 ‘AI에게 던진 철학자의 질문: AI와 나눈 아주 불편한 대화’가 지난 21일 출간됐다. AI와 저자 간 대화 내용을 그대로 담고 해당 문답에 대한 탐구와 저자의 식견을 풀어내는 독특한 방식으로 구성된 책이다.영화 ‘터미네이터’, ‘매트릭스’ 시리…",
-          "publishedAt": "2026-12-24T10:11:45.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 6
-        },
         {
           "title": "The Methods of Ethics: The Poem",
           "link": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/",
@@ -214,30 +201,43 @@
           "score": 6
         },
         {
-          "title": "Nietzsche’s Life and Works",
-          "link": "https://plato.stanford.edu/entries/nietzsche-life-works/",
-          "summary": "[Revised entry by Robert Wicks on December 23, 2026. Changes to: Main text, Bibliography] Friedrich Nietzsche (1844 - 1900) was a German philosopher of the late 19th century who challenged the foundat…",
-          "publishedAt": "2026-12-24T05:44:35.000Z",
+          "title": "글로벌사우스 시대…해외지역학, ‘무엇을 얻을까’ 넘어 ‘인문학적 전환’을",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=214201",
+          "summary": "실용주의 계산과 시혜적 시선의 이분법에 갇힌 지역학…현지인의 내면과 역사적 트라우마 성찰해야미국 중심의 일극 체제가 흔들리고 세계 질서가 다극화로 재편되면서 ‘글로벌사우스(Global South)’가 시대적 화두로 부상했다. 글로벌사우스는 단순히 남반구에 위치한 개발도상국들의 지리적 집합이 아니다. 서구 중심의 근대성과 자본주의 세계화 과정에서 주변부로 밀…",
+          "publishedAt": "2026-12-28T14:49:03.000Z",
           "image": "",
-          "sourceName": "Stanford Encyclopedia",
-          "sourceId": "stanford-sep",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
           "candidates": [
             "philosophy"
           ],
-          "score": 4.5
+          "score": 4.6
         },
         {
-          "title": "Stanley on Philosophy Today",
-          "link": "https://dailynous.com/2026/12/21/stanley-on-philosophy-today/",
-          "summary": "Jason Stanley (Toronto), interviewed by Clifford Sosis (Coastal Carolina) at What Is It Like to Be a Philosopher? , discusses his life, his education, his […] The post Stanley on Philosophy Today appe…",
-          "publishedAt": "2026-12-21T11:30:00.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/12/stanley-AI-analytic-philosophers.png",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
+          "title": "공상에서 과학으로",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=214209",
+          "summary": "한국 초기 사회주의 연구는 주로 조직과 투쟁을 다룬 운동사에 머물러 있었다. 이 책은 당대 활동가들이 맑스주의를 어떻게 읽고 이해했는지를 파고든 사상사 연구서다. 1910년대 중반부터 코민테른 ‘12월 테제’가 나온 1928년까지를 다룬다. 김철수그룹과 전진사·신생활사 그룹의 기관지와 번역물, 물산장려논쟁 등을 분석해 여러 갈래의 사회주의 사조가 맑스주의로…",
+          "publishedAt": "2026-12-28T14:24:41.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
           "candidates": [
             "philosophy"
           ],
-          "score": 4.5
+          "score": 4.6
+        },
+        {
+          "title": "뇌 전쟁",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=214203",
+          "summary": "뇌와 컴퓨터를 잇는 기술이 임상 현장에 들어서면서 머릿속 생각마저 데이터로 수집되는 시대가 열리고 있다. 미국 듀크대 교수이자 신경윤리학자인 저자는 뇌에 대한 통제권을 지킬 새로운 인권으로 ‘인지적 자유’를 제안한다. 정신적 프라이버시와 사상의 자유, 자기 결정권을 묶은 개념이다. 1부는 속마음을 읽어내는 뇌 추적 기술을, 2부는 인지 기능의 향상과 억제,…",
+          "publishedAt": "2026-12-28T14:24:41.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.6
         }
       ]
     },
@@ -252,27 +252,27 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 149,
+      "poolSize": 155,
       "items": [
         {
-          "title": "그라타주 회화 전시 '조종숙 초대전'…2026 울주아트 대미 장식",
-          "link": "https://www.yna.co.kr/view/AKR20261224054800057",
-          "summary": "(울산=연합뉴스) 장영은 기자 = 울주문화재단은 울주문화예술회관에서 올해 마지막 '2026 울주아트 지역작가 초대전'으로 '조종숙 초대전'을 개...",
-          "publishedAt": "2026-12-26T02:10:01.000Z",
-          "image": "https://img.yna.co.kr/photo/cms/2025/06/13/72/PCM20250613000072990_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
+          "title": "국립현대미술관 학예연구실장에 류지연 임명",
+          "link": "https://www.khan.co.kr/article/202612281005001/",
+          "summary": "류지연 국립현대미술관 학예연구실장국립현대미술관은 신임 학예연구실장으로 류지연 소장품자료과장(54)을 임명했다고 28일 밝혔다.류 신임 실장은 대구가톨릭대 예술학과를 졸업한 뒤 영남대 미학미술사학과에서 석사 학위를 받았으며, 서울대에서 미술경영학으로 박사 학위를 취득했다. 1996년부터 국립현대미술관에서 학예 연구직으로 근무하며 약 30년간 전시 기획, 조사…",
+          "publishedAt": "2026-12-28T01:05:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
           "candidates": [
             "art"
           ],
-          "score": 6.5
+          "score": 7.3
         },
         {
-          "title": "[2027 미술계] 칸딘스키부터 곰리 초대형 설치작까지…전시열기 잇는다",
-          "link": "https://www.yna.co.kr/view/AKR20261224108900005",
-          "summary": "(서울=연합뉴스) 박의래 기자 = 올해 국내외 거장들의 전시와 주요 비엔날레에 관람객이 몰리며 활기를 띤 미술계가 내년에도 대규모 전시를 이어간...",
-          "publishedAt": "2026-12-27T22:00:10.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/01/PYH2026090110060001300_P2.jpg",
+          "title": "한·일 도예 명품 한자리에…양산 법기리 요지 전시 개막",
+          "link": "https://www.yna.co.kr/view/AKR20261228124500052",
+          "summary": "(양산=연합뉴스) 박정헌 기자 = 경남도는 양산시립박물관에서 '2026년 법기리 요지 명품 전시 및 초대작가전'을 개최한다고 28일 밝혔다.",
+          "publishedAt": "2026-12-28T07:10:57.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228124500052_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
@@ -281,43 +281,43 @@
           "score": 5.9
         },
         {
-          "title": "충주서 40여년 활동 이광주 사진작가, 작품 4천235점 기증",
-          "link": "https://www.yna.co.kr/view/AKR20261228033300064",
-          "summary": "(충주=연합뉴스) 박재천 기자 = 충북 충주시는 이광주 사진작가가 사진·동영상 디지털 원본 파일과 인화 사진(1점) 4천235점을 기증했다고 2...",
-          "publishedAt": "2026-12-28T00:24:12.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228033300064_01_i_P2.jpg",
+          "title": "원주한지테마파크, 새해 첫 전시 '비움과 염원 사이'",
+          "link": "https://www.yna.co.kr/view/AKR20261228039500062",
+          "summary": "(원주=연합뉴스) 임보연 기자 = 강원 원주한지테마파크가 새해 첫 기획전시로 한지와 빛을 결합한 김정순 작가의 초대전 '비움과 염원 사이'를 선...",
+          "publishedAt": "2026-12-28T00:32:59.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228039500062_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.5
+          "score": 5.8
         },
         {
-          "title": "화천산천어축제 서막 '선등거리'·실내얼음조각광장 개장",
-          "link": "https://www.yna.co.kr/view/AKR20261226047600062",
-          "summary": "(화천=연합뉴스) 이상학 기자 = 국내 대표 겨울축제중 하나인 화천산천어축제가 내년 1월 9일 개막을 앞두고 26일 오후 선등거리 점등식과 실내...",
-          "publishedAt": "2026-12-26T10:15:11.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226047600062_01_i_P2.jpg",
+          "title": "올해 미술품 경매사 7곳 낙찰총액 1천741억…불황 탈출은 '아직'",
+          "link": "https://www.yna.co.kr/view/AKR20261228121900005",
+          "summary": "(서울=연합뉴스) 김예나 기자 = 올해 국내 미술품 경매시장의 낙찰총액이 1천700억원을 넘어선 것으로 집계됐다.",
+          "publishedAt": "2026-12-28T07:07:39.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228121900005_02_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 3.7
+          "score": 4.4
         },
         {
-          "title": "해방 이후, ‘한국 사진예술’의 길을 갈고닦은 6인[카메라 워크 K]",
-          "link": "https://www.khan.co.kr/article/202612251454001/",
-          "summary": "‘확산의 물결’ 기획전 정희섭 등 작품 158점 선봬성탄절인 25일 서울 도봉구 창동 서울시립 사진미술관에서 시민들이 <확산의 물결> 사진전을 관람하고 있다. 전시는 정희섭(1917-1971), 문선호(1923-1998), 이경모(1926-2001), 홍순태(1934-2016), 장진필(1936), 이은주(1945)까지 한국 사진예술의 제도적 ···",
-          "publishedAt": "2026-12-25T05:54:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-culture",
+          "title": "작가회의 \"AI 학습용 저작물, 출판권과 저작권 범위 구분해야\"",
+          "link": "https://www.yna.co.kr/view/AKR20261228115400005",
+          "summary": "(서울=연합뉴스) 양정우 기자 = 한국작가회의는 28일 \"인공지능(AI) 학습용 저작물에서 저작권과 출판권의 범위를 명확히 구분해야 한다\"고 촉...",
+          "publishedAt": "2026-12-28T06:34:35.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228115400005_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 3.1
+          "score": 4.4
         }
       ]
     }
