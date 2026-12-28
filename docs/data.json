@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-27T09:44:09.520Z",
+  "builtAt": "2026-12-28T00:29:51.288Z",
   "cards": [
     {
       "id": "econ",
@@ -12,7 +12,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 325,
+      "poolSize": 327,
       "items": [
         {
           "title": "한은 \"내년 물가 상당기간 2% 웃돌것\"",
@@ -25,7 +25,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.5
+          "score": 7.2
         },
         {
           "title": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(끝)",
@@ -38,7 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.3
+          "score": 6.9
         },
         {
           "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
@@ -51,7 +51,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.2
+          "score": 6.9
         },
         {
           "title": "고금리에 고전했던 채권시장, 내년 미래대응기금이 매수세 불붙일까?",
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 145,
+      "poolSize": 109,
       "items": [
         {
           "title": "동서양 철학과 현대 뇌과학으로 무아 조명",
@@ -105,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.5
+          "score": 4.2
         },
         {
           "title": "14. 구법의 내비게이션 ‘반야심경’",
@@ -118,7 +118,33 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.5
+          "score": 4.2
+        },
+        {
+          "title": "도심 포교도량 불광사 송년 법회...“모든 인연이 우리의 선지식”",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127225",
+          "summary": "연말을 맞아 한 해를 마무리하는 송년 행사들이 곳곳에서 이어지는 가운데 도심 포교도량 서울 잠실 불광사 사부대중도 병오년 한 해를 되돌아보고 새해 각오를 다지는 자리를 마련했습니다.불광사 창건주 광덕스님의 전법 원력을 잇는 ‘마하반야바라밀 릴레이 대법회’도 1년간의 대장정을 마무리했습니다.전경윤 기잡니다. 법당 안에서 스님과 불자들이 두 손을 가지런히 모은…",
+          "publishedAt": "2026-12-28T07:00:00.000Z",
+          "image": "",
+          "sourceName": "BBS 불교방송",
+          "sourceId": "bbs-news",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3.1
+        },
+        {
+          "title": "부산 복천사 아난다불교대학, 제2회 졸업 및 수료식",
+          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445511",
+          "summary": "부산 영도 복천사가 부처님의 가르침을 배우고 전통 불교문화의 가치를 계승해 나갈 재가불자들의 새로운 출발을 축하하는 자리를 마련했다.복천사(주지 혜진스님)는 12월26일 경내에서 ‘아난다불교대학 제2회 졸업식 및 수료식’을 개최했다.이날 행사는 촛불 밝히기와 삼귀의례, 한글반야심경 봉독을 시작으로 학장 혜진스님의 졸업 축하 인사, 축사, 학사보고, 시상식,…",
+          "publishedAt": "2026-12-27T11:31:13.000Z",
+          "image": "",
+          "sourceName": "불교신문",
+          "sourceId": "ibulgyo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 2.7
         },
         {
           "title": "225.나말여초 사회변화와 불교(20) (1) ‘사산비명’과 선종사연구(20)",
@@ -131,20 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3
-        },
-        {
-          "title": "쿠무다 개원 13주년·대운사 16주년 기념법회 봉행…“도심 도량은 세상 잇는 징검다리”",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339892",
-          "summary": "부산 송정 바닷가의 하얀 연꽃 쿠무다가 경주와 명지로 뿌리를 뻗기 위한 원력을 세웠다.부산 대운사(주지 주석 스님) 개원 16주년과 문화예술명상도량 쿠무다 개원 13주년 기념법회가 12월 24일 부산 해운대구 송정동 쿠무다 명상문화센터 지하 1층 콘서트홀에서 봉행됐다.이날 법회에서는 법문과 치사를 한 조계종 전계대화상 범석수불 대종사를 비롯해 금정총림 범어…",
-          "publishedAt": "2026-12-25T08:13:51.000Z",
-          "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2
+          "score": 2.7
         }
       ]
     },
@@ -159,7 +172,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 147,
+      "poolSize": 149,
       "items": [
         {
           "title": "[신간] ‘AI에게 던진 철학자의 질문: AI와 나눈 아주 불편한 대화’ 출간",
@@ -239,7 +252,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 154,
+      "poolSize": 149,
       "items": [
         {
           "title": "그라타주 회화 전시 '조종숙 초대전'…2026 울주아트 대미 장식",
@@ -252,20 +265,33 @@
           "candidates": [
             "art"
           ],
-          "score": 6.8
+          "score": 6.5
         },
         {
-          "title": "마흔 넘어 그림 팔아 ‘빠리’로···거장들은 왜 그토록 파리를 꿈꿨나",
-          "link": "https://www.khan.co.kr/article/202612250600021/",
-          "summary": "문신·이성자·김환기·김창열…‘중견’ 인정받던 한국 작가들일본서 미술 배우며 프랑스 유학 꿈꿔 해방·전후 “그 빛을 직접 봐야겠다” 도불 후 다시 본 ‘고국과 나’낯선 땅서 싶어진 예술세계지난 15일 서울 국립현대미술관 덕수궁관에서 열린 ‘파리의 이방인’전시 기자간담회에서 참석자가 작품을 살펴보고 있다. 연합뉴스‘파리(巴里)의 이방인’ 전시 모습. 국립현··…",
-          "publishedAt": "2026-12-24T21:00:02.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-culture",
+          "title": "[2027 미술계] 칸딘스키부터 곰리 초대형 설치작까지…전시열기 잇는다",
+          "link": "https://www.yna.co.kr/view/AKR20261224108900005",
+          "summary": "(서울=연합뉴스) 박의래 기자 = 올해 국내외 거장들의 전시와 주요 비엔날레에 관람객이 몰리며 활기를 띤 미술계가 내년에도 대규모 전시를 이어간...",
+          "publishedAt": "2026-12-27T22:00:10.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/01/PYH2026090110060001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 6.2
+          "score": 5.9
+        },
+        {
+          "title": "충주서 40여년 활동 이광주 사진작가, 작품 4천235점 기증",
+          "link": "https://www.yna.co.kr/view/AKR20261228033300064",
+          "summary": "(충주=연합뉴스) 박재천 기자 = 충북 충주시는 이광주 사진작가가 사진·동영상 디지털 원본 파일과 인화 사진(1점) 4천235점을 기증했다고 2...",
+          "publishedAt": "2026-12-28T00:24:12.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228033300064_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.5
         },
         {
           "title": "화천산천어축제 서막 '선등거리'·실내얼음조각광장 개장",
@@ -278,7 +304,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4
+          "score": 3.7
         },
         {
           "title": "해방 이후, ‘한국 사진예술’의 길을 갈고닦은 6인[카메라 워크 K]",
@@ -291,20 +317,7 @@
           "candidates": [
             "art"
           ],
-          "score": 3.4
-        },
-        {
-          "title": "서울시, 올해 장애학생 등 5천902명에 박물관·미술관 관람 지원",
-          "link": "https://www.yna.co.kr/view/AKR20261225023800004",
-          "summary": "(서울=연합뉴스) 김동규 기자 = 서울시는 올해 장애학생의 박물관·미술관 관람을 지원하는 '서울시와 함께하는 특별한 동행' 사업에 서울 지역 특...",
-          "publishedAt": "2026-12-25T02:15:01.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225023800004_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 3.3
+          "score": 3.1
         }
       ]
     }
