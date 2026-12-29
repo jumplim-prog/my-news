@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-29T03:24:28.757Z",
+  "builtAt": "2026-12-29T16:54:52.514Z",
   "cards": [
     {
       "id": "econ",
@@ -12,72 +12,72 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 340,
+      "poolSize": 341,
       "items": [
         {
-          "title": "“쿠바 공습 영향”…원·달러 환율 1340원 돌파",
-          "link": "https://www.mk.co.kr/news/economy/12244321",
-          "summary": "1330원대 후반 등락하던 환율 美 쿠바 공습 소식에 상승세원·달러 환율이 28일 미국의 쿠바 공습 소식에 1340원 선을 넘었다. 연합뉴스에 따르면 이날 서울 외환시장에서 미국 ..",
-          "publishedAt": "2026-12-28T08:07:07.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/28/news-p.v1.20261228.09b11e481f8b4859afb8cb25660c213a_R.jpeg",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
+          "title": "국고채 금리, 증시 반등과 외인 매도에 일제히 상승",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915119",
+          "summary": "▲ 국고채국고채 금리가 증시 반등과 외국인 국채선물 매도 등에 힘입어 일제히 상승했습니다.오늘 서울 채권시장에서 3년 만기 국고채 금…",
+          "publishedAt": "2026-12-29T09:10:00.000Z",
+          "image": "https://img.sbs.co.kr/newimg/news/20261111/202240032_1280.jpg",
+          "sourceName": "SBS",
+          "sourceId": "sbs-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.1
+          "score": 7.3
         },
         {
-          "title": "한은 \"내년 물가 상당기간 2% 웃돌것\"",
-          "link": "https://www.mk.co.kr/news/economy/12243735",
-          "summary": "한국은행이 내년 물가상승률이 상당 기간 목표치인 2%를 웃돌 것으로 내다봤다. 물가 상승 압력이 지속되면서 추가 금리 인상 가능성을 열어둔 것으로 해석된다. 한은은 27일 내놓은 ..",
-          "publishedAt": "2026-12-27T08:17:58.000Z",
-          "image": "",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
+          "title": "원/달러 환율 5.5원 내린 1,330.3원…장중 2주 만에 최저",
+          "link": "https://www.yna.co.kr/view/AKR20261229140100002",
+          "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율이 29일 월말 수출업체의 달러 매도 물량 등의 영향으로 5원 넘게 하락했다.",
+          "publishedAt": "2026-12-29T07:10:57.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122915670001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
-          "score": 6.6
+          "score": 7.3
         },
         {
-          "title": "‘수출 1조달러’에도 ‘온기’ 걱정한 경제 3단체장…해법은 “규제 완화·제도 혁신”",
-          "link": "https://www.khan.co.kr/article/202612291200031/",
-          "summary": "손경식 “반도체 호황에 안주 말아야”최태원 “사람 투자”·류진 “표준국가”투자·채용 구체적 계획은 안 보여손경식 한국경영자총협회(경총) 회장(왼쪽부터), 최태원 대한상공회의소 회장, 류진 한국경제인협회(한경협) 회장. 경총·대한상의·한경협 제공경제 3단체장이 새해를 앞두고 나란히 성장의 온기를 고루 퍼뜨려야 한다는 화두를 꺼냈다. 사상 첫 수출 1조달러를…",
-          "publishedAt": "2026-12-29T03:00:03.000Z",
+          "title": "트럼프 “중·러 아닌 연준이 가장 위험한 적”···또 금리 인하 압박",
+          "link": "https://www.khan.co.kr/article/202612291356001/",
+          "summary": "도널드 트럼프 대통령이 28일(현지시간) 플로리다주 마러라고에서 열린 재향군인 법안 서명식에 참석하고 있다. AP연합뉴스도널드 트럼프 미국 대통령이 연방준비제도(Fed·연준)를 ‘미국 경제의 최대 위협’으로 지목하며 기준금리 인하를 거듭 압박했다.트럼프 대통령은 지난 27일(현지시간) 트루스소셜에 올린 글에서 “중국이나 러시아도 아닌 연준이 우리나라의 가장…",
+          "publishedAt": "2026-12-29T04:56:00.000Z",
           "image": "",
           "sourceName": "경향신문",
           "sourceId": "khan-economy",
           "candidates": [
             "econ"
           ],
-          "score": 4.5
+          "score": 7.3
         },
         {
-          "title": "11월 은행 주담대 금리 7개월 만에 하락…고정형 비중 40%대",
-          "link": "https://www.yna.co.kr/view/AKR20261229084700002",
-          "summary": "(서울=연합뉴스) 채새롬 기자 = 지난달 주택담보대출 금리가 7개월 만에 하락했다.",
-          "publishedAt": "2026-12-29T03:00:02.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/25/PYH2026102505950001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
+          "title": "‘수출 1조달러’ 시대에도 고달픈 민생…“온기 확산” 입 모은 경제3단체장",
+          "link": "https://www.khan.co.kr/article/202612292015005/",
+          "summary": "경총 “임금 개편” 한경협 “상생”상공회의소 “사람에 대한 투자”채용·투자 구체적 계획은 빠져경제 3단체장이 새해를 앞두고 나란히 성장의 온기를 고루 퍼뜨려야 한다는 화두를 꺼냈다. 사상 첫 수출 1조달러를 돌파했지만 그 성과가 경제 전반에 퍼지지 못하고 있다는 문제의식이다.해법으로는 규제 완화와 제도 혁신을 앞세웠다. ‘사람에 대한 투자’를 내세운 만큼,…",
+          "publishedAt": "2026-12-29T11:15:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-economy",
           "candidates": [
             "econ"
           ],
-          "score": 4.5
+          "score": 4.4
         },
         {
-          "title": "그칠 줄 모르는 엔저…日정부, 올해 환율 개입에 221조원 투입",
-          "link": "https://www.yna.co.kr/view/AKR20261229087700073",
-          "summary": "(도쿄=연합뉴스) 조성미 특파원 = 올해 일본 정부가 엔화의 급격한 가치 하락을 막기 위해 외환 시장에 개입하며 쓴 자금이 최소 27조엔(약 2...",
-          "publishedAt": "2026-12-29T02:52:05.000Z",
-          "image": "https://img.yna.co.kr/photo/cms/2022/06/10/38/PCM20220610000038990_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
+          "title": "내년 국고채 ‘220조원’ 1만원으로도 국채 투자",
+          "link": "https://www.khan.co.kr/article/202612292014015/",
+          "summary": "생산적금융 ISA에 담으면 비과세퇴직연금계좌에 5년물 추가 도입내년 국고채 총발행계획이 219조8000억원으로 확정됐다. 2분기부터는 개인의 국채투자 문턱도 낮아진다. 개인투자용 국채 최소 가입금액은 10만원에서 1만원으로 줄고, 생산적 금융 개인종합자산관리계좌(ISA)에서 개인투자용 국채에 투자해 비과세 혜택을 받을 수 있게 된다.재정경제부는 ‘2027년…",
+          "publishedAt": "2026-12-29T11:14:01.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-economy",
           "candidates": [
             "econ"
           ],
-          "score": 4.5
+          "score": 4.4
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 168,
+      "poolSize": 177,
       "items": [
         {
           "title": "[법인 스님의 문자반야] 70. 나의 부처는 어디로 가고 있는가",
@@ -105,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.6
+          "score": 4.4
         },
         {
           "title": "동서양 철학과 현대 뇌과학으로 무아 조명",
@@ -118,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.6
+          "score": 3.3
         },
         {
           "title": "14. 구법의 내비게이션 ‘반야심경’",
@@ -131,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.6
+          "score": 3.3
         },
         {
           "title": "백양사, 제23주기 서옹당 상순 대종사 추모다례재 봉행",
@@ -144,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.2
+          "score": 2.9
         },
         {
           "title": "대한불자가수회, 새해 음성포교 원력 다져",
@@ -157,7 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.7
+          "score": 2.4
         }
       ]
     },
@@ -175,19 +175,6 @@
       "poolSize": 146,
       "items": [
         {
-          "title": "Moral Sentimentalism",
-          "link": "https://plato.stanford.edu/entries/moral-sentimentalism/",
-          "summary": "[Revised entry by Antti Kauppinen on December 28, 2026. Changes to: Main text, Bibliography] For moral sentimentalists, our emotions and desires play a leading role in the anatomy of morality. Some be…",
-          "publishedAt": "2026-12-29T03:14:02.000Z",
-          "image": "",
-          "sourceName": "Stanford Encyclopedia",
-          "sourceId": "stanford-sep",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 6
-        },
-        {
           "title": "The Methods of Ethics: The Poem",
           "link": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/",
           "summary": "While Derek Parfit seems to have thought Henry Sidwick’s The Methods of Ethics was the greatest book in the history of moral philosophy, as Aaron […] The post The Methods of Ethics: The Poem appeared…",
@@ -201,6 +188,32 @@
           "score": 6
         },
         {
+          "title": "Moral Sentimentalism",
+          "link": "https://plato.stanford.edu/entries/moral-sentimentalism/",
+          "summary": "[Revised entry by Antti Kauppinen on December 28, 2026. Changes to: Main text, Bibliography] For moral sentimentalists, our emotions and desires play a leading role in the anatomy of morality. Some be…",
+          "publishedAt": "2026-12-29T03:14:02.000Z",
+          "image": "",
+          "sourceName": "Stanford Encyclopedia",
+          "sourceId": "stanford-sep",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 5.7
+        },
+        {
+          "title": "Philosophy Summer Programs 2027",
+          "link": "https://dailynous.com/2026/12/29/philosophy-summer-programs-2027/",
+          "summary": "Are you putting on a philosophy summer program, philosophy summer school, or philosophy camp in 2027? Listing your summer programs here at Daily Nous increases the chances […] The post Philosophy Summ…",
+          "publishedAt": "2026-12-29T15:58:16.000Z",
+          "image": "https://dailynous.com/wp-content/uploads/2026/12/summer-programs-2027-all-1024x731.jpg",
+          "sourceName": "Daily Nous",
+          "sourceId": "dailynous",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.5
+        },
+        {
           "title": "Nietzsche’s Life and Works",
           "link": "https://plato.stanford.edu/entries/nietzsche-life-works/",
           "summary": "[Revised entry by Robert Wicks on December 23, 2026. Changes to: Main text, Bibliography] Friedrich Nietzsche (1844 - 1900) was a German philosopher of the late 19th century who challenged the foundat…",
@@ -208,19 +221,6 @@
           "image": "",
           "sourceName": "Stanford Encyclopedia",
           "sourceId": "stanford-sep",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.5
-        },
-        {
-          "title": "Stanley on Philosophy Today",
-          "link": "https://dailynous.com/2026/12/21/stanley-on-philosophy-today/",
-          "summary": "Jason Stanley (Toronto), interviewed by Clifford Sosis (Coastal Carolina) at What Is It Like to Be a Philosopher? , discusses his life, his education, his […] The post Stanley on Philosophy Today appe…",
-          "publishedAt": "2026-12-21T11:30:00.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/12/stanley-AI-analytic-philosophers.png",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
           "candidates": [
             "philosophy"
           ],
@@ -237,7 +237,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.2
+          "score": 4
         }
       ]
     },
@@ -252,8 +252,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 162,
+      "poolSize": 171,
       "items": [
+        {
+          "title": "대전시립미술관장에 류철하 전 이응노미술관 대표",
+          "link": "https://www.yna.co.kr/view/AKR20261229102600063",
+          "summary": "(대전=연합뉴스) 이재림 기자 = 대전시는 대전시립미술관 신임 관장에 류철하(62) 전 이응노미술관 대표이사를 임명했다고 29일 밝혔다.",
+          "publishedAt": "2026-12-29T04:42:16.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229102600063_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 7.2
+        },
         {
           "title": "국립현대미술관 학예연구실장에 류지연 임명",
           "link": "https://www.khan.co.kr/article/202612281005001/",
@@ -265,59 +278,46 @@
           "candidates": [
             "art"
           ],
-          "score": 7
+          "score": 6.7
         },
         {
-          "title": "한·일 도예 명품 한자리에…양산 법기리 요지 전시 개막",
-          "link": "https://www.yna.co.kr/view/AKR20261228124500052",
-          "summary": "(양산=연합뉴스) 박정헌 기자 = 경남도는 양산시립박물관에서 '2026년 법기리 요지 명품 전시 및 초대작가전'을 개최한다고 28일 밝혔다.",
-          "publishedAt": "2026-12-28T07:10:57.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228124500052_01_i_P2.jpg",
+          "title": "오래 보아야 느낀다, 그 미묘한 차이…더현대 서울에서 만나는 조르조 모란디의 ‘꽃’",
+          "link": "https://www.khan.co.kr/article/202612292024005/",
+          "summary": "미국 샌프란시스코 현대미술관의 ‘RM x SFMOMA: Between You and Me’ 전시에 출품된 RM 소장 ‘꽃’. SFMOMA 제공방탄소년단 RM이 조용히 관람하고 간 전시 이번 전시 작품 닮은 RM 소장품 미국 샌프란시스코에서 전시 중 꽃·병·상자·항아리 등 정물 천착 색채·빛의 변화 담아낸 예술 세계 주전자 방향 바꾸며 20여점 ···",
+          "publishedAt": "2026-12-29T11:24:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.4
+        },
+        {
+          "title": "제8회 황금드래곤 문학상에 김민주·현찬양 작가",
+          "link": "https://www.yna.co.kr/view/AKR20261229153000005",
+          "summary": "(서울=연합뉴스) 양정우 기자 = 출판사 황금가지와 온라인 소설 플랫폼 브릿G는 '제8회 황금드래곤 문학상' 수상자로 '배니싱 트윈'의 김민주 ...",
+          "publishedAt": "2026-12-29T07:58:16.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229153000005_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 5.6
+          "score": 4.3
         },
         {
-          "title": "올해 미술품 경매사 7곳 낙찰총액 1천741억…불황 탈출은 '아직'",
-          "link": "https://www.yna.co.kr/view/AKR20261228121900005",
-          "summary": "(서울=연합뉴스) 김예나 기자 = 올해 국내 미술품 경매시장의 낙찰총액이 1천700억원을 넘어선 것으로 집계됐다.",
-          "publishedAt": "2026-12-28T07:07:39.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228121900005_02_i_P2.jpg",
+          "title": "내년 섬비엔날레 때 보령 원산도∼고대도 직항로 뚫린다",
+          "link": "https://www.yna.co.kr/view/AKR20261229146000063",
+          "summary": "(보령=연합뉴스) 정윤덕 기자 = 내년 4월부터 충남 보령에서 열리는 제1회 섬비엔날레의 조직위원회는 29일 충남도, 보령시, 신한해운과 '원산...",
+          "publishedAt": "2026-12-29T07:36:20.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229146000063_01_i_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.1
-        },
-        {
-          "title": "작가회의 \"AI 학습용 저작물, 출판권과 저작권 범위 구분해야\"",
-          "link": "https://www.yna.co.kr/view/AKR20261228115400005",
-          "summary": "(서울=연합뉴스) 양정우 기자 = 한국작가회의는 28일 \"인공지능(AI) 학습용 저작물에서 저작권과 출판권의 범위를 명확히 구분해야 한다\"고 촉...",
-          "publishedAt": "2026-12-28T06:34:35.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228115400005_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.1
-        },
-        {
-          "title": "가산동 57년 된 공장, '마리오 게임뮤지엄'으로 재탄생",
-          "link": "https://www.yna.co.kr/view/AKR20261229050200004",
-          "summary": "(서울=연합뉴스) 유한주 기자 = 서울 금천구 가산동의 57년 된 노후 공장이 게임·웹툰 등을 전시하고 체험할 수 있는 복합문화공간으로 탈바꿈한...",
-          "publishedAt": "2026-12-29T02:15:01.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229050200004_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 3
+          "score": 4.3
         }
       ]
     }
