@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-28T10:44:35.961Z",
+  "builtAt": "2026-12-29T03:24:28.757Z",
   "cards": [
     {
       "id": "econ",
@@ -12,21 +12,8 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 289,
+      "poolSize": 340,
       "items": [
-        {
-          "title": "쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고",
-          "link": "https://www.yna.co.kr/view/AKR20261228144600073",
-          "summary": "(도쿄=연합뉴스) 조성미 특파원 = 엔/달러 환율이 28일 미국의 쿠바 공습 소식이 전해지면서 5개월 만에 가장 높은 수준으로 상승했다.",
-          "publishedAt": "2026-12-28T08:41:54.000Z",
-          "image": "https://img.yna.co.kr/photo/cms/2023/01/19/83/PCM20230119000083990_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.5
-        },
         {
           "title": "“쿠바 공습 영향”…원·달러 환율 1340원 돌파",
           "link": "https://www.mk.co.kr/news/economy/12244321",
@@ -38,33 +25,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
-        },
-        {
-          "title": "원/달러 환율 1.7원 상승…장중 1,340원선 근접",
-          "link": "https://www.yna.co.kr/view/AKR20261228125600002",
-          "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율이 28일 미중 반도체 갈등 재점화 우려 속에 상승해 장중 한때 1,340원선에 육박했다.",
-          "publishedAt": "2026-12-28T07:16:55.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122814220001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.4
-        },
-        {
-          "title": "[외환] 원/달러 환율 1.7원 오른 1,335.8원(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261228117300002",
-          "summary": "(",
-          "publishedAt": "2026-12-28T06:30:45.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228117300002_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.4
+          "score": 7.1
         },
         {
           "title": "한은 \"내년 물가 상당기간 2% 웃돌것\"",
@@ -77,7 +38,46 @@
           "candidates": [
             "econ"
           ],
-          "score": 6.9
+          "score": 6.6
+        },
+        {
+          "title": "‘수출 1조달러’에도 ‘온기’ 걱정한 경제 3단체장…해법은 “규제 완화·제도 혁신”",
+          "link": "https://www.khan.co.kr/article/202612291200031/",
+          "summary": "손경식 “반도체 호황에 안주 말아야”최태원 “사람 투자”·류진 “표준국가”투자·채용 구체적 계획은 안 보여손경식 한국경영자총협회(경총) 회장(왼쪽부터), 최태원 대한상공회의소 회장, 류진 한국경제인협회(한경협) 회장. 경총·대한상의·한경협 제공경제 3단체장이 새해를 앞두고 나란히 성장의 온기를 고루 퍼뜨려야 한다는 화두를 꺼냈다. 사상 첫 수출 1조달러를…",
+          "publishedAt": "2026-12-29T03:00:03.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "11월 은행 주담대 금리 7개월 만에 하락…고정형 비중 40%대",
+          "link": "https://www.yna.co.kr/view/AKR20261229084700002",
+          "summary": "(서울=연합뉴스) 채새롬 기자 = 지난달 주택담보대출 금리가 7개월 만에 하락했다.",
+          "publishedAt": "2026-12-29T03:00:02.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/25/PYH2026102505950001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "그칠 줄 모르는 엔저…日정부, 올해 환율 개입에 221조원 투입",
+          "link": "https://www.yna.co.kr/view/AKR20261229087700073",
+          "summary": "(도쿄=연합뉴스) 조성미 특파원 = 올해 일본 정부가 엔화의 급격한 가치 하락을 막기 위해 외환 시장에 개입하며 쓴 자금이 최소 27조엔(약 2...",
+          "publishedAt": "2026-12-29T02:52:05.000Z",
+          "image": "https://img.yna.co.kr/photo/cms/2022/06/10/38/PCM20220610000038990_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 4.5
         }
       ]
     },
@@ -92,8 +92,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 129,
+      "poolSize": 168,
       "items": [
+        {
+          "title": "[법인 스님의 문자반야] 70. 나의 부처는 어디로 가고 있는가",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507120",
+          "summary": "우리는 흔히 깨달음이나 진리를 일상 너머에서 찾으려 한다. 고요한 산사나 경전 속에 그것이 있으리라 여긴다. 그러나 깨달음의 길은 우리가 살아가는 일상과 맞닿아 있다. 가까운 사람과의 갈등이나 예기치 않은 오해로 마음이 상하기도 한다. 누군가가 힘겹게 털어놓는 이야기 앞에서는 그 고통을 외면할 수도, 온전히 감당할 수도 없어 주저하게 된다. 그럴 때마다 마…",
+          "publishedAt": "2026-12-29T10:04:15.000Z",
+          "image": "",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 4.6
+        },
         {
           "title": "동서양 철학과 현대 뇌과학으로 무아 조명",
           "link": "https://www.beopbo.com/news/articleView.html?idxno=339911",
@@ -105,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.9
+          "score": 3.6
         },
         {
           "title": "14. 구법의 내비게이션 ‘반야심경’",
@@ -118,7 +131,20 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.9
+          "score": 3.6
+        },
+        {
+          "title": "백양사, 제23주기 서옹당 상순 대종사 추모다례재 봉행",
+          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445571",
+          "summary": "제18교구본사 백양사(주지 무공스님)는 12월28일 경내 대웅전과 조사전에서 ‘서옹당 상순 대종사 열반 23주기 추모다례재’를 봉행했다.이날 추모다례재에는 원로의원 성오스님과 주지 무공스님을 비롯해 문도스님과 백양사 본·말사 스님, 사부대중이 함께해 대종사의 생전 육성법문을 청해 듣고 치열했던 화두 참구의 수행정신을 되새겼다.대웅전에서 열린 추모법회에서 문…",
+          "publishedAt": "2026-12-29T11:28:56.000Z",
+          "image": "",
+          "sourceName": "불교신문",
+          "sourceId": "ibulgyo",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3.2
         },
         {
           "title": "대한불자가수회, 새해 음성포교 원력 다져",
@@ -131,33 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3
-        },
-        {
-          "title": "부산 복천사 아난다불교대학, 제2회 졸업 및 수료식",
-          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445511",
-          "summary": "부산 영도 복천사가 부처님의 가르침을 배우고 전통 불교문화의 가치를 계승해 나갈 재가불자들의 새로운 출발을 축하하는 자리를 마련했다.복천사(주지 혜진스님)는 12월26일 경내에서 ‘아난다불교대학 제2회 졸업식 및 수료식’을 개최했다.이날 행사는 촛불 밝히기와 삼귀의례, 한글반야심경 봉독을 시작으로 학장 혜진스님의 졸업 축하 인사, 축사, 학사보고, 시상식,…",
-          "publishedAt": "2026-12-27T11:31:13.000Z",
-          "image": "",
-          "sourceName": "불교신문",
-          "sourceId": "ibulgyo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.5
-        },
-        {
-          "title": "225.나말여초 사회변화와 불교(20) (1) ‘사산비명’과 선종사연구(20)",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339910",
-          "summary": "지금까지 최치원이 찬술한 도헌(道憲,824~882)의 ‘지증대사비명’과 이몽유가 찬술한 도헌의 손제자인 긍양(兢讓,878~956)의 ‘정진대사비명’을 재검토한 결과, 4조 도신-법랑의 전법설과 쌍계사 혜소-도헌의 사제관계설은 모두 조작된 허구라는 결론에 이르렀다. 그에 따라 도신 계통 동산법문(東山法門)의 전래설, 그리고 마조도일 계통의 홍주종(洪州宗)으로…",
-          "publishedAt": "2026-12-27T07:52:33.000Z",
-          "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.4
+          "score": 2.7
         }
       ]
     },
@@ -172,8 +172,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 149,
+      "poolSize": 146,
       "items": [
+        {
+          "title": "Moral Sentimentalism",
+          "link": "https://plato.stanford.edu/entries/moral-sentimentalism/",
+          "summary": "[Revised entry by Antti Kauppinen on December 28, 2026. Changes to: Main text, Bibliography] For moral sentimentalists, our emotions and desires play a leading role in the anatomy of morality. Some be…",
+          "publishedAt": "2026-12-29T03:14:02.000Z",
+          "image": "",
+          "sourceName": "Stanford Encyclopedia",
+          "sourceId": "stanford-sep",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 6
+        },
         {
           "title": "The Methods of Ethics: The Poem",
           "link": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/",
@@ -188,17 +201,30 @@
           "score": 6
         },
         {
-          "title": "Philosophers’ Imprint Adopts Ethical Guidelines for Authors and Reviewers",
-          "link": "https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/",
-          "summary": "The journal, Philosophers’ Imprint, has made public on its website a set of ethical guidelines for authors and reviewers that, among other things, includes rules […] The post Philosophers’ Imprint Ado…",
-          "publishedAt": "2026-12-18T14:36:16.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/01/blueprint-keyboard.jpg",
+          "title": "Nietzsche’s Life and Works",
+          "link": "https://plato.stanford.edu/entries/nietzsche-life-works/",
+          "summary": "[Revised entry by Robert Wicks on December 23, 2026. Changes to: Main text, Bibliography] Friedrich Nietzsche (1844 - 1900) was a German philosopher of the late 19th century who challenged the foundat…",
+          "publishedAt": "2026-12-24T05:44:35.000Z",
+          "image": "",
+          "sourceName": "Stanford Encyclopedia",
+          "sourceId": "stanford-sep",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.5
+        },
+        {
+          "title": "Stanley on Philosophy Today",
+          "link": "https://dailynous.com/2026/12/21/stanley-on-philosophy-today/",
+          "summary": "Jason Stanley (Toronto), interviewed by Clifford Sosis (Coastal Carolina) at What Is It Like to Be a Philosopher? , discusses his life, his education, his […] The post Stanley on Philosophy Today appe…",
+          "publishedAt": "2026-12-21T11:30:00.000Z",
+          "image": "https://dailynous.com/wp-content/uploads/2026/12/stanley-AI-analytic-philosophers.png",
           "sourceName": "Daily Nous",
           "sourceId": "dailynous",
           "candidates": [
             "philosophy"
           ],
-          "score": 6
+          "score": 4.5
         },
         {
           "title": "글로벌사우스 시대…해외지역학, ‘무엇을 얻을까’ 넘어 ‘인문학적 전환’을",
@@ -211,33 +237,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.6
-        },
-        {
-          "title": "공상에서 과학으로",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=214209",
-          "summary": "한국 초기 사회주의 연구는 주로 조직과 투쟁을 다룬 운동사에 머물러 있었다. 이 책은 당대 활동가들이 맑스주의를 어떻게 읽고 이해했는지를 파고든 사상사 연구서다. 1910년대 중반부터 코민테른 ‘12월 테제’가 나온 1928년까지를 다룬다. 김철수그룹과 전진사·신생활사 그룹의 기관지와 번역물, 물산장려논쟁 등을 분석해 여러 갈래의 사회주의 사조가 맑스주의로…",
-          "publishedAt": "2026-12-28T14:24:41.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.6
-        },
-        {
-          "title": "뇌 전쟁",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=214203",
-          "summary": "뇌와 컴퓨터를 잇는 기술이 임상 현장에 들어서면서 머릿속 생각마저 데이터로 수집되는 시대가 열리고 있다. 미국 듀크대 교수이자 신경윤리학자인 저자는 뇌에 대한 통제권을 지킬 새로운 인권으로 ‘인지적 자유’를 제안한다. 정신적 프라이버시와 사상의 자유, 자기 결정권을 묶은 개념이다. 1부는 속마음을 읽어내는 뇌 추적 기술을, 2부는 인지 기능의 향상과 억제,…",
-          "publishedAt": "2026-12-28T14:24:41.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.6
+          "score": 4.2
         }
       ]
     },
@@ -252,7 +252,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 155,
+      "poolSize": 162,
       "items": [
         {
           "title": "국립현대미술관 학예연구실장에 류지연 임명",
@@ -265,7 +265,7 @@
           "candidates": [
             "art"
           ],
-          "score": 7.3
+          "score": 7
         },
         {
           "title": "한·일 도예 명품 한자리에…양산 법기리 요지 전시 개막",
@@ -278,20 +278,7 @@
           "candidates": [
             "art"
           ],
-          "score": 5.9
-        },
-        {
-          "title": "원주한지테마파크, 새해 첫 전시 '비움과 염원 사이'",
-          "link": "https://www.yna.co.kr/view/AKR20261228039500062",
-          "summary": "(원주=연합뉴스) 임보연 기자 = 강원 원주한지테마파크가 새해 첫 기획전시로 한지와 빛을 결합한 김정순 작가의 초대전 '비움과 염원 사이'를 선...",
-          "publishedAt": "2026-12-28T00:32:59.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228039500062_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 5.8
+          "score": 5.6
         },
         {
           "title": "올해 미술품 경매사 7곳 낙찰총액 1천741억…불황 탈출은 '아직'",
@@ -304,7 +291,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.4
+          "score": 4.1
         },
         {
           "title": "작가회의 \"AI 학습용 저작물, 출판권과 저작권 범위 구분해야\"",
@@ -317,7 +304,20 @@
           "candidates": [
             "art"
           ],
-          "score": 4.4
+          "score": 4.1
+        },
+        {
+          "title": "가산동 57년 된 공장, '마리오 게임뮤지엄'으로 재탄생",
+          "link": "https://www.yna.co.kr/view/AKR20261229050200004",
+          "summary": "(서울=연합뉴스) 유한주 기자 = 서울 금천구 가산동의 57년 된 노후 공장이 게임·웹툰 등을 전시하고 체험할 수 있는 복합문화공간으로 탈바꿈한...",
+          "publishedAt": "2026-12-29T02:15:01.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229050200004_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 3
         }
       ]
     }
