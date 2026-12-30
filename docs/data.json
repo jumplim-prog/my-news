@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-30T01:44:53.281Z",
+  "builtAt": "2026-12-30T10:12:00.367Z",
   "cards": [
     {
       "id": "econ",
@@ -12,25 +12,51 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 340,
+      "poolSize": 290,
       "items": [
         {
-          "title": "한투증권 \"채권시장, 한은 추가 인상 가능성 과소평가\"",
-          "link": "https://www.yna.co.kr/view/AKR20261230029900008",
-          "summary": "(서울=연합뉴스) 정회인 기자 = 한국투자증권은 30일 최근 국내 채권시장이 한국은행이 추가 기준금리 인상에 나서지 않을 것이라는 기대를 지나치...",
-          "publishedAt": "2026-12-30T00:06:14.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112603840001300_P2.jpg",
+          "title": "원/달러 환율, 달러 강세에 1,333원…미국 FOMC 의사록 주목",
+          "link": "https://www.yna.co.kr/view/AKR20261230139800002",
+          "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율이 30일 달러 강세 속에 상승했다.",
+          "publishedAt": "2026-12-30T07:13:24.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123016870001300_P2.jpg",
           "sourceName": "연합뉴스",
           "sourceId": "yna-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.5
+          "score": 7.4
         },
         {
-          "title": "[속보]고금리·고물가·주식부진에 소비 두달 연속 하락···전년대비로는 하반기 내내 소비 부진 이어져",
+          "title": "[외환] 원/달러 환율 2.7원 오른 1,333.0원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261230131800002",
+          "summary": "(",
+          "publishedAt": "2026-12-30T06:30:58.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230131800002_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "고물가·고금리에 얼어붙은 소비…설비투자도 두 달째 감소",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916175",
+          "summary": "▲ 이두원 국가데이터처 경제동향통계심의관이 30일 세종시 정부세종청사에서 2026년 11월 산업활동 동향을 발표하고 있다. 11월 산…",
+          "publishedAt": "2026-12-30T02:18:00.000Z",
+          "image": "https://img.sbs.co.kr/newimg/news/20261230/202254766_1280.jpg",
+          "sourceName": "SBS",
+          "sourceId": "sbs-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.3
+        },
+        {
+          "title": "고금리·고물가·주식부진에 소비 두달 연속 하락···전년대비로는 하반기 내내 소비 부진 이어져",
           "link": "https://www.khan.co.kr/article/202612300800001/",
-          "summary": "서울의 한 대형마트. 연합뉴스지난달 국내 산업생산이 한 달 만에 반등했지만 소비와 설비투자는 두 달 연속 감소했다. 내구재·준내구재·비내구재 등 모든 제품에 대해 소비가 줄면서 소매판매가 특히 부진했다. 소매판매는 전년 대비로는 7월 이후 5개월 연속 하락해 소비 부진이 깊어지고 있다는 분석이 나온다.국가데이터처가 30일 발표한 ‘2026년 11월 산업활동…",
+          "summary": "서울의 한 대형마트. 연합뉴스지난달 국내 산업생산이 한 달 만에 반등했지만 고금리·고물가에 증시 하락세까지 겹치면서 소비가 두달 연속 줄었다. 내구재·준내구재·비내구재 소비는 코로나19 이후 처음으로 두달 연속 동반 감소하는 등 소매판매는 하반기 내내 부진한 흐름을 보이고 있다 .국가데이터처가 30일 발표한 ‘2026년 11월 산업활동동향’을 보면, 지난달…",
           "publishedAt": "2026-12-29T23:00:00.000Z",
           "image": "",
           "sourceName": "경향신문",
@@ -38,46 +64,20 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.3
         },
         {
-          "title": "국고채 금리, 증시 반등과 외인 매도에 일제히 상승",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915119",
-          "summary": "▲ 국고채국고채 금리가 증시 반등과 외국인 국채선물 매도 등에 힘입어 일제히 상승했습니다.오늘 서울 채권시장에서 3년 만기 국고채 금…",
-          "publishedAt": "2026-12-29T09:10:00.000Z",
-          "image": "https://img.sbs.co.kr/newimg/news/20261111/202240032_1280.jpg",
-          "sourceName": "SBS",
-          "sourceId": "sbs-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.2
-        },
-        {
-          "title": "원/달러 환율 5.5원 내린 1,330.3원…장중 2주 만에 최저",
-          "link": "https://www.yna.co.kr/view/AKR20261229140100002",
-          "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율이 29일 월말 수출업체의 달러 매도 물량 등의 영향으로 5원 넘게 하락했다.",
-          "publishedAt": "2026-12-29T07:10:57.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122915670001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 7.1
-        },
-        {
-          "title": "트럼프 “중·러 아닌 연준이 가장 위험한 적”···또 금리 인하 압박",
-          "link": "https://www.khan.co.kr/article/202612291356001/",
-          "summary": "도널드 트럼프 대통령이 28일(현지시간) 플로리다주 마러라고에서 열린 재향군인 법안 서명식에 참석하고 있다. AP연합뉴스도널드 트럼프 미국 대통령이 연방준비제도(Fed·연준)를 ‘미국 경제의 최대 위협’으로 지목하며 기준금리 인하를 거듭 압박했다.트럼프 대통령은 지난 27일(현지시간) 트루스소셜에 올린 글에서 “중국이나 러시아도 아닌 연준이 우리나라의 가장…",
-          "publishedAt": "2026-12-29T04:56:00.000Z",
+          "title": "11월 생산 반등에도…고금리·고물가로 소비·외식 2개월 연속 뒷걸음",
+          "link": "https://www.hani.co.kr/arti/economy/economy_general/1294335.html",
+          "summary": "",
+          "publishedAt": null,
           "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-economy",
+          "sourceName": "한겨레",
+          "sourceId": "hani-economy",
           "candidates": [
             "econ"
           ],
-          "score": 7.1
+          "score": 6.5
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 177,
+      "poolSize": 185,
       "items": [
         {
           "title": "[법인 스님의 문자반야] 70. 나의 부처는 어디로 가고 있는가",
@@ -105,26 +105,39 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.2
+          "score": 4
         },
         {
-          "title": "서울 시내버스 기사, 영하의 새벽 출근길 심폐소생술로 승객 살려내",
-          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127852",
-          "summary": "서울 시내버스 기사가 영하 5도의 새벽 출근길에 버스에 오르다 의식을 잃고 쓰러진 승객을 심폐소생술로 살려내 화제가 되고 있습니다.서울시버스운송사업조합에 따르면 삼성여객 소속 421번 버스 기사 57살 김용철 씨는 어제 새벽 5시30분쯤 서울 중구 흥인동 중구보건소·충무아트센터 정류장에서 버스에 오르던 남성 승객이 승차 계단에서 갑자기 쓰러지는 모습을 발견…",
-          "publishedAt": "2026-12-30T10:19:25.000Z",
+          "title": "“청년층 불자로 유입하려면…우리부터 ‘선명상’ 실천하고 편안해야”",
+          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445609",
+          "summary": "“불교에 호감 갖는 청년층을 불자로 유입하려면, 기도하고 염불하고 법문하는 것과는 다른 포교 방식이 필요합니다. 세계적인 트랜드인 명상에 선을 붙인 ‘선명상’의 보급에 중점을 둔 것도 이 때문입니다. 우리가 직접 해보고 편안하다 느껴야 주변인에게 알려지고, 신심이 생겨나게 할 수 있습니다.”조계종 총무원장 진우스님이 종무원들의 한 해 노고를 치하하며 내년에…",
+          "publishedAt": "2026-12-30T16:44:08.000Z",
           "image": "",
-          "sourceName": "BBS 불교방송",
-          "sourceId": "bbs-news",
+          "sourceName": "불교신문",
+          "sourceId": "ibulgyo",
           "candidates": [
             "buddhism"
           ],
-          "score": 3.2
+          "score": 3.1
         },
         {
-          "title": "동서양 철학과 현대 뇌과학으로 무아 조명",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339911",
-          "summary": "우리는 몸과 마음을 소유하고 생각과 행동을 주관하는 독립적인 ‘나’가 존재한다고 믿는다. 그러나 우리가 그토록 지키고자 하는 ‘나’가 실체 없는 환상이라면 어떨까.세계적인 불교철학자 제이 L. 가필드가 펴낸 ‘자아에서 벗어나기’는 불교의 핵심 교리인 무아(無我)를 동서양 철학과 현대 뇌과학을 통해 조명한다. 독립적이고 불변하는 자아가 존재한다는 믿음의 허구…",
-          "publishedAt": "2026-12-27T07:55:39.000Z",
+          "title": "[부처님도 알고리즘 탔다] 온라인 속 불교 콘텐츠",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507180",
+          "summary": "“무아(無我)라는 게 결국 ‘나’라는 고정된 실체가 없다는 거잖아요.”일타강사 이지영 씨가 불교의 핵심 교리인 무아를 특유의 속도감 있는 설명으로 풀어낸다. 어려운 철학적 개념도 한 편의 흥미로운 강의가 된다. 유튜브 쇼츠에 올라온 ‘불교의 무아지경’ 영상은 2026년 12월 21일 기준 조회수 159만회, 좋아요 2만여 개를 기록했다. 수험생에게 익숙한…",
+          "publishedAt": "2026-12-30T16:17:14.000Z",
+          "image": "",
+          "sourceName": "현대불교",
+          "sourceId": "hyunbul",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3.1
+        },
+        {
+          "title": "조계종 종무식, “화합·원력으로 정진한 한해, 모두 감사드립니다”",
+          "link": "https://www.beopbo.com/news/articleView.html?idxno=339975",
+          "summary": "조계종이 중앙종무기관 종무식을 열고 한 해 동안 종단 발전에 힘쓴 종무원들의 노고를 격려하고 공로를 치하했다.조계종은 12월 30일 ‘불기 2570년 중앙종무기관 종무식’을 개최했다. 총무원장 진우 스님을 비롯해 중앙종무기관 교역직 스님과 일반직 종무원 300여명이 참석한 가운데 열린 종무식은 삼귀의와 반야심경 봉독, 종단 활동 영상 시청, 우수 종무 포상…",
+          "publishedAt": "2026-12-30T16:04:44.000Z",
           "image": "",
           "sourceName": "법보신문",
           "sourceId": "beopbo",
@@ -144,20 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.7
-        },
-        {
-          "title": "대한불자가수회, 새해 음성포교 원력 다져",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339935",
-          "summary": "대한불자가수회가 한 해의 활동을 돌아보고 새해 음성포교에 더욱 매진할 것을 다짐했다.대한불자가수회(회장 나운하)는 12월 28일 서울 강동구 천호동 오즈라이브카페에서 송년법회를 봉행했다. 법회에는 나운하 회장과 탤런트 김경애, 김하림 홍보대사, 총괄단장 가인화, 박현진 후원회장 등 회원과 불자들이 참석했으며 선선호 사무총장의 사회로 삼귀의례, 반야심경, 회…",
-          "publishedAt": "2026-12-28T13:00:08.000Z",
-          "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.2
+          "score": 2.5
         }
       ]
     },
@@ -172,7 +172,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 147,
+      "poolSize": 146,
       "items": [
         {
           "title": "The Methods of Ethics: The Poem",
@@ -198,7 +198,33 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.5
+          "score": 5.4
+        },
+        {
+          "title": "인문학 정책, 5년 밑그림 나왔다…거점국립대 인문학에 연 40억씩 지원",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=214275",
+          "summary": "[교육부·문체부 ‘제3차 인문학 진흥 기본계획(2027~2031)’ 확정] 앞으로 5년간 정부 인문학 정책의 밑그림이 될 ‘제3차 인문학 및 인문정신문화 진흥 기본계획(2027~2031년)’이 나왔다. 5년마다 세우는 법정계획으로, 3차 기본계획엔 ‘인공지능 시대, 국민 행복과 국가 번영에 이바지하는 인문학’을 비전으로 내걸었다. 기존의 단기·분절적 지원을…",
+          "publishedAt": "2026-12-30T14:58:21.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.6
+        },
+        {
+          "title": "계명대 여성학연구소, 『성적 계약』,『페미니즘으로 AI 읽기』 출간",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=214267",
+          "summary": "계명대 여성학연구소(소장 안숙영)가 페미니즘 정치이론의 고전 『성적 계약』과 인공지능 시대의 젠더정의를 다룬 『페미니즘으로 AI 읽기』를 잇달아 출간했다.계명대 여성학연구소는 ‘전환의 시대 젠더 번역총서’ 네 번째 책으로 세계적인 페미니스트 정치학자 캐롤 페이트먼(Carole Pateman)의 『성적 계약－페미니즘으로 바라본 원초적 계약과 가부장제』(후마니…",
+          "publishedAt": "2026-12-30T11:41:46.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 4.5
         },
         {
           "title": "Nietzsche’s Life and Works",
@@ -212,32 +238,6 @@
             "philosophy"
           ],
           "score": 4.5
-        },
-        {
-          "title": "Philosophy Summer Programs 2027",
-          "link": "https://dailynous.com/2026/12/29/philosophy-summer-programs-2027/",
-          "summary": "Are you putting on a philosophy summer program, philosophy summer school, or philosophy camp in 2027? Listing your summer programs here at Daily Nous increases the chances […] The post Philosophy Summ…",
-          "publishedAt": "2026-12-29T15:58:16.000Z",
-          "image": "https://dailynous.com/wp-content/uploads/2026/12/summer-programs-2027-all-1024x731.jpg",
-          "sourceName": "Daily Nous",
-          "sourceId": "dailynous",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.3
-        },
-        {
-          "title": "글로벌사우스 시대…해외지역학, ‘무엇을 얻을까’ 넘어 ‘인문학적 전환’을",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=214201",
-          "summary": "실용주의 계산과 시혜적 시선의 이분법에 갇힌 지역학…현지인의 내면과 역사적 트라우마 성찰해야미국 중심의 일극 체제가 흔들리고 세계 질서가 다극화로 재편되면서 ‘글로벌사우스(Global South)’가 시대적 화두로 부상했다. 글로벌사우스는 단순히 남반구에 위치한 개발도상국들의 지리적 집합이 아니다. 서구 중심의 근대성과 자본주의 세계화 과정에서 주변부로 밀…",
-          "publishedAt": "2026-12-28T14:49:03.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 3.8
         }
       ]
     },
@@ -252,7 +252,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 176,
+      "poolSize": 178,
       "items": [
         {
           "title": "국립현대미술관 학예연구실장에 류지연 임명",
@@ -265,7 +265,20 @@
           "candidates": [
             "art"
           ],
-          "score": 6.5
+          "score": 6.3
+        },
+        {
+          "title": "'대만관 논란' 윤범모 광주비엔날레 대표 해임",
+          "link": "https://www.yna.co.kr/view/AKR20261230160300054",
+          "summary": "(전남광주=연합뉴스) 형민우 기자 = 광주비엔날레 윤범모 대표이사가 대만관 명칭 논란과 관련해 전격 해임됐다.",
+          "publishedAt": "2026-12-30T08:31:43.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/04/PYH2026090408450005400_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.5
         },
         {
           "title": "T1, OHTNYC와 협업 컬렉션 '스타바운드' 출시",
@@ -278,20 +291,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.5
-        },
-        {
-          "title": "서울역사박물관, 대표 유물 웹서비스 '서울역사컬렉션' 공개",
-          "link": "https://www.yna.co.kr/view/AKR20261229149200004",
-          "summary": "(서울=연합뉴스) 유한주 기자 = 서울역사박물관은 소장유물 811건을 주제별로 선별한 '서울역사컬렉션'을 서울역사아카이브에서 새롭게 공개했다고 ...",
-          "publishedAt": "2026-12-29T21:00:07.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229149200004_02_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.4
+          "score": 4.3
         },
         {
           "title": "오래 보아야 느낀다, 그 미묘한 차이…더현대 서울에서 만나는 조르조 모란디의 ‘꽃’",
@@ -304,20 +304,20 @@
           "candidates": [
             "art"
           ],
-          "score": 4.2
+          "score": 4
         },
         {
-          "title": "제8회 황금드래곤 문학상에 김민주·현찬양 작가",
-          "link": "https://www.yna.co.kr/view/AKR20261229153000005",
-          "summary": "(서울=연합뉴스) 양정우 기자 = 출판사 황금가지와 온라인 소설 플랫폼 브릿G는 '제8회 황금드래곤 문학상' 수상자로 '배니싱 트윈'의 김민주 ...",
-          "publishedAt": "2026-12-29T07:58:16.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229153000005_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
+          "title": "RM도 한 시간 머문 전시…모란디의 그림엔 뭐가 있길래",
+          "link": "https://www.khan.co.kr/article/202612291358001/",
+          "summary": "조르조 모란디, Flowers, 1949. Oil on canvas, 34×26 cm. (C) Museo Morandi | Settore Musei Civici | Comune di Bologna빛을 체에 내린 듯 부드러운 화면에 장미를 꽂은 화병이 놓여 있다. 색의 온도부터 화병 몸통의 무늬, 탁자 위에 드리운 그림자까지. 가만히 시선을 두면 두 그림··…",
+          "publishedAt": "2026-12-29T04:58:00.000Z",
+          "image": "",
+          "sourceName": "경향신문",
+          "sourceId": "khan-culture",
           "candidates": [
             "art"
           ],
-          "score": 4.1
+          "score": 3.9
         }
       ]
     }
