@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-31T01:28:15.564Z",
+  "builtAt": "2026-12-31T10:03:43.627Z",
   "cards": [
     {
       "id": "econ",
@@ -12,8 +12,60 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 286,
+      "poolSize": 325,
       "items": [
+        {
+          "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
+          "link": "https://www.yna.co.kr/view/AKR20261231152800002",
+          "summary": "(서울=연합뉴스) 채새롬 기자 = 외환당국이 올해 3분기 외환시장에서 시장 안정 조치 내역 공개 이후 최대 규모인 180억달러를 순매수한 것으로...",
+          "publishedAt": "2026-12-31T09:46:03.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123003290001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.5
+        },
+        {
+          "title": "마지막날 원/달러 환율 1,325.9원…올해 상고하저 '출렁'",
+          "link": "https://www.yna.co.kr/view/AKR20261231126600002",
+          "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 올해 마지막 거래일인 31일 오후 3시 30분 1,325.9원을 기록했다.",
+          "publishedAt": "2026-12-31T07:09:57.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502220001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "한은 긴축기조 유지…금리 1~2회 올릴 듯",
+          "link": "https://www.hankyung.com/article/2026123127761",
+          "summary": "",
+          "publishedAt": "2026-12-31T06:55:36.000Z",
+          "image": "",
+          "sourceName": "한국경제",
+          "sourceId": "hankyung-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
+        {
+          "title": "[외환] 원/달러 환율 7.1원 내린 1,325.9원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261231118000002",
+          "summary": "(",
+          "publishedAt": "2026-12-31T06:32:09.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231118000002_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 7.4
+        },
         {
           "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측]",
           "link": "https://www.mk.co.kr/news/economy/12245930",
@@ -25,59 +77,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
-        },
-        {
-          "title": "11월 생산 반등에도…고금리·고물가로 소비·외식 2개월 연속 뒷걸음",
-          "link": "https://www.hani.co.kr/arti/economy/economy_general/1294335.html",
-          "summary": "",
-          "publishedAt": null,
-          "image": "",
-          "sourceName": "한겨레",
-          "sourceId": "hani-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.5
-        },
-        {
-          "title": "한은 \"소비자물가, 내년 1월 3% 내외 높은 오름세 지속 전망\"",
-          "link": "https://www.yna.co.kr/view/AKR20261231035000002",
-          "summary": "(서울=연합뉴스) 채새롬 기자 = 한국은행은 31일 \"내년 1월 소비자물가가 3% 내외의 높은 오름세를 지속할 것\"이라고 전망했다.",
-          "publishedAt": "2026-12-31T00:43:53.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112618460001300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6
-        },
-        {
-          "title": "[글로벌 마켓시황] 미 증시 사흘 연속 하락…금리 인상 우려에 기술주 '휘청'",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917295",
-          "summary": "먼저 뉴욕증시부터 살펴보겠습니다.연준 내부에서 기준금리를 한 번에 0.5%포인트 올리는 빅스텝 가능성까지 거론되면서 미 증시가 사흘 연속 하락했…",
-          "publishedAt": "2026-12-30T22:42:00.000Z",
-          "image": "https://img.sbs.co.kr/newimg/news/20261231/202255091_1280.jpg",
-          "sourceName": "SBS",
-          "sourceId": "sbs-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 5.9
-        },
-        {
-          "title": "전남광주 농수산식품 수출 2년 연속 10억달러 돌파",
-          "link": "https://www.yna.co.kr/view/AKR20261231043800054",
-          "summary": "(전남광주=연합뉴스) 박철홍 기자 = 전남광주통합특별시는 올해 1~11월 농수산식품 수출액이 10억4천67만달러를 기록해 2년 연속 10억달러를...",
-          "publishedAt": "2026-12-31T01:16:11.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231043800054_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 4.5
+          "score": 7.2
         }
       ]
     },
@@ -95,23 +95,23 @@
       "poolSize": 182,
       "items": [
         {
-          "title": "[법인 스님의 문자반야] 70. 나의 부처는 어디로 가고 있는가",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507120",
-          "summary": "우리는 흔히 깨달음이나 진리를 일상 너머에서 찾으려 한다. 고요한 산사나 경전 속에 그것이 있으리라 여긴다. 그러나 깨달음의 길은 우리가 살아가는 일상과 맞닿아 있다. 가까운 사람과의 갈등이나 예기치 않은 오해로 마음이 상하기도 한다. 누군가가 힘겹게 털어놓는 이야기 앞에서는 그 고통을 외면할 수도, 온전히 감당할 수도 없어 주저하게 된다. 그럴 때마다 마…",
-          "publishedAt": "2026-12-29T10:04:15.000Z",
+          "title": "[대행 선사 탄신 100주년 특집] AI시대 다시 듣는 대행 선사 법문",
+          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507166",
+          "summary": "대행 선사(1927~2012)께서는 생전에 정신과 물질의 조화, 마음과 과학의 관계를 자주 설하셨습니다. 정보와 기술의 변화 속에서 각자가 자신의 판단과 관계, 일상을 돌아볼 수 있는 대행 선사의 법문을 한마음선원의 추천을 받아 게재합니다. 여러분께서 비가 오는데도, 자리가 부족한데도 무릅쓰시고 이렇게 같이 동참해주셔서 감사합니다. 내가 생각할 때는 우리가…",
+          "publishedAt": "2026-12-31T18:35:06.000Z",
           "image": "",
           "sourceName": "현대불교",
           "sourceId": "hyunbul",
           "candidates": [
             "buddhism"
           ],
-          "score": 3.7
+          "score": 4.7
         },
         {
-          "title": "[선임기자 칼럼] 한국 불교도 ‘천천히 강렬하게’",
-          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128010",
-          "summary": "1989년 종로3가는 최루탄 연기와 극장 간판이 한데 겹쳐 있었다. 그해 3월 초 나는 대학교에 입학했고, 그 거리 단성사에서는 ‘아제아제 바라아제’가 개봉했다. 삭발한 비구니의 모습이 너무 아름다워 오히려 슬퍼 보인 영화 포스터는 대학 신입생에게 불교를 달리 보게 했다. ‘아제아제 바라아제’가 반야심경의 한 구절이란 사실도 그때 처음 알았다. 몇 달 뒤…",
-          "publishedAt": "2026-12-31T07:18:38.000Z",
+          "title": "천년고찰 제주 법화사, 전통문화 체험관 상량식 봉행…내년 3월 준공 목표",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128116",
+          "summary": "천년고찰 제주 법화사가 불교문화 체험 공간 조성을 위한 상량식을 봉행하고, 새로운 천년을 향한 불사에 힘을 모았습니다.제주 법화사는 오늘(31일) 경내에서 전통문화 체험관 건립을 위한 상량식을 봉행했습니다.이날 상량식은 개식선언을 시작으로 삼귀의례와 반야심경 봉독, 건립불사 경과보고에 이어 주지 도성스님의 인사말과 상량문 낭독, 격려사와 내빈 축사 순으로…",
+          "publishedAt": "2026-12-31T17:00:27.000Z",
           "image": "",
           "sourceName": "BBS 불교방송",
           "sourceId": "bbs-news",
@@ -131,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.8
+          "score": 2.6
         },
         {
           "title": "[부처님도 알고리즘 탔다] 온라인 속 불교 콘텐츠",
@@ -144,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.8
+          "score": 2.6
         },
         {
           "title": "조계종 종무식, “화합·원력으로 정진한 한해, 모두 감사드립니다”",
@@ -157,7 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.8
+          "score": 2.6
         }
       ]
     },
@@ -174,6 +174,19 @@
       "scoredBy": "keyword",
       "poolSize": 145,
       "items": [
+        {
+          "title": "이정전서8",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=214323",
+          "summary": "주자朱子 이전, 이정二程에서 시작된 도통道統의 흐름정호·정이 형제의 철학과 문학을 집대성한 『역주 이정전서』의 마지막 권인 제 8권을 출간하며, 전 8책의 완역을 마무리했다. 본서는 권61 학제學制의 삼학간상문三學看詳 文부터 권68 속부록續附錄까지를 수록하였으며, 원문에 충실한 번역과 정밀한 역주를 통해 이정학二程學의 사상적 깊이와 학문적 전통을 조명한다.…",
+          "publishedAt": "2026-12-31T12:34:31.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 6.1
+        },
         {
           "title": "The Methods of Ethics: The Poem",
           "link": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/",
@@ -198,7 +211,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.8
+          "score": 5.6
         },
         {
           "title": "Moral Sentimentalism",
@@ -211,7 +224,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5
+          "score": 4.9
         },
         {
           "title": "Nietzsche’s Life and Works",
@@ -225,19 +238,6 @@
             "philosophy"
           ],
           "score": 4.5
-        },
-        {
-          "title": "인문학 진흥, 5년 밑그림 나왔다…거점국립대 인문학에 연 40억씩 지원",
-          "link": "https://www.kyosu.net/news/articleView.html?idxno=214275",
-          "summary": "[교육부·문체부 ‘제3차 인문학 진흥 기본계획(2027~2031)’ 확정] 앞으로 5년간 정부 인문학 정책의 밑그림이 될 ‘제3차 인문학 및 인문정신문화 진흥 기본계획(2027~2031년)’이 나왔다. 5년마다 세우는 법정계획으로, 3차 기본계획엔 ‘인공지능 시대, 국민 행복과 국가 번영에 이바지하는 인문학’을 비전으로 내걸었다. 기존의 단기·분절적 지원을…",
-          "publishedAt": "2026-12-30T14:58:21.000Z",
-          "image": "",
-          "sourceName": "교수신문",
-          "sourceId": "kyosu",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.3
         }
       ]
     },
@@ -255,6 +255,19 @@
       "poolSize": 179,
       "items": [
         {
+          "title": "수림문학상 수상 정지상 작가, 생명의전화에 자살예방 기부금",
+          "link": "https://www.yna.co.kr/view/AKR20261231107000530",
+          "summary": "(서울=연합뉴스) 성서호 기자 = 제14회 수림문학상 수상자인 정지상 작가가 자살예방상담사업에 써달라며 사회복지법인 생명의전화에 500만원을 기...",
+          "publishedAt": "2026-12-31T05:48:46.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231107000530_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.4
+        },
+        {
           "title": "인정하고 싶지 않은 모습까지도…나의 일부로 받아들일 수 있을까",
           "link": "https://www.khan.co.kr/article/202612302019005/",
           "summary": "제주 포도뮤지엄 ‘다정한 응시’셀리아 폴 ‘화가와 모델’(2012). 포도뮤지엄 제공다른 시대·문화권의 작가 72명 회화·판화 등으로 표현한 자화상 병든 몸·불안·고독 작품에 담겨어두운 방에 들어서면 엷은 푸른빛과 잿빛 사이로 여인의 모습이 하나둘 떠오른다. 정면을 바라보는 얼굴은 고요하고, 시선은 어딘가에 가만히 머문다. 닮은 듯 다른 이 얼굴들은 영국…",
@@ -265,20 +278,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.2
-        },
-        {
-          "title": "'대만관 논란' 윤범모 광주비엔날레 대표 해임",
-          "link": "https://www.yna.co.kr/view/AKR20261230160300054",
-          "summary": "(전남광주=연합뉴스) 형민우 기자 = 광주비엔날레 윤범모 대표이사가 대만관 명칭 논란과 관련해 전격 해임됐다.",
-          "publishedAt": "2026-12-30T08:31:43.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/04/PYH2026090408450005400_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 4.1
+          "score": 4
         },
         {
           "title": "오래 보아야 느낀다, 그 미묘한 차이…더현대 서울에서 만나는 조르조 모란디의 ‘꽃’",
@@ -291,7 +291,7 @@
           "candidates": [
             "art"
           ],
-          "score": 3.7
+          "score": 3.5
         },
         {
           "title": "RM도 한 시간 머문 전시…모란디의 그림엔 뭐가 있길래",
@@ -304,7 +304,7 @@
           "candidates": [
             "art"
           ],
-          "score": 3.6
+          "score": 3.4
         },
         {
           "title": "[인사] 세종문화회관",
@@ -317,7 +317,7 @@
           "candidates": [
             "art"
           ],
-          "score": 3
+          "score": 2.8
         }
       ]
     }
