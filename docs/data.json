@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-01T01:46:00.316Z",
+  "builtAt": "2027-01-01T10:34:23.359Z",
   "cards": [
     {
       "id": "econ",
@@ -12,7 +12,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 336,
+      "poolSize": 335,
       "items": [
         {
           "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
@@ -25,7 +25,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.4
+          "score": 7.2
         },
         {
           "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
@@ -38,7 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.2
+          "score": 7
         },
         {
           "title": "마지막 날 원/달러 환율 1,325.9원…올해 상고하저 '출렁'",
@@ -51,7 +51,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.2
+          "score": 7
         },
         {
           "title": "[외환] 원/달러 환율 7.1원 내린 1,325.9원(15:30 기준가)",
@@ -64,20 +64,20 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.1
+          "score": 6.9
         },
         {
-          "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측]",
-          "link": "https://www.mk.co.kr/news/economy/12245930",
-          "summary": "월가 S&P500 목표 7700~9000 전망글로벌 투자은행(IB)들은 다사다난했던 한 해를 마무리하며 2027년에도 미국 증시가 견조한 상승을 보일 것으로 전망했다. “침체 없는..",
-          "publishedAt": "2026-12-30T19:30:00.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/30/rcv.YNA.20261218.PRU20261218018601009_R.jpg",
-          "sourceName": "매일경제",
-          "sourceId": "mk-economy",
+          "title": "‘빅스텝’ 언급까지…연준, 새해 추가 긴축 예고에 뉴욕증시 사흘째 하락",
+          "link": "https://www.hani.co.kr/arti/economy/economy_general/1294499.html",
+          "summary": "",
+          "publishedAt": null,
+          "image": "",
+          "sourceName": "한겨레",
+          "sourceId": "hani-economy",
           "candidates": [
             "econ"
           ],
-          "score": 6.9
+          "score": 6.5
         }
       ]
     },
@@ -105,7 +105,33 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.4
+          "score": 4.2
+        },
+        {
+          "title": "윷판엔 덕담, 기왓장엔 소원…눈 쌓인 ‘마음의 정원’ 진관사 새해 풍경",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128197",
+          "summary": "연휴를 맞아 매서운 추위에도 사찰을 찾는 발길은 이어졌습니다. 가족, 친구와 마주 앉아 덕담을 나누며 떡국을 먹기도, 홀로 찾아 조용히 한 해의 다짐을 새기기도 했는데요.사찰의 새해 첫 순간을 권금주 기자가 담았습니다. 네 개의 윷가락이 솟아오릅니다. [현장음] 윷판에서 터지는 환호도, 개, 걸, 윷 모. 무엇이 나오느냐에 따라 새해 소원을 빌거나 '나무아…",
+          "publishedAt": "2027-01-01T18:33:34.000Z",
+          "image": "",
+          "sourceName": "BBS 불교방송",
+          "sourceId": "bbs-news",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3.2
+        },
+        {
+          "title": "춘천 석왕사, 정미년 새해맞이 타종법회…“자비와 평화의 세상을 열다”",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128184",
+          "summary": "춘천 석왕사는 오늘(1일), 강원도민과 함께하는 정미년 새해맞이 타종법회를 봉행하며 희망찬 새해의 시작을 알렸습니다.석왕사 무설전에서 봉행된 법회에는 석왕사 주지 편백운스님과 허영 국회의원, 육동한 춘천시장, 김영수 행정부지사를 비롯한 사부대중이 동참해 국태민안과 세계 평화, 도민의 건강과 행복을 기원했습니다.석왕사 주지 편백운스님은 신년 법문을 통해 부처…",
+          "publishedAt": "2027-01-01T12:35:00.000Z",
+          "image": "",
+          "sourceName": "BBS 불교방송",
+          "sourceId": "bbs-news",
+          "candidates": [
+            "buddhism"
+          ],
+          "score": 3
         },
         {
           "title": "[신년특집] ‘한지경전 시리즈’로 MZ세대 사로잡은 도반출판사",
@@ -118,20 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.2
-        },
-        {
-          "title": "“청년층 불자로 유입하려면…우리부터 ‘선명상’ 실천하고 편안해야”",
-          "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445609",
-          "summary": "“불교에 호감 갖는 청년층을 불자로 유입하려면, 기도하고 염불하고 법문하는 것과는 다른 포교 방식이 필요합니다. 세계적인 트랜드인 명상에 선을 붙인 ‘선명상’의 보급에 중점을 둔 것도 이 때문입니다. 우리가 직접 해보고 편안하다 느껴야 주변인에게 알려지고, 신심이 생겨나게 할 수 있습니다.”조계종 총무원장 진우스님이 종무원들의 한 해 노고를 치하하며 내년에…",
-          "publishedAt": "2026-12-30T16:44:08.000Z",
-          "image": "",
-          "sourceName": "불교신문",
-          "sourceId": "ibulgyo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.3
+          "score": 3
         },
         {
           "title": "[부처님도 알고리즘 탔다] 온라인 속 불교 콘텐츠",
@@ -144,20 +157,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.3
-        },
-        {
-          "title": "조계종 종무식, “화합·원력으로 정진한 한해, 모두 감사드립니다”",
-          "link": "https://www.beopbo.com/news/articleView.html?idxno=339975",
-          "summary": "조계종이 중앙종무기관 종무식을 열고 한 해 동안 종단 발전에 힘쓴 종무원들의 노고를 격려하고 공로를 치하했다.조계종은 12월 30일 ‘불기 2570년 중앙종무기관 종무식’을 개최했다. 총무원장 진우 스님을 비롯해 중앙종무기관 교역직 스님과 일반직 종무원 300여명이 참석한 가운데 열린 종무식은 삼귀의와 반야심경 봉독, 종단 활동 영상 시청, 우수 종무 포상…",
-          "publishedAt": "2026-12-30T16:04:44.000Z",
-          "image": "",
-          "sourceName": "법보신문",
-          "sourceId": "beopbo",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.3
+          "score": 2.1
         }
       ]
     },
@@ -198,7 +198,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.9
+          "score": 5.7
         },
         {
           "title": "이정전서8",
@@ -211,7 +211,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.7
+          "score": 5.5
         },
         {
           "title": "Philosophers Against Malaria 2026: Competition Results",
@@ -224,7 +224,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.3
+          "score": 5.1
         },
         {
           "title": "Moral Sentimentalism",
@@ -252,7 +252,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 194,
+      "poolSize": 191,
       "items": [
         {
           "title": "\"조상무덤이 '컬렉션' 됐다\"…반크, '오구라컬렉션' 명칭 시정 캠페인",
@@ -265,7 +265,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.5
+          "score": 4.3
         },
         {
           "title": "수림문학상 수상 정지상 작가, 생명의전화에 자살예방 기부금",
@@ -278,7 +278,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.1
+          "score": 3.9
         },
         {
           "title": "인정하고 싶지 않은 모습까지도…나의 일부로 받아들일 수 있을까",
@@ -291,7 +291,7 @@
           "candidates": [
             "art"
           ],
-          "score": 3.7
+          "score": 3.5
         },
         {
           "title": "오래 보아야 느낀다, 그 미묘한 차이…더현대 서울에서 만나는 조르조 모란디의 ‘꽃’",
@@ -304,20 +304,20 @@
           "candidates": [
             "art"
           ],
-          "score": 3.2
+          "score": 3
         },
         {
-          "title": "RM도 한 시간 머문 전시…모란디의 그림엔 뭐가 있길래",
-          "link": "https://www.khan.co.kr/article/202612291358001/",
-          "summary": "조르조 모란디, Flowers, 1949. Oil on canvas, 34×26 cm. (C) Museo Morandi | Settore Musei Civici | Comune di Bologna빛을 체에 내린 듯 부드러운 화면에 장미를 꽂은 화병이 놓여 있다. 색의 온도부터 화병 몸통의 무늬, 탁자 위에 드리운 그림자까지. 가만히 시선을 두면 두 그림··…",
-          "publishedAt": "2026-12-29T04:58:00.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-culture",
+          "title": "올해도 대전은 '빵'이지!…빵야장·빵크닉에 빵물관까지",
+          "link": "https://www.yna.co.kr/view/AKR20261231075200063",
+          "summary": "(대전=연합뉴스) 박주영 기자 = 빵지순례의 도시 대전시가 올해 '빵 축제'를 지역 대표 축제로 내세워 개최한다.",
+          "publishedAt": "2026-12-31T22:00:02.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/17/PYH2026101704580006300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 3.1
+          "score": 2.7
         }
       ]
     }
