@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T01:47:34.978Z",
+  "builtAt": "2027-01-02T09:49:42.112Z",
   "cards": [
     {
       "id": "econ",
@@ -12,7 +12,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 339,
+      "poolSize": 340,
       "items": [
         {
           "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
@@ -25,7 +25,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 6.9
+          "score": 6.7
         },
         {
           "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
@@ -38,33 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 6.7
-        },
-        {
-          "title": "마지막 날 원/달러 환율 1,325.9원…올해 상고하저 '출렁'",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918676",
-          "summary": "▲ 미국 달러화원/달러 환율은 올해 마지막 거래일인 오늘 오후 3시 30분 1,325.9원을 기록했습니다.올 상반기 한때 금융위기 이…",
-          "publishedAt": "2026-12-31T09:25:00.000Z",
-          "image": "https://img.sbs.co.kr/newimg/news/20261205/202247303_1280.jpg",
-          "sourceName": "SBS",
-          "sourceId": "sbs-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.7
-        },
-        {
-          "title": "[외환] 원/달러 환율 7.1원 내린 1,325.9원(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261231118000002",
-          "summary": "(",
-          "publishedAt": "2026-12-31T06:32:09.000Z",
-          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231118000002_01_i_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-economy",
-          "candidates": [
-            "econ"
-          ],
-          "score": 6.6
+          "score": 6.5
         },
         {
           "title": "‘빅스텝’ 언급까지…연준, 새해 추가 긴축 예고에 뉴욕증시 사흘째 하락",
@@ -78,6 +52,32 @@
             "econ"
           ],
           "score": 6.5
+        },
+        {
+          "title": "마지막날 원/달러 환율 1,325.9원…올해 상고하저 '출렁'",
+          "link": "https://www.yna.co.kr/view/AKR20261231126600002",
+          "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 올해 마지막 거래일인 31일 오후 3시 30분 1,325.9원을 기록했다.",
+          "publishedAt": "2026-12-31T07:09:57.000Z",
+          "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502220001300_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 6.4
+        },
+        {
+          "title": "[외환] 원/달러 환율 7.1원 내린 1,325.9원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261231118000002",
+          "summary": "(",
+          "publishedAt": "2026-12-31T06:32:09.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231118000002_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-economy",
+          "candidates": [
+            "econ"
+          ],
+          "score": 6.4
         }
       ]
     },
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 193,
+      "poolSize": 191,
       "items": [
         {
           "title": "[대행 선사 탄신 100주년 특집] AI시대 다시 듣는 대행 선사 법문",
@@ -105,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.8
+          "score": 3.7
         },
         {
           "title": "윷판엔 덕담, 기왓장엔 소원…눈 쌓인 ‘마음의 정원’ 진관사 새해 풍경",
@@ -118,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.8
+          "score": 2.7
         },
         {
           "title": "춘천 석왕사, 정미년 새해맞이 타종법회…“자비와 평화의 세상을 열다”",
@@ -131,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.7
+          "score": 2.6
         },
         {
           "title": "[신년특집] ‘한지경전 시리즈’로 MZ세대 사로잡은 도반출판사",
@@ -144,7 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 2.7
+          "score": 2.5
         }
       ]
     },
@@ -161,6 +161,19 @@
       "scoredBy": "keyword",
       "poolSize": 142,
       "items": [
+        {
+          "title": "언문은 어떻게 '국문'이 되었나...'고전 국문 번역과 식민지 한자권' 출간",
+          "link": "https://www.kyosu.net/news/articleView.html?idxno=214362",
+          "summary": "[신간_『고전 국문 번역과 식민지 한자권: 한국 문학사의 전제와 조건들』]",
+          "publishedAt": "2027-01-02T15:19:11.000Z",
+          "image": "",
+          "sourceName": "교수신문",
+          "sourceId": "kyosu",
+          "candidates": [
+            "philosophy"
+          ],
+          "score": 7.6
+        },
         {
           "title": "The Methods of Ethics: The Poem",
           "link": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/",
@@ -185,7 +198,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.4
+          "score": 5.2
         },
         {
           "title": "이정전서8",
@@ -198,7 +211,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.2
+          "score": 5.1
         },
         {
           "title": "Philosophers Against Malaria 2026: Competition Results",
@@ -211,20 +224,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 4.8
-        },
-        {
-          "title": "Moral Sentimentalism",
-          "link": "https://plato.stanford.edu/entries/moral-sentimentalism/",
-          "summary": "[Revised entry by Antti Kauppinen on December 28, 2026. Changes to: Main text, Bibliography] For moral sentimentalists, our emotions and desires play a leading role in the anatomy of morality. Some be…",
-          "publishedAt": "2026-12-29T03:14:02.000Z",
-          "image": "",
-          "sourceName": "Stanford Encyclopedia",
-          "sourceId": "stanford-sep",
-          "candidates": [
-            "philosophy"
-          ],
-          "score": 4.5
+          "score": 4.6
         }
       ]
     },
@@ -239,7 +239,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 188,
+      "poolSize": 184,
       "items": [
         {
           "title": "곡성 아산조방원미술관 재개관 \"문화향유 기회 확대\"",
@@ -252,7 +252,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.5
+          "score": 4.3
         },
         {
           "title": "\"조상무덤이 '컬렉션' 됐다\"…반크, '오구라컬렉션' 명칭 시정 캠페인",
@@ -265,7 +265,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4
+          "score": 3.8
         },
         {
           "title": "수림문학상 수상 정지상 작가, 생명의전화에 자살예방 기부금",
@@ -278,7 +278,7 @@
           "candidates": [
             "art"
           ],
-          "score": 3.6
+          "score": 3.4
         },
         {
           "title": "인정하고 싶지 않은 모습까지도…나의 일부로 받아들일 수 있을까",
@@ -291,20 +291,20 @@
           "candidates": [
             "art"
           ],
-          "score": 3.2
+          "score": 3
         },
         {
-          "title": "[주말의 취향] 지역에서 이어온 작업, 더 많은 관람객과 만나도록…‘아르코 리프’",
-          "link": "https://www.khan.co.kr/article/202701020800011/",
-          "summary": "이하림 ‘대지로부터’ 전경. 한국문화예술위원회 제공‘주말의 취향’은 지면에 다 담기 어려운 문화 현장의 소식들을 풀어서 전합니다. 마음은 가볍게, 생각은 깊이 할 수 있는 작품을 소개합니다.제주의 진주아는 해녀들이 입던 고무 잠수복을 꿰매 조각을 만듭니다. 부산의 김은주는 30년째 연필 한 자루로 그림을 그립니다. 이들처럼 각자의 지역에서 작업을 이어···",
-          "publishedAt": "2027-01-01T23:00:01.000Z",
-          "image": "",
-          "sourceName": "경향신문",
-          "sourceId": "khan-culture",
+          "title": "조선시대 '책가도'를 가상현실로…동대전도서관 기획전",
+          "link": "https://www.yna.co.kr/view/AKR20270102033000063",
+          "summary": "(대전=연합뉴스) 김준범 기자 = 대전시는 오는 3일부터 28일까지 동대전도서관 전시실에서 '책가도, 시간을 넘어 미래를 열다' 기획전을 개최한...",
+          "publishedAt": "2027-01-02T01:47:32.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102033000063_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
           "candidates": [
             "art"
           ],
-          "score": 2.9
+          "score": 2.8
         }
       ]
     }
