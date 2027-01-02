@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-01T10:34:23.359Z",
+  "builtAt": "2027-01-02T01:47:34.978Z",
   "cards": [
     {
       "id": "econ",
@@ -12,7 +12,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 335,
+      "poolSize": 339,
       "items": [
         {
           "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
@@ -25,7 +25,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7.2
+          "score": 6.9
         },
         {
           "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
@@ -38,7 +38,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7
+          "score": 6.7
         },
         {
           "title": "마지막 날 원/달러 환율 1,325.9원…올해 상고하저 '출렁'",
@@ -51,7 +51,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 7
+          "score": 6.7
         },
         {
           "title": "[외환] 원/달러 환율 7.1원 내린 1,325.9원(15:30 기준가)",
@@ -64,7 +64,7 @@
           "candidates": [
             "econ"
           ],
-          "score": 6.9
+          "score": 6.6
         },
         {
           "title": "‘빅스텝’ 언급까지…연준, 새해 추가 긴축 예고에 뉴욕증시 사흘째 하락",
@@ -92,7 +92,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 203,
+      "poolSize": 193,
       "items": [
         {
           "title": "[대행 선사 탄신 100주년 특집] AI시대 다시 듣는 대행 선사 법문",
@@ -105,7 +105,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 4.2
+          "score": 3.8
         },
         {
           "title": "윷판엔 덕담, 기왓장엔 소원…눈 쌓인 ‘마음의 정원’ 진관사 새해 풍경",
@@ -118,7 +118,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3.2
+          "score": 2.8
         },
         {
           "title": "춘천 석왕사, 정미년 새해맞이 타종법회…“자비와 평화의 세상을 열다”",
@@ -131,7 +131,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3
+          "score": 2.7
         },
         {
           "title": "[신년특집] ‘한지경전 시리즈’로 MZ세대 사로잡은 도반출판사",
@@ -144,20 +144,7 @@
           "candidates": [
             "buddhism"
           ],
-          "score": 3
-        },
-        {
-          "title": "[부처님도 알고리즘 탔다] 온라인 속 불교 콘텐츠",
-          "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507180",
-          "summary": "“무아(無我)라는 게 결국 ‘나’라는 고정된 실체가 없다는 거잖아요.”일타강사 이지영 씨가 불교의 핵심 교리인 무아를 특유의 속도감 있는 설명으로 풀어낸다. 어려운 철학적 개념도 한 편의 흥미로운 강의가 된다. 유튜브 쇼츠에 올라온 ‘불교의 무아지경’ 영상은 2026년 12월 21일 기준 조회수 159만회, 좋아요 2만여 개를 기록했다. 수험생에게 익숙한…",
-          "publishedAt": "2026-12-30T16:17:14.000Z",
-          "image": "",
-          "sourceName": "현대불교",
-          "sourceId": "hyunbul",
-          "candidates": [
-            "buddhism"
-          ],
-          "score": 2.1
+          "score": 2.7
         }
       ]
     },
@@ -172,7 +159,7 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 143,
+      "poolSize": 142,
       "items": [
         {
           "title": "The Methods of Ethics: The Poem",
@@ -198,7 +185,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.7
+          "score": 5.4
         },
         {
           "title": "이정전서8",
@@ -211,7 +198,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.5
+          "score": 5.2
         },
         {
           "title": "Philosophers Against Malaria 2026: Competition Results",
@@ -224,7 +211,7 @@
           "candidates": [
             "philosophy"
           ],
-          "score": 5.1
+          "score": 4.8
         },
         {
           "title": "Moral Sentimentalism",
@@ -252,8 +239,21 @@
       ],
       "summary": "",
       "scoredBy": "keyword",
-      "poolSize": 191,
+      "poolSize": 188,
       "items": [
+        {
+          "title": "곡성 아산조방원미술관 재개관 \"문화향유 기회 확대\"",
+          "link": "https://www.yna.co.kr/view/AKR20261231064100054",
+          "summary": "(전남광주=연합뉴스) 형민우 기자 = 전남미술관이 새해를 맞아 곡성 아산조방원미술관을 재개관하는 등 문화예술 향유 기회를 중부권까지 확대한다.",
+          "publishedAt": "2027-01-02T00:00:06.000Z",
+          "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231064100054_01_i_P2.jpg",
+          "sourceName": "연합뉴스",
+          "sourceId": "yna-culture",
+          "candidates": [
+            "art"
+          ],
+          "score": 4.5
+        },
         {
           "title": "\"조상무덤이 '컬렉션' 됐다\"…반크, '오구라컬렉션' 명칭 시정 캠페인",
           "link": "https://www.yna.co.kr/view/AKR20270101005300371",
@@ -265,7 +265,7 @@
           "candidates": [
             "art"
           ],
-          "score": 4.3
+          "score": 4
         },
         {
           "title": "수림문학상 수상 정지상 작가, 생명의전화에 자살예방 기부금",
@@ -278,7 +278,7 @@
           "candidates": [
             "art"
           ],
-          "score": 3.9
+          "score": 3.6
         },
         {
           "title": "인정하고 싶지 않은 모습까지도…나의 일부로 받아들일 수 있을까",
@@ -291,33 +291,20 @@
           "candidates": [
             "art"
           ],
-          "score": 3.5
+          "score": 3.2
         },
         {
-          "title": "오래 보아야 느낀다, 그 미묘한 차이…더현대 서울에서 만나는 조르조 모란디의 ‘꽃’",
-          "link": "https://www.khan.co.kr/article/202612292024005/",
-          "summary": "미국 샌프란시스코 현대미술관의 ‘RM x SFMOMA: Between You and Me’ 전시에 출품된 RM 소장 ‘꽃’. SFMOMA 제공방탄소년단 RM이 조용히 관람하고 간 전시 이번 전시 작품 닮은 RM 소장품 미국 샌프란시스코에서 전시 중 꽃·병·상자·항아리 등 정물 천착 색채·빛의 변화 담아낸 예술 세계 주전자 방향 바꾸며 20여점 ···",
-          "publishedAt": "2026-12-29T11:24:00.000Z",
+          "title": "[주말의 취향] 지역에서 이어온 작업, 더 많은 관람객과 만나도록…‘아르코 리프’",
+          "link": "https://www.khan.co.kr/article/202701020800011/",
+          "summary": "이하림 ‘대지로부터’ 전경. 한국문화예술위원회 제공‘주말의 취향’은 지면에 다 담기 어려운 문화 현장의 소식들을 풀어서 전합니다. 마음은 가볍게, 생각은 깊이 할 수 있는 작품을 소개합니다.제주의 진주아는 해녀들이 입던 고무 잠수복을 꿰매 조각을 만듭니다. 부산의 김은주는 30년째 연필 한 자루로 그림을 그립니다. 이들처럼 각자의 지역에서 작업을 이어···",
+          "publishedAt": "2027-01-01T23:00:01.000Z",
           "image": "",
           "sourceName": "경향신문",
           "sourceId": "khan-culture",
           "candidates": [
             "art"
           ],
-          "score": 3
-        },
-        {
-          "title": "올해도 대전은 '빵'이지!…빵야장·빵크닉에 빵물관까지",
-          "link": "https://www.yna.co.kr/view/AKR20261231075200063",
-          "summary": "(대전=연합뉴스) 박주영 기자 = 빵지순례의 도시 대전시가 올해 '빵 축제'를 지역 대표 축제로 내세워 개최한다.",
-          "publishedAt": "2026-12-31T22:00:02.000Z",
-          "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/17/PYH2026101704580006300_P2.jpg",
-          "sourceName": "연합뉴스",
-          "sourceId": "yna-culture",
-          "candidates": [
-            "art"
-          ],
-          "score": 2.7
+          "score": 2.9
         }
       ]
     }
